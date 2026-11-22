@@ -24,7 +24,7 @@
   "thumb": null,
   "width": 1536,
   "height": 1024,
-  "padding": 0.25,
+  "padding": 0,
   "initial": null,
   "backgroundColor": "#999999",
   "grid": {
@@ -86,7 +86,7 @@
   "lights": [],
   "notes": [
     {
-      "_id": "NoteRelAstra01",
+      "_id": "NoteRelAstraCt01",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgArr03Crg",
       "x": 1040,
@@ -114,10 +114,10 @@
       "text": "Customs Quay & Hall of the Compass (delegation lodging)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra01"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt01"
     },
     {
-      "_id": "NoteRelAstra02",
+      "_id": "NoteRelAstraCt02",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgArr01Sea",
       "x": 930,
@@ -145,10 +145,10 @@
       "text": "Merchant quay — Lacquer Wave berth (arrival by sea)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra02"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt02"
     },
     {
-      "_id": "NoteRelAstra03",
+      "_id": "NoteRelAstraCt03",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgGmBrf",
       "x": 900,
@@ -176,10 +176,10 @@
       "text": "Old Harbor Ward",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra03"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt03"
     },
     {
-      "_id": "NoteRelAstra04",
+      "_id": "NoteRelAstraCt04",
       "entryId": "BR2P4Sereth",
       "pageId": "BR2P4SerPgOffice",
       "x": 1120,
@@ -207,14 +207,14 @@
       "text": "Cindren & Vhal — Rel Astra Offices (Sereth, third floor)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra04"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt04"
     },
     {
-      "_id": "NoteRelAstra05",
+      "_id": "NoteRelAstraCt05",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgGmBrf",
-      "x": 650,
-      "y": 520,
+      "x": 1175,
+      "y": 575,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -238,10 +238,10 @@
       "text": "Goldsmiths' Quarter",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra05"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt05"
     },
     {
-      "_id": "NoteRelAstra06",
+      "_id": "NoteRelAstraCt06",
       "entryId": "BR2P4ThreeSeats",
       "pageId": "BR2P4TsPgOver",
       "x": 700,
@@ -269,10 +269,10 @@
       "text": "Harbor Commission Hall",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra06"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt06"
     },
     {
-      "_id": "NoteRelAstra07",
+      "_id": "NoteRelAstraCt07",
       "entryId": "BR2P4RelAstNpcs",
       "pageId": "BR2P4RaNpgHalask",
       "x": 860,
@@ -300,10 +300,10 @@
       "text": "The Brass Sextant coffee-house — third quay (Halask)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra07"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt07"
     },
     {
-      "_id": "NoteRelAstra08",
+      "_id": "NoteRelAstraCt08",
       "entryId": "BR2P4RelAstNpcs",
       "pageId": "BR2P4RaNpgAstor",
       "x": 800,
@@ -331,10 +331,10 @@
       "text": "Wave-and-Anchor chandlery — second quay (Astor)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra08"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt08"
     },
     {
-      "_id": "NoteRelAstra09",
+      "_id": "NoteRelAstraCt09",
       "entryId": "BR2P4RelAstNpcs",
       "pageId": "BR2P4RaNpgGalenix",
       "x": 205,
@@ -362,10 +362,10 @@
       "text": "Naelax embassy (Lord Galenix, under house arrest)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra09"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt09"
     },
     {
-      "_id": "NoteRelAstra10",
+      "_id": "NoteRelAstraCt10",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgGmBrf",
       "x": 450,
@@ -393,10 +393,10 @@
       "text": "Old City — the ancient core",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra10"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt10"
     },
     {
-      "_id": "NoteRelAstra11",
+      "_id": "NoteRelAstraCt11",
       "entryId": "BR2P4Finale",
       "pageId": "BR2P4FnPgEthread",
       "x": 520,
@@ -424,10 +424,10 @@
       "text": "Aerdi Imperial Registry",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra11"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt11"
     },
     {
-      "_id": "NoteRelAstra12",
+      "_id": "NoteRelAstraCt12",
       "entryId": "BR2P4ArrivalJrnl",
       "pageId": "BR2P4ArPgArr02Lnd",
       "x": 600,
@@ -455,7 +455,7 @@
       "text": "West Gate (arrival by land)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstra12"
+      "_key": "!scenes.notes!BR2P4SRelAstraCty.NoteRelAstraCt12"
     }
   ],
   "regions": [],

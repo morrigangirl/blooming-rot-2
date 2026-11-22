@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Blooming Rot 2 — image generator
-// Calls OpenAI gpt-image-2 for portraits, tokens, handouts, and sigils.
+// Calls the OpenAI Image API (gpt-image-2.6-flare by default; override with IMAGE_MODEL=...)
+// for portraits, tokens, handouts, and sigils.
 // Resizes / round-crops via ImageMagick (`magick`).
 //
 // Usage:
@@ -70,6 +71,37 @@ const activePartyRefs = () => Object.values(PARTY).filter((p) => p.active).map((
 
 // Append to interior map prompts to enforce sane door rendering.
 const DOOR_RULES = "\n\nDoor rendering rules: Every door is shown CLOSED, exactly 1 grid square (5 ft) wide, drawn as a small solid rectangular panel set flush with the wall on both sides. The wall continues cleanly into the door panel; no gap on either side. A small hinge mark at one short edge indicates the hinge side. Doors are never shown open or ajar.";
+
+// The Royal Museum, Gradsul (travel-1 scene BR2T1ScnMuse0000): shared by the generate job and the targeted fix job.
+const ROYAL_MUSEUM_SPEC = `Hand-painted TOP-DOWN battle map for a tabletop RPG: TWO FLOORS of the same small, old, narrow stone townhouse that serves as a city MUSEUM, shown SIDE BY SIDE as two floor plans seen from DIRECTLY OVERHEAD, like an architect's plan: orthographic, ninety degrees straight down, no perspective, no tilt, no depth.
+HOW WALLS LOOK FROM DIRECTLY ABOVE: every wall is a flat band seen only from its TOP. No wall face is ever visible, inside or outside: no plaster faces, no leaning walls, no cutaway or dollhouse view. Every wall is perfectly straight and runs exactly horizontal or exactly vertical; all corners are right angles. Each plan is an exact RECTANGLE, the same width at the top as at the bottom.
+GRID AND SCALE: the image is a grid of 24 columns by 16 rows of five-foot squares (120 feet wide by 80 feet tall); do not draw the grid. Both buildings have the IDENTICAL footprint: 9 squares wide (45 feet) by 11 squares deep (55 feet). Columns count from the left, rows from the top.
+- Rows 1–3: the walled BACK YARD behind the left plan only; plain background above the right plan.
+- Rows 4–14: the two plans. LEFT plan (GROUND FLOOR) in columns 2–10; RIGHT plan (UPPER FLOOR) in columns 15–23; plain background in columns 11–14 between them, and in columns 1 and 24.
+- Rows 15–16: a strip of wet COBBLED STREET along the full width of the image, in front of both plans, with one iron STREET LAMP on a post on the street just beside the left plan's front doors.
+Inside each plan below, positions are given in that plan's own squares: plan columns 1–9 from its left wall, plan rows 1–11 from its back (top) wall. Both floors use the same grid, so a thing at plan column 8, plan row 4 on one floor sits exactly above or below the same square on the other.
+Thick dark stone outer walls; thinner inner walls; every doorway a clear gap holding a wooden door. Doors exist ONLY where listed.
+LEFT PLAN — GROUND FLOOR:
+- WARDENS' ROOM, plan columns 1–4, rows 1–3: two narrow cots, a small table with a lantern and playing cards, a stool, a cold hearth on the outer wall, and a long BELL-PULL rope hanging on a wall. One door, in its right wall, into the rear passage.
+- REAR PASSAGE, plan column 5, rows 1–3: a narrow corridor. At its top end a BACK DOOR in the back wall opens into the yard. At its bottom end it opens straight into the Wreck Room, with no door.
+- KEEPER'S OFFICE, plan columns 6–9, rows 1–3: a desk piled with papers and ledgers, tall cabinets, a small iron strongbox, a narrow cot. One door only, in its left wall, into the rear passage. Its bottom wall is SOLID, with no door.
+- WRECK ROOM, plan columns 1–5, rows 4–9: a huge carved wooden ship's FIGUREHEAD of a crowned woman lying on trestles, two great iron anchors, a ship's bell hung on a timber frame, coils of old cable, a broken ship's wheel. One door in its right wall into the stair hall; one door in its bottom wall into the entrance hall.
+- STAIR HALL, plan columns 6–9, rows 4–9. The wide wooden STAIRCASE fills plan columns 8–9, rows 4–8, against the right outer wall: its foot (lowest step) is at row 8, toward the street, and it climbs toward the back, its top step at row 4 against the office's solid wall. At the stair's foot, plan column 9, row 9, against the outer wall, a small ARCHED DOOR leads down to a narrow cellar stair. One door in the stair hall's bottom wall into the entrance hall.
+- ENTRANCE HALL, plan columns 1–9, rows 10–11, across the front: tall wooden DOUBLE FRONT DOORS in the middle of the street wall (plan columns 4–6), a high wooden keeper's desk, a coat rack, and a small iron donation box on a post. In the street wall at plan column 8, a small iron COAL-CHUTE hatch about two feet square. The ground floor has NO windows.
+- BACK YARD, above the plan in image rows 1–3, the same width as the building: enclosed by a stone wall, cobbled, with a rain barrel, a wooden privy in one corner, and a narrow wooden gate in the middle of its far (top) wall.
+RIGHT PLAN — UPPER FLOOR:
+- THE ALCOVE, plan columns 1–6, rows 1–2: a raised platform at the back of the gallery, up two shallow steps along its front edge. In its centre, alone, a single ROUND GLASS-DOMED PEDESTAL CASE; a few small cases stand against the alcove's walls. Directly OVER the pedestal case, a square SKYLIGHT, two squares across.
+- THE WORKROOM, plan columns 7–9, rows 1–2: a workbench, tools, open packing crates and loose straw. Its ONLY door is in its left wall, opening into the alcove. Its bottom wall is solid.
+- THE STAIR HEAD, plan columns 8–9, row 3: a small square landing at the top of the stair. Directly over it, a SMALL square SKYLIGHT, one square across. On the landing's LEFT side, a wide stone ARCHWAY opens onto the gallery at plan column 7, row 3: the only way between the stair and the gallery.
+- THE STAIRWELL, plan columns 8–9, rows 4–8, exactly above the ground-floor staircase: the open well of the stair, steps descending toward the street, enclosed by a solid wall on its left side and at its bottom end, so the stair can be reached only from the landing.
+- THE GALLERY, the rest of the floor, plan columns 1–7, rows 3–11, and columns 8–9, rows 9–11: one long room with a worn patterned carpet runner down its middle, two rows of glass-topped wooden DISPLAY CASES of ship models along the runner, framed sea charts on the walls, and FOUR tall WINDOWS evenly spaced in the street wall. No other windows anywhere.
+SKYLIGHTS: each skylight is glass panes in the ROOF, drawn from above as a square of leaded glass panes lying over the middle of the floor it lights, with a faint pool of pale moonlight on the boards beneath. A skylight NEVER touches, sits in or replaces any wall, and there are NO windows in any back or side wall.
+Light every floor evenly and clearly, like any battle map. Wooden floorboards on both floors.
+CRITICAL:
+NO people, NO figures, NO creatures anywhere.
+NO text, NO lettering, NO labels, NO numbers, NO grid lines, NO grid squares, NO compass rose, NO scale bar, NO cartouche, NO border or frame.
+NO perspective, NO visible wall faces, NO side view, NO isometric view, NO sky, NO roof drawn over the rooms (except the two skylights as described).
+Style: painterly hand-painted fantasy cartography, warm muted earth palette of oak, plaster, slate and brass, consistent with classic Greyhawk-era D&D module battle maps.`;
 
 const JOBS = [
   // ============== REMEDIATION PLAN — Phase C city maps ==============
@@ -3288,7 +3320,7 @@ ${ART_STYLE}`,
   {
     id: "p6-aerel-mossen-portrait",
     tier: 24,
-    out: "assets/portraits/aerel-mossen-portrait.png",
+    out: "assets/portraits/aerel-brasten-portrait.png",
     size: "1024x1536",
     quality: "high",
     prompt: `Portrait of AEREL MOSSEN, proprietor of the Brass Crow counting-house in Greyhawk City's Foreign Quarter. Fifties, half-Aerdy by maternal line, fee-driven and fearful but not conspiracy-aligned.
@@ -3549,8 +3581,8 @@ Walls drawn in heavy black ink to suggest old stone. Water in the channel render
     sourceFromExisting: "assets/portraits/kethren-ilvath-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#3a3a48", highlight: "#7c7c88", shadow: "#080810" } /* deep grey-bone */ },
-  { id: "p6-aerel-mossen-token",      tier: 26, out: "assets/tokens/aerel-mossen-token.png",
-    sourceFromExisting: "assets/portraits/aerel-mossen-portrait.png", skipGeneration: true,
+  { id: "p6-aerel-mossen-token",      tier: 26, out: "assets/tokens/aerel-brasten-token.png",
+    sourceFromExisting: "assets/portraits/aerel-brasten-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#7a4a3a", highlight: "#b08070", shadow: "#1a0808" } /* brass crow oxblood */ },
   { id: "p6-wenna-roost-token",       tier: 26, out: "assets/tokens/wenna-roost-token.png",
@@ -3893,7 +3925,7 @@ ${ART_STYLE}`,
   {
     id: "polish-halver-onn-portrait",
     tier: 27,
-    out: "assets/portraits/halver-onn-portrait.png",
+    out: "assets/portraits/berrin-onn-portrait.png",
     size: "1024x1536",
     quality: "high",
     prompt: `Portrait of HALVER ONN, a civic functionary or commercial firm partner; wears polished commercial dress.
@@ -3906,8 +3938,8 @@ Three-quarter view from waist up. Plain, period-appropriate background suited to
 ${ART_STYLE}`,
     postProcess: null,
   },
-  { id: "polish-halver-onn-token", tier: 29, out: "assets/tokens/halver-onn-token.png",
-    sourceFromExisting: "assets/portraits/halver-onn-portrait.png", skipGeneration: true,
+  { id: "polish-halver-onn-token", tier: 29, out: "assets/tokens/berrin-onn-token.png",
+    sourceFromExisting: "assets/portraits/berrin-onn-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#7a6a48", highlight: "#b09a70", shadow: "#1a1408" } /* noble */ },
   {
@@ -4133,7 +4165,7 @@ ${ART_STYLE}`,
   {
     id: "polish-lyla-vesh-portrait",
     tier: 27,
-    out: "assets/portraits/lyla-vesh-portrait.png",
+    out: "assets/portraits/serrin-thale-portrait.png",
     size: "1024x1536",
     quality: "high",
     prompt: `Portrait of LYLA VESH, a civic functionary or commercial firm partner; wears polished commercial dress.
@@ -4146,8 +4178,8 @@ Three-quarter view from waist up. Plain, period-appropriate background suited to
 ${ART_STYLE}`,
     postProcess: null,
   },
-  { id: "polish-lyla-vesh-token", tier: 29, out: "assets/tokens/lyla-vesh-token.png",
-    sourceFromExisting: "assets/portraits/lyla-vesh-portrait.png", skipGeneration: true,
+  { id: "polish-lyla-vesh-token", tier: 29, out: "assets/tokens/serrin-thale-token.png",
+    sourceFromExisting: "assets/portraits/serrin-thale-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#7a6a48", highlight: "#b09a70", shadow: "#1a1408" } /* noble */ },
   {
@@ -4773,7 +4805,7 @@ ${ART_STYLE}`,
   {
     id: "polish-master-wenra-holst-portrait",
     tier: 28,
-    out: "assets/portraits/sandbox/master-wenra-holst-portrait.png",
+    out: "assets/portraits/sandbox/master-orrin-tamber-portrait.png",
     size: "1024x1536",
     quality: "high",
     prompt: `Portrait of MASTER WENRA HOLST, a ordinary working person.
@@ -4786,8 +4818,8 @@ Three-quarter view from waist up. Plain, period-appropriate background suited to
 ${ART_STYLE}`,
     postProcess: null,
   },
-  { id: "polish-master-wenra-holst-token", tier: 29, out: "assets/tokens/sandbox/master-wenra-holst-token.png",
-    sourceFromExisting: "assets/portraits/sandbox/master-wenra-holst-portrait.png", skipGeneration: true,
+  { id: "polish-master-wenra-holst-token", tier: 29, out: "assets/tokens/sandbox/master-orrin-tamber-token.png",
+    sourceFromExisting: "assets/portraits/sandbox/master-orrin-tamber-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#5a544a", highlight: "#9a8e74", shadow: "#1a1408" } /* commoner */ },
   {
@@ -4953,7 +4985,7 @@ ${ART_STYLE}`,
   {
     id: "polish-sergeant-doral-hurst-portrait",
     tier: 28,
-    out: "assets/portraits/sandbox/sergeant-doral-hurst-portrait.png",
+    out: "assets/portraits/sandbox/sergeant-edwin-pask-portrait.png",
     size: "1024x1536",
     quality: "high",
     prompt: `Portrait of SERGEANT DORAL HURST, a weathered career soldier in plain leather or coat.
@@ -4966,8 +4998,8 @@ Three-quarter view from waist up. Plain, period-appropriate background suited to
 ${ART_STYLE}`,
     postProcess: null,
   },
-  { id: "polish-sergeant-doral-hurst-token", tier: 29, out: "assets/tokens/sandbox/sergeant-doral-hurst-token.png",
-    sourceFromExisting: "assets/portraits/sandbox/sergeant-doral-hurst-portrait.png", skipGeneration: true,
+  { id: "polish-sergeant-doral-hurst-token", tier: 29, out: "assets/tokens/sandbox/sergeant-edwin-pask-token.png",
+    sourceFromExisting: "assets/portraits/sandbox/sergeant-edwin-pask-portrait.png", skipGeneration: true,
     postProcess: "round-token-512",
     ring: { base: "#5a4a3a", highlight: "#988070", shadow: "#1a0808" } /* veteran */ },
   {
@@ -6634,33 +6666,37 @@ ${ART_STYLE}`,
   {
     id: "royal-museum-map",
     tier: 52,
-    out: "assets/maps/royal-museum.webp",
+    out: "assets/maps/royal-museum-v2.webp",
     size: "1536x1024",
     quality: "high",
     postProcess: "battlemap",
     grid: { cols: 24, rows: 16, px: 100 },
-    prompt: `Hand-painted TOP-DOWN battle map for a tabletop RPG: TWO FLOORS of the same small, old, narrow stone townhouse that serves as a city MUSEUM, shown SIDE BY SIDE as two separate cutaway floor plans viewed from directly overhead at ninety degrees, orthographic, no perspective, no tilt.
-SCALE: the whole image represents an area 120 feet wide by 80 feet tall. Each floor plan is the SAME building footprint, about 45 feet wide and 65 feet deep. The LEFT plan is the GROUND FLOOR; the RIGHT plan is the UPPER FLOOR. Both plans are oriented the same way, with the STREET FRONT at the BOTTOM, and both sit side by side at the same height with a clear gap between them.
-Thick dark stone outer walls; thinner plastered inner walls; every doorway drawn as a clear gap holding a wooden door.
-LEFT PLAN — GROUND FLOOR:
-- Across the front (bottom): an ENTRANCE HALL with tall double front doors centred in the street wall, a high wooden keeper's desk, a coat rack and a small iron donation box on a post. Beside the front doors, low in the street wall, a small square iron COAL-CHUTE hatch.
-- Left middle: the WRECK ROOM, a long room holding a huge carved wooden ship's FIGUREHEAD of a crowned woman lying on trestles, two great iron anchors, a ship's bell hung on a timber frame, coils of old cable and a broken ship's wheel.
-- Right middle: the STAIR HALL, with a wide wooden STAIRCASE drawn as steps rising toward the back of the house, and a small door under it leading down to a cellar stair.
-- Back left: the WARDENS' ROOM — two narrow cots, a small table with a lantern and playing cards, a stool, a cold hearth, and a long BELL-PULL rope hanging on the wall.
-- Back right: the KEEPER'S OFFICE — a desk piled with papers and ledgers, tall cabinets, a small iron strongbox, a narrow cot.
-- A short rear passage between the two back rooms ends at a BACK DOOR opening onto a small walled BACK YARD (at the top of the left plan) with a rain barrel, a privy and a narrow gate in its far wall.
-RIGHT PLAN — UPPER FLOOR:
-- Most of the floor is THE GALLERY: one long room with three tall WINDOWS in the street wall (bottom) and two rows of glass-topped wooden DISPLAY CASES down its length; ship models on stands, a tall arch made from a whale's jawbone, framed sea charts on the walls.
-- At the back of the gallery (top), a raised alcove up two shallow steps holds a single ROUND GLASS-DOMED PEDESTAL CASE alone in the centre, directly beneath a square SKYLIGHT drawn as panes of glass in the roof; a few small cases stand around the alcove walls.
-- On the right side, the STAIR HEAD where the staircase from below arrives, opening into the gallery through a wide ARCHWAY; above the stair head, a second, smaller SKYLIGHT.
-- In the back right corner, a small WORKROOM with a workbench, tools, open packing crates and straw.
-OUTSIDE THE PLANS: along the full bottom edge of the image, a strip of wet COBBLED STREET in front of both plans. Everything else around and between the plans is a plain flat dark slate-grey background.
-Light every floor evenly and clearly, like any battle map. Wooden floorboards on the ground floor, a worn patterned carpet runner down the gallery.
-CRITICAL:
-NO people, NO figures, NO creatures anywhere.
-NO text, NO lettering, NO labels, NO numbers, NO grid lines, NO grid squares, NO compass rose, NO scale bar, NO cartouche, NO border or frame.
-NO perspective, NO side view, NO sky, NO roof drawn over the rooms (except the two skylights as described).
-Style: painterly hand-painted fantasy cartography, warm muted earth palette of oak, plaster, slate and brass, consistent with classic Greyhawk-era D&D module battle maps.`,
+    prompt: ROYAL_MUSEUM_SPEC,
+  },
+  {
+    // Targeted fixes on the v2 render (assets/_raw/royal-museum-v2-base.png, the 1536x1024 raw of royal-museum-v2.webp).
+    // Run with --refine N: every pass is an edit of the v2 image, so the layout that already works is kept.
+    id: "royal-museum-map-fix",
+    tier: 52,
+    out: "assets/maps/royal-museum-fix.webp",
+    size: "1536x1024",
+    quality: "high",
+    postProcess: "battlemap",
+    grid: { cols: 24, rows: 16, px: 100 },
+    referenceImages: ["assets/_raw/royal-museum-v2-base.png"],
+    prompt: `REVISE THE SUPPLIED IMAGE. It is this battle map, already correct in layout. Keep its composition, both floor plans, every wall, door, room, staircase, window and prop exactly where they are, at the same size and in the same style, and change ONLY what the FIXES below require.
+
+FIXES:
+1. UPPER FLOOR, THE ALCOVE (top left of the right plan): the square glass SKYLIGHT currently sits against the back wall. Move it so it lies directly over the round glass-domed pedestal case, centred on it, with at least a square of open floor between the skylight and every wall. Draw it as leaded glass panes lying flat over the floor, with a faint pool of pale moonlight on the pedestal and the boards around it. Nothing remains at the skylight's old place by the back wall but plain floor and wall.
+2. GROUND FLOOR, bottom right corner of the entrance hall: the open stone arch with spiral cellar steps must become a closed CELLAR DOOR. Enclose the top of the cellar stair in a small square closet of thin inner wall in that corner, against the right outer wall and the street wall, and set a small closed wooden ARCHED DOOR in the closet's left side, facing into the entrance hall. The spiral steps must not be visible.
+3. GROUND FLOOR, the street wall to the right of the front doors: remove the iron floor grate that lies on the entrance-hall floorboards. Put the COAL-CHUTE hatch IN the thickness of the stone street wall itself at that same spot: a small square iron hatch about two feet across, set into the outer face of the wall, seen from the street side. The entrance-hall floor there is plain boards.
+4. GROUND FLOOR, where the narrow rear passage meets the top of the Wreck Room: remove that wooden door. The passage opens straight into the Wreck Room through an empty gap with no door.
+5. UPPER FLOOR, right side: the small walled-off empty space below the stairwell, between the stairwell's bottom wall and the street wall, must become open gallery floor. Remove the wall on its left side so it joins the gallery. Keep the stairwell's own walls.
+6. UPPER FLOOR: remove the tall framed chart that stands at an angle against the left side of the stairwell wall. Sea charts hang flat on the outer walls only.
+
+Everything else stays exactly as it is. For reference, this is the full specification the map was drawn to:
+
+` + ROYAL_MUSEUM_SPEC,
   },
   // ============== TIER 53 — First Travel Intermission: the rest of Gradsul (v1.9.9) ==============
   // The eleven named Gull's Job NPCs that shipped on icons/svg/mystery-man.svg, plus one face for the
@@ -6939,6 +6975,279 @@ ${ART_STYLE}`,
     // Sea Mages' blue and silver.
     ring: { base: "#24456b", highlight: "#c4d6ea", shadow: "#0a1322" },
   },
+  // ============== TIER 54/55 — v2 pass: the last actors on stock art (portraits + ringed tokens) ==============
+  {
+    id: "v2-mistress-lyra-vellanen-portrait",
+    tier: 54,
+    out: "assets/portraits/mistress-lyra-vellanen-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of MISTRESS LYRA VELLANEN, senior commercial-court advocate of Rel Astra and coordinator of a quiet network of honest lawyers.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A woman in her late fifties: tall, thin, deliberate. Iron-grey hair drawn back severely. A charcoal advocate's coat of fine wool over crisp white linen; at the collar a small gold-and-jet pin of the commercial court (an abstract scale-and-quill device). Polite, slightly chilly expression; she is listening, not speaking. One hand rests on a closed folio of court filings tied with dark ribbon.
+
+Three-quarter view from waist up. Background: an advocate's chambers in late afternoon light: tall shelves of bound case-rolls, a leaded window, dark panelling. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-mistress-lyra-vellanen-token", tier: 55, out: "assets/tokens/mistress-lyra-vellanen-token.png",
+    sourceFromExisting: "assets/portraits/mistress-lyra-vellanen-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#7a6a48", highlight: "#b09a70", shadow: "#1a1408" } /* noble */ },
+  {
+    id: "v2-pretor-halvard-tess-portrait",
+    tier: 54,
+    out: "assets/portraits/pretor-halvard-tess-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of PRETOR HALVARD TESS, a retired imperial customs officer turned arbitrator in the port of Hardby — the quiet money behind a network of honest lawyers.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A man of sixty-two: heavy shoulders, a soft kind face, a greying beard neatly kept. A dark green wool coat, a gold chain across the waistcoat, a small retired-customs pin at the lapel (an anchor-and-seal device). He leans lightly on a cane he does not strictly need. Warm, careful expression: a man who trusts more carefully than he would like.
+
+Three-quarter view from waist up. Background: an arbitrator's parlour, a window onto masts and a grey harbour, a table with a sealed bundle of papers. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-pretor-halvard-tess-token", tier: 55, out: "assets/tokens/pretor-halvard-tess-token.png",
+    sourceFromExisting: "assets/portraits/pretor-halvard-tess-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#7a6a48", highlight: "#b09a70", shadow: "#1a1408" } /* noble */ },
+  {
+    id: "v2-senior-magister-olen-drask-portrait",
+    tier: 54,
+    out: "assets/portraits/senior-magister-olen-drask-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of SENIOR MAGISTER OLEN DRASK, an old scholar of commercial law whose weapon is a monograph.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A man in his late seventies: small, slight, very upright. Bald with a white fringe. Cold pale-blue eyes. A plain black academic gown over a dark coat; ink on the fingers of his right hand; a manuscript page held loosely. Expression: exact, unsentimental, a little impatient.
+
+Three-quarter view from waist up. Background: a college study crowded with manuscripts and a reading-stand, one tall window, winter light. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-senior-magister-olen-drask-token", tier: 55, out: "assets/tokens/senior-magister-olen-drask-token.png",
+    sourceFromExisting: "assets/portraits/senior-magister-olen-drask-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a4a7a", highlight: "#7898c8", shadow: "#08101c" } /* mage */ },
+  {
+    id: "v2-dalmor-vetch-portrait",
+    tier: 54,
+    out: "assets/portraits/dalmor-vetch-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of DALMOR VETCH, a retired mine surveyor of the city guild — blunt, suspicious, and owed money.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A man in his late sixties: short, sturdy, weathered. The ring finger and little finger of his RIGHT hand are missing (an old winch accident); that hand, with only a thumb and two fingers, rests on the head of a heavy walking-stick and is clearly visible. Working wool, a plain leather jerkin, a muffler against the cold. Expression: unimpressed.
+
+Three-quarter view from waist up. Background: a cramped back room in winter: rolled survey maps in racks, a plumb-line and brass dividers on the table, frost on a small window. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-dalmor-vetch-token", tier: 55, out: "assets/tokens/dalmor-vetch-token.png",
+    sourceFromExisting: "assets/portraits/dalmor-vetch-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#5a544a", highlight: "#9a8e74", shadow: "#1a1408" } /* commoner */ },
+  {
+    id: "v2-yorth-pell-portrait",
+    tier: 54,
+    out: "assets/portraits/yorth-pell-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of YORTH PELL, an underclerk in a mining guild's record office — ambitious, underpaid, and in over his head.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A man in his mid-twenties, thin and tired. Ink-stained fingers, a neat but threadbare clerk's coat, paper sleeve-guards over the cuffs. He holds a ledger against his chest like a shield and looks slightly past the viewer, as if listening for a footstep.
+
+Three-quarter view from waist up. Background: a record room in the evening: pigeon-holes of claim rolls, a copying desk with two candles. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-yorth-pell-token", tier: 55, out: "assets/tokens/yorth-pell-token.png",
+    sourceFromExisting: "assets/portraits/yorth-pell-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#5a544a", highlight: "#9a8e74", shadow: "#1a1408" } /* commoner */ },
+  {
+    id: "v2-hired-greyhawk-tough-portrait",
+    tier: 54,
+    out: "assets/portraits/hired-greyhawk-tough-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of A HIRED CITY TOUGH — muscle paid by the day, loyal to nobody.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A big, heavy-set man in his thirties with a broken nose and a shaved head. A quilted winter jack with a mail collar, a scarred iron warhammer resting on one shoulder, a leather cap tucked in the belt. Expression: bored, watchful, waiting to be told who.
+
+Three-quarter view from waist up. Background: a snow-dusted alley under old city walls at dusk, the glow of a brazier off-frame. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-hired-greyhawk-tough-token", tier: 55, out: "assets/tokens/hired-greyhawk-tough-token.png",
+    sourceFromExisting: "assets/portraits/hired-greyhawk-tough-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a3a3a", highlight: "#6a6a6a", shadow: "#080808" } /* thug */ },
+  {
+    id: "v2-record-burner-portrait",
+    tier: 54,
+    out: "assets/portraits/record-burner-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of THE RECORD-BURNER — an operative who destroys documents, dressed to be mistaken for a junior advocate or a guild scrivener.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A woman in her thirties, plain and forgettable by design: a sober grey scrivener's coat, hair pinned under a cap, a document satchel on a long strap. The only tell: fine grey ash on her fingertips and cuff, and a curl of paper crumbling to ash in her bare palm with the faintest ember at its edge (subtle: no flames, no aura). Expression: calm, attentive, already finished.
+
+Three-quarter view from waist up. Background: a dim records room, shelves in shadow. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-record-burner-token", tier: 55, out: "assets/tokens/record-burner-token.png",
+    sourceFromExisting: "assets/portraits/record-burner-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a4a7a", highlight: "#7898c8", shadow: "#08101c" } /* mage */ },
+  {
+    id: "v2-route-cleanser-agent-portrait",
+    tier: 54,
+    out: "assets/portraits/route-cleanser-agent-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of A ROUTE-CLEANSER — a quiet professional who erases things: marks, papers, witnesses.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+Lean, of no memorable age, dressed not to be noticed: a working mason's leather apron over grey wool, a small mallet and a roll of cold chisels at the belt, a short blade, a light crossbow slung behind. Stone dust on the forearms. Ordinary human face half in shadow under a plain hood; neutral expression.
+
+Three-quarter view from waist up. Background: a weathered waymark stone on a winter hillside, one face of it freshly chiselled blank. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-route-cleanser-agent-token", tier: 55, out: "assets/tokens/route-cleanser-agent-token.png",
+    sourceFromExisting: "assets/portraits/route-cleanser-agent-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a3a48", highlight: "#7c7c88", shadow: "#080810" } /* spy */ },
+  {
+    id: "v2-silent-scout-portrait",
+    tier: 54,
+    out: "assets/portraits/silent-scout-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of THE SILENT SCOUT — an assassin who enters quietly, marks a target, and is gone before anyone wakes.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+Slight and hooded, the lower face hidden by a grey wool scarf; only calm human eyes visible. Close-fitting dark-grey winter clothing with no metal that could catch light; a thin grappling line coiled at the hip, a roll of slim tools, a single long needle held low between two gloved fingers. Crouched, perfectly still.
+
+Three-quarter view from waist up. Background: a frosted slate rooftop at night, one lit window far below. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-silent-scout-token", tier: 55, out: "assets/tokens/silent-scout-token.png",
+    sourceFromExisting: "assets/portraits/silent-scout-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a3a48", highlight: "#7c7c88", shadow: "#080810" } /* spy */ },
+  {
+    id: "v2-mooncurser-cutter-portrait",
+    tier: 54,
+    out: "assets/portraits/mooncurser-cutter-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of A MOONCURSER — one of a harbour town's rooftop crew, wreckers' grandchildren.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+About twenty, wiry and sharp-eyed, in a tarred sailor's jacket and soft shoes, a cutting knife on a lanyard, a coil of line over one shoulder. Perched easily on a roof-ridge with half a grin.
+
+Three-quarter view from waist up. Background: wet slate roofs and chimney pots of a port at night, masts and a low moon behind cloud. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-mooncurser-cutter-token", tier: 55, out: "assets/tokens/mooncurser-cutter-token.png",
+    sourceFromExisting: "assets/portraits/mooncurser-cutter-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a3a48", highlight: "#7c7c88", shadow: "#080810" } /* spy */ },
+  {
+    id: "v2-museum-night-warden-portrait",
+    tier: 54,
+    out: "assets/portraits/museum-night-warden-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of A NIGHT WARDEN of a royal museum — an old marine past sixty, kind to children and suspicious of everyone else.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+White-stubbled and stout, in a faded blue watch-coat with brass buttons. He holds a lantern up in one hand; a short curved hanger hangs at his belt and he has no intention of drawing it; a ring of keys. Expression: mild suspicion.
+
+Three-quarter view from waist up. Background: a museum gallery at night: glass cases, a ship's figurehead in shadow, lantern light pooling on a tiled floor. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-museum-night-warden-token", tier: 55, out: "assets/tokens/museum-night-warden-token.png",
+    sourceFromExisting: "assets/portraits/museum-night-warden-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#5a544a", highlight: "#9a8e74", shadow: "#1a1408" } /* commoner */ },
+  {
+    id: "v2-gradsul-watchman-portrait",
+    tier: 54,
+    out: "assets/portraits/gradsul-watchman-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of A CITY WATCHMAN of a great port — mostly honest, mostly sober.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A solid man in his thirties in a plain grey-green watch tabard over a padded jack, a cudgel in hand, a brass whistle on a cord at his neck, an iron-banded lantern at his belt. Rain on his shoulders. Expression: weary and professional.
+
+Three-quarter view from waist up. Background: a wet cobbled quayside street at night, warehouse fronts, a hanging inn-sign in silhouette. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-gradsul-watchman-token", tier: 55, out: "assets/tokens/gradsul-watchman-token.png",
+    sourceFromExisting: "assets/portraits/gradsul-watchman-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#5a5a6a", highlight: "#94949c", shadow: "#0a0a14" } /* guard */ },
+  {
+    id: "v2-weighers-tough-portrait",
+    tier: 54,
+    out: "assets/portraits/weighers-tough-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    prompt: `Portrait of ONE OF THE WEIGHER'S MEN — a porter-gang bruiser from a harbour weigh-house.
+Modern high-fantasy illustration / digital concept art for tabletop RPG (D&D 5e / Tales of the Valiant book interior style). NOT 19th-century oil painting.
+
+A very big man with a porter's leather shoulder-pad, rolled sleeves and a canvas apron, a short leather sap hanging from his fist. Flat, incurious expression; no imagination at all.
+
+Three-quarter view from waist up. Background: the arch of a public weigh-house with great iron scales in shadow, bales and barrels. Atmosphere over ornament. NO floating particles, NO glowing magic effects, NO text or lettering anywhere, NO pointed ears or other non-human features.
+
+${ART_STYLE}`,
+    postProcess: null,
+  },
+  { id: "v2-weighers-tough-token", tier: 55, out: "assets/tokens/weighers-tough-token.png",
+    sourceFromExisting: "assets/portraits/weighers-tough-portrait.png", skipGeneration: true,
+    postProcess: "round-token-512",
+    ring: { base: "#3a3a3a", highlight: "#6a6a6a", shadow: "#080808" } /* thug */ },
+  // ============== TIER 56 — v2 pass: one correction by edit ==============
+  // Vetch's right hand is the detail a GM will describe; the first render gave him one finger too many.
+  {
+    id: "v2-dalmor-vetch-portrait-hand",
+    tier: 56,
+    out: "assets/portraits/dalmor-vetch-portrait.png",
+    size: "1024x1536",
+    quality: "high",
+    referenceImages: ["assets/portraits/dalmor-vetch-portrait.png"],
+    prompt: `Edit this painting and change ONLY the old man's hand that rests on the head of the walking-stick. That hand must have exactly a thumb, an index finger and a middle finger. The ring finger and the little finger are missing: an old injury, long healed, two smooth weathered stumps at the knuckles where they were. The thumb and the two remaining fingers grip the stick naturally. Keep everything else exactly as it is: the face, the beard, the red muffler, the leather jerkin, the room, the lighting, the brushwork, the framing.`,
+    postProcess: null,
+  },
 ];
 
 // ----------------- engine -----------------
@@ -6951,6 +7260,9 @@ const onlyIds = args.includes("--only")
 const dryRun = args.includes("--dry-run");
 
 const apiKey = process.env.OPENAI_API_KEY;
+// The image model. gpt-image-2 and earlier are being retired; 2.6 Flare takes the same
+// endpoints, sizes and quality values, so nothing else in a job changes.
+const IMAGE_MODEL = process.env.IMAGE_MODEL || "gpt-image-2.6-flare";
 
 // ----------------- refine: critique-and-regenerate loop -----------------
 //
@@ -7319,7 +7631,7 @@ async function refineJob(job, rawPath) {
   let prompt = job.prompt;
   let mode = "generate";
   let prev = null;
-  console.log(`→ ${job.id}: refine x${refinePasses} with ${criticModel} (gpt-image-2, ${job.size}, ${job.quality}) · rubric: ${rubric.map((c) => c.key).join(", ")}`);
+  console.log(`→ ${job.id}: refine x${refinePasses} with ${criticModel} (${IMAGE_MODEL}, ${job.size}, ${job.quality}) · rubric: ${rubric.map((c) => c.key).join(", ")}`);
   console.log(`  passes: ${path.relative(ROOT, dir)}/`);
 
   for (let n = 0; n <= refinePasses; n++) {
@@ -7420,7 +7732,7 @@ async function generateOne(job) {
     // A job with referenceImages goes to /v1/images/edits with multipart upload,
     // so the model grounds character likenesses in those portraits.
     const refs = jobRefs(job);
-    console.log(`→ ${job.id}: calling gpt-image-2 (${job.size}, ${job.quality})${refs.length ? ` with ${refs.length} reference image(s)` : ""}...`);
+    console.log(`→ ${job.id}: calling ${IMAGE_MODEL} (${job.size}, ${job.quality})${refs.length ? ` with ${refs.length} reference image(s)` : ""}...`);
     fs.writeFileSync(rawPath, await callImageApi({ prompt: job.prompt, size: job.size, quality: job.quality, background: job.background, images: refs }));
     console.log(`  raw saved: ${rawPath}`);
   }
@@ -7438,13 +7750,13 @@ function readImageInput(entry) {
   return { mime: "image/png", ...entry };
 }
 
-// One gpt-image-2 call, returning the PNG bytes. With input images it uses
+// One image-model call, returning the PNG bytes. With input images it uses
 // /v1/images/edits; without, /v1/images/generations.
 async function callImageApi({ prompt, size, quality, background, images = [] }) {
   let res;
   if (images.length) {
     const form = new FormData();
-    form.append("model", "gpt-image-2");
+    form.append("model", IMAGE_MODEL);
     form.append("prompt", prompt);
     form.append("n", "1");
     form.append("size", size);
@@ -7460,7 +7772,7 @@ async function callImageApi({ prompt, size, quality, background, images = [] }) 
     });
   } else {
     const body = {
-      model: "gpt-image-2",
+      model: IMAGE_MODEL,
       prompt,
       n: 1,
       size,
@@ -7479,7 +7791,7 @@ async function callImageApi({ prompt, size, quality, background, images = [] }) 
   }
   if (!res.ok) {
     const text = await res.text();
-    throw new Error(`gpt-image-2 ${res.status}: ${text.slice(0, 500)}`);
+    throw new Error(`${IMAGE_MODEL} ${res.status}: ${text.slice(0, 500)}`);
   }
   const data = await res.json();
   const b64 = data?.data?.[0]?.b64_json;

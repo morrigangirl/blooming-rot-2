@@ -1,0 +1,197 @@
+{
+  "_key": "!journal!BR2P8PortraitJrn",
+  "_id": "BR2P8PortraitJrn",
+  "name": "Phase 8 — NPC Portraits",
+  "pages": [
+    {
+      "_key": "!journal.pages!BR2P8PortraitJrn.BR2P8PoPgIndex00",
+      "_id": "BR2P8PoPgIndex00",
+      "name": "The Cast at a Glance",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Phase 8 &mdash; The Cast</h1><p><em>Every Phase 8 NPC with committed art, one to a page, alphabetical. Use it to put a face to a name mid-scene without opening four journals.</em></p><p><strong>Showing a face to the table.</strong> Click the portrait itself and use <em>Show Players</em> from the image popout &mdash; that shares the picture alone. Do <em>not</em> share the page: the text under each portrait is written for you, not for them.</p><p>The rest of the working crew &mdash; the record-burner, the hired toughs, the cleansers and the scout &mdash; are Phase 7 sheets, and their faces are in @UUID[Compendium.blooming-rot-2.phase-7-journals.JournalEntry.BR2P7PortraitJrn]{Phase 7 — NPC Portraits}. <strong>One name here has no face:</strong> Garrold Eft, the Yeomanry surveyor in the side passage, has been there since 542 CY. What the party finds of him is a satchel with a brass tag.</p><table><thead><tr><th>Who</th><th>In one line</th></tr></thead><tbody><tr><td><strong>Deep-Route Courier</strong></td><td>A sealed letter, and a door to go through.</td></tr><tr><td><strong>Route-Cleaner Lead</strong></td><td>Comes out first, alone, and offers the road home.</td></tr><tr><td><strong>Stone-Witness</strong></td><td>Wakes only if the door is forced. It does not attack first.</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P8PortraitJrn.BR2P8Po5dc165033",
+      "_id": "BR2P8Po5dc165033",
+      "name": "Deep-Route Courier",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Deep-Route Courier</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/deep-route-courier-portrait.png\" alt=\"Portrait of Deep-Route Courier\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Passing through Tarnsmere with a sealed letter for somewhere below. In the Old Guardroom at Lockdown 4&ndash;5: shoots for two rounds from the head of the descent corridor, then opens the Permission Door by channel and goes through. House CR 7. Everything else in that room is there to buy the courier time.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P8PortraitJrn.BR2P8Po8440028fe",
+      "_id": "BR2P8Po8440028fe",
+      "name": "Route-Cleaner Lead",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Route-Cleaner Lead</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/route-cleaner-lead-portrait.png\" alt=\"Portrait of Route-Cleaner Lead\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Leads the working crew at Tarnsmere. Clean hands, a polished cudgel at the belt, an expensive, discreet blade under a long coat, a hand crossbow nobody sees until it is needed, and a leather case of paperwork. House CR 5. The Lead comes out first, alone, hands visible, and offers the party the road home, and means it. The orders are explicit: lethal at the surface only, and nobody follows the party below the hearth.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P8PortraitJrn.BR2P8Po9b85946e7",
+      "_id": "BR2P8Po9b85946e7",
+      "name": "Stone-Witness",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Stone-Witness</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/stone-witness-portrait.png\" alt=\"Portrait of Stone-Witness\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Three feet of dressed stone with a tablet for a face, which steps out of its recess only if the Permission Door is forced. It stands between the party and the slab and watches. It attacks anything that touches the slab or the counters again, and it does not stop while the door is open and unpaid for. House CR 9. It does not pass the lintel: a party that goes through and keeps going is not followed.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 5500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "phase": 8
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "categories": []
+}

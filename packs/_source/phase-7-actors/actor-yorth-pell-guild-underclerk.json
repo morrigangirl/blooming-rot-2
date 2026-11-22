@@ -2,7 +2,7 @@
   "_id": "BR2P7A04f9325594",
   "name": "Yorth Pell (Guild underclerk)",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/portraits/commoner-01.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/yorth-pell-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -532,7 +532,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/commoner-*.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/yorth-pell-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,
@@ -608,7 +608,7 @@
       }
     },
     "flags": {},
-    "randomImg": true,
+    "randomImg": false,
     "turnMarker": {
       "mode": 1,
       "animation": null,

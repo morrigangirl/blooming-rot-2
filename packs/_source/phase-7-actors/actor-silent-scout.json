@@ -2,7 +2,7 @@
   "_id": "BR2P7Aeaf818d1b4",
   "name": "Silent Scout",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/portraits/scout.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/silent-scout-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -22,6 +22,15 @@
         }
       },
       "dex": {
+        "value": 18,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
         "value": 14,
         "proficient": 0,
         "max": null,
@@ -30,18 +39,9 @@
           "save": ""
         }
       },
-      "con": {
-        "value": 12,
-        "proficient": 0,
-        "max": null,
-        "bonuses": {
-          "check": "",
-          "save": ""
-        }
-      },
       "int": {
-        "value": 11,
-        "proficient": 0,
+        "value": 16,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -49,7 +49,7 @@
         }
       },
       "wis": {
-        "value": 13,
+        "value": 11,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -58,7 +58,7 @@
         }
       },
       "cha": {
-        "value": 11,
+        "value": 10,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -101,7 +101,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -231,7 +231,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -244,7 +244,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -296,7 +296,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -322,7 +322,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 16,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 16,
-        "max": 16,
+        "value": 97,
+        "max": 97,
         "temp": null,
         "tempmax": null,
-        "formula": "3d8 + 3"
+        "formula": "15d8 + 30"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Silent Scout</h2><p><em>Used at Node 7 (field reconnaissance) and as the lead element of the Clock 2 extraction.</em></p><p>Equipped with poison needle, climbing tools, lockpicks, and a thin grappling line. Their job is to enter quietly, mark a target, and leave before anyone wakes.</p><p><em>Stat block: Scout (CR 1/2) with poison needle and silent step.</em></p>",
+        "value": "<h2>Silent Scout</h2><p><em>Used at Node 7 (field reconnaissance) and as the lead element of the Clock 2 extraction.</em></p><p>Equipped with poison needle, climbing tools, lockpicks, and a thin grappling line. Their job is to enter quietly, mark a target, and leave before anyone wakes.</p><p><em>Stat block: Assassin (MM 2024, CR 8, 3,900 XP). AC 16, HP 97; three attacks a turn at +7, each carrying poison; Assassinate, Evasion, Cunning Action. Comes for the prisoner, not the party, and goes when the prisoner is dead or taken.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 0.5,
+      "cr": 8,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -537,7 +537,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/scout.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/silent-scout-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,
@@ -631,7 +631,7 @@
       "img": "modules/dnd-players-handbook/assets/icons/items/shortsword.webp",
       "system": {
         "description": {
-          "value": "",
+          "value": "<p>On a hit the target also takes 17 (5d6) Poison damage and has the Poisoned condition until the start of the scout's next turn.</p>",
           "chat": ""
         },
         "price": {
@@ -789,7 +789,25 @@
                 "bonus": ""
               },
               "includeBase": true,
-              "parts": []
+              "parts": [
+                {
+                  "number": 5,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "poison"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
             },
             "uses": {
               "spent": 0,
@@ -845,7 +863,7 @@
       "img": "modules/dnd-players-handbook/assets/icons/items/longbow.webp",
       "system": {
         "description": {
-          "value": "",
+          "value": "<p>On a hit the target also takes 21 (6d6) Poison damage.</p>",
           "chat": ""
         },
         "price": {
@@ -1004,7 +1022,25 @@
                 "bonus": ""
               },
               "includeBase": true,
-              "parts": []
+              "parts": [
+                {
+                  "number": 6,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "poison"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
             },
             "uses": {
               "spent": 0,
@@ -1210,7 +1246,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes {count} [[/item]] attacks and uses [[/item]].</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three attacks, using [[/item .BR2Ib17b2b1ee6ed]] or [[/item .BR2Idf2d0c1643c2]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -1245,6 +1281,165 @@
       },
       "_stats": {
         "compendiumSource": "Compendium.dnd-monster-manual.features.Item.mmMultiattack000",
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1733432292956,
+        "modifiedTime": 1737515542020,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P7Aeaf818d1b4.BR2I5c2b38e72760",
+      "_id": "BR2I5c2b38e72760",
+      "name": "Assassinate",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p>During the first round of each combat, the [[lookup @name lowercase]] has Advantage on Initiative rolls and on attack rolls against any creature that has not yet taken a turn, and each of those hits deals an extra 14 (4d6) Poison damage.</p>",
+          "chat": ""
+        },
+        "identifier": "assassinate",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "effects": [],
+      "folder": "4T18pEvubPMQLzvD",
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1733432292956,
+        "modifiedTime": 1737515542020,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P7Aeaf818d1b4.BR2Ib8dcf55b249f",
+      "_id": "BR2Ib8dcf55b249f",
+      "name": "Evasion",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p>If the [[lookup @name lowercase]] is subjected to an effect that allows a Dexterity saving throw to take only half damage, it takes no damage on a success and half on a failure. It cannot use this trait while it has the Incapacitated condition.</p>",
+          "chat": ""
+        },
+        "identifier": "evasion",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "effects": [],
+      "folder": "4T18pEvubPMQLzvD",
+      "sort": 500000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1733432292956,
+        "modifiedTime": 1737515542020,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P7Aeaf818d1b4.BR2I4ee21dc07bd5",
+      "_id": "BR2I4ee21dc07bd5",
+      "name": "Cunning Action",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p><strong>Bonus Action.</strong> The [[lookup @name lowercase]] takes the Dash, Disengage, or Hide action.</p>",
+          "chat": ""
+        },
+        "identifier": "cunning-action",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null
+        },
+        "properties": [],
+        "requirements": ""
+      },
+      "effects": [],
+      "folder": "4T18pEvubPMQLzvD",
+      "sort": 600000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
         "duplicateSource": null,
         "coreVersion": "13.351",
         "systemId": "dnd5e",

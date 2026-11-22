@@ -2,7 +2,7 @@
   "_id": "BR2AN9ec5a46b649",
   "name": "Mistress Lyra Vellanen",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/portraits/noble.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/mistress-lyra-vellanen-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Mistress Lyra Vellanen — Aerdy Commercial-Court Advocate</h2><p><em>Senior advocate, Rel Astra. Coordinator of the Aerdy Commercial-Court Network. Late fifties.</em></p><h3>Quick read</h3><ul><li>Tall, thin, deliberate. Charcoal advocate's coat, white linen, gold-and-jet commercial-court pin.</li><li>Polite, slightly chilly. Listens more than she speaks.</li></ul><h3>Motive</h3><p>Stop the route-account practice quietly, through formal court filings that look like ordinary commercial disputes but cumulatively dismantle the conspiracy's surface front.</p><h3>What she offers the party</h3><ul><li>Aerdy court filings against implicated firms.</li><li>Document interpretation (commercial forms, seals).</li><li>A safe house in Rel Astra (one use).</li><li>A formal witness-protection slip (one only, for Phase 6/7).</li><li>Introductions to Pretor Tess and Magister Drask.</li></ul><h3>What she will not do</h3><ul><li>Help the party descend.</li><li>Endanger the Network's cover.</li><li>Speak ill of Caelith.</li></ul><p><em>Stat: Noble (CR 1/8), effective CR 1 for social/research scenes.</em></p>",
+        "value": "<h2>Mistress Lyra Vellanen — Aerdy Commercial-Court Advocate</h2><p><em>Senior advocate, Rel Astra. Coordinator of the Aerdy Commercial-Court Network. Late fifties.</em></p><h3>Quick read</h3><ul><li>Tall, thin, deliberate. Charcoal advocate's coat, white linen, gold-and-jet commercial-court pin.</li><li>Polite, slightly chilly. Listens more than she speaks.</li></ul><h3>Motive</h3><p>Stop the route-account practice quietly, through formal court filings that look like ordinary commercial disputes but cumulatively dismantle the conspiracy's surface front.</p><h3>What she offers the party</h3><ul><li>Aerdi court filings against implicated firms.</li><li>Document interpretation (commercial forms, seals).</li><li>A safe house in Rel Astra (one use).</li><li>A formal witness-protection slip (one only, for Phase 6/7).</li><li>Introductions to Pretor Tess and Magister Drask.</li></ul><h3>What she will not do</h3><ul><li>Help the party descend.</li><li>Endanger the Network's cover.</li><li>Speak ill of Caelith.</li></ul><p><em>Stat: Noble (CR 1/8), effective CR 1 for social/research scenes.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -536,7 +536,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/noble.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/mistress-lyra-vellanen-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,

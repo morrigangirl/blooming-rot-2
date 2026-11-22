@@ -2,7 +2,7 @@
   "_id": "BR2P7Ae5d3195710",
   "name": "Hired Greyhawk Tough",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/journal-art/toughs.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/hired-greyhawk-tough-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -13,7 +13,7 @@
     },
     "abilities": {
       "str": {
-        "value": 15,
+        "value": 17,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -22,15 +22,6 @@
         }
       },
       "dex": {
-        "value": 12,
-        "proficient": 0,
-        "max": null,
-        "bonuses": {
-          "check": "",
-          "save": ""
-        }
-      },
-      "con": {
         "value": 14,
         "proficient": 0,
         "max": null,
@@ -39,8 +30,17 @@
           "save": ""
         }
       },
+      "con": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
       "int": {
-        "value": 10,
+        "value": 11,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 16,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 32,
-        "max": 32,
+        "value": 82,
+        "max": 82,
         "temp": null,
         "tempmax": null,
-        "formula": "5d8 + 10"
+        "formula": "11d8 + 33"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Hired Greyhawk Tough</h2><p><em>Local muscle hired by the route-cleansers for the False Stair ambush and the cistern extraction.</em></p><p>Foreign Quarter or Old Walls native. Paid daily. No loyalty to whoever hired them; will run if their employer runs.</p><p><em>Stat block: Tough/Thug analog (CR 1/2).</em></p>",
+        "value": "<h2>Hired Greyhawk Tough</h2><p><em>Local muscle hired by the route-cleansers for the False Stair ambush and the cistern extraction.</em></p><p>Foreign Quarter or Old Walls native. Paid daily. No loyalty to whoever hired them; will run if their employer runs.</p><p><em>Stat block: Tough Boss (MM 2024, CR 4, 1,100 XP). AC 16, HP 82; two warhammer attacks a turn; Pack Tactics. The rank and file of a hired crew are Warrior Veterans from the Monster Manual.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 0.5,
+      "cr": 4,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -532,14 +532,14 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/tough.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/hired-greyhawk-tough-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -603,7 +603,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -621,7 +621,7 @@
     {
       "_key": "!actors.items!BR2P7Ae5d3195710.BR2I2f5418ecc8ce",
       "_id": "BR2I2f5418ecc8ce",
-      "name": "Mace",
+      "name": "Warhammer",
       "type": "weapon",
       "img": "modules/dnd-players-handbook/assets/icons/items/mace.webp",
       "system": {
@@ -681,8 +681,8 @@
             }
           },
           "base": {
-            "number": 1,
-            "denomination": 6,
+            "number": 2,
+            "denomination": 8,
             "types": [
               "bludgeoning"
             ],
@@ -892,7 +892,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 10,
             "types": [
               "piercing"
@@ -1186,6 +1186,61 @@
       },
       "_stats": {
         "compendiumSource": "Compendium.dnd-monster-manual.features.Item.mmPackTactics000",
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1733432292956,
+        "modifiedTime": 1736285922053,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P7Ae5d3195710.BR2I3aed1929bd70",
+      "_id": "BR2I3aed1929bd70",
+      "name": "Multiattack",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p>The [[lookup @name lowercase]] makes two [[/item .BR2I2f5418ecc8ce]] attacks.</p>",
+          "chat": ""
+        },
+        "identifier": "multiattack",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null
+        },
+        "properties": [
+          "trait"
+        ],
+        "requirements": "Ally within 5 feet of attack target"
+      },
+      "effects": [],
+      "folder": "L9Zgr8qAPc3ngKhb",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
         "duplicateSource": null,
         "coreVersion": "13.351",
         "systemId": "dnd5e",

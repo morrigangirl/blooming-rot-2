@@ -1,5 +1,8 @@
 # Phase 2 — The Dead Man's Receipts — Master GM Walkthrough
 
+> **Superseded by the v2 consistency pass (November 2026).** The journals in `packs/_source` are the record. This file predates that pass and is kept for history; where it disagrees with the journals, the journals are right. See `docs/v2-remaining-fixes.md`.
+
+
 *A spoon-fed run guide. Read top to bottom; the order on this page is the order at the table.*
 
 > **SUPERSEDED SCENE FLOW (v1.4.x).** The scene-by-scene structure below predates the clean-motion rework: it does not include the two-hub Wick Lane / Tannerway structure, the M1–M5 knowledge ledger, or **Scene 3d · The Sparrow’s Run** (the phase’s chase set-piece). For the current run order use `docs/phase-2-clean-motion.md` and the shipped Movement journals (One: The Table · Two: The City · Three: The Squeeze / The Road). This document remains useful for its verbatim read-alouds, NPC notes, and the Moll/Sarth/departure material the rework preserves.

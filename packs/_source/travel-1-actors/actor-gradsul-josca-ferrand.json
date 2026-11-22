@@ -1303,7 +1303,7 @@
       "img": "icons/skills/melee/strike-dagger-white-orange.webp",
       "system": {
         "description": {
-          "value": "<p>You know how to strike subtly and exploit a foe\u2019s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage\u2019s type is the same as the weapon\u2019s type.</p><p>You don\u2019t need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn\u2019t have the Incapacitated condition, and you don\u2019t have Disadvantage on the attack roll.</p><p>The extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table.</p><p><strong>Current Sneak Attack Damage:</strong> [[lookup @scale.rogue.sneak-attack]]</p><section class=\"secret\" id=\"secret-ulLpai4CguAExpmN\"><p><strong>Foundry Note</strong></p><p>Your sneak attack damage will automatically scale as you level up. You can select the damage type in the damage roll's dialog box.</p></section>",
+          "value": "<p>Once per turn, [[lookup @name]] deals an extra 10 (3d6) damage to one creature hit with an attack roll, if the roll had Advantage or if an ally who isn&rsquo;t Incapacitated is within 5 feet of the target. The attack must use a Finesse or a Ranged weapon.</p>",
           "chat": ""
         },
         "source": {
@@ -1389,7 +1389,7 @@
                 {
                   "custom": {
                     "enabled": true,
-                    "formula": "@scale.rogue.sneak-attack"
+                    "formula": "3d6"
                   },
                   "number": null,
                   "denomination": null,

@@ -543,8 +543,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -608,7 +608,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },

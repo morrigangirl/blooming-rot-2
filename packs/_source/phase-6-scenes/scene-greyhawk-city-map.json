@@ -24,7 +24,7 @@
   "thumb": null,
   "width": 1536,
   "height": 1024,
-  "padding": 0.25,
+  "padding": 0,
   "initial": null,
   "backgroundColor": "#999999",
   "grid": {
@@ -86,7 +86,7 @@
   "lights": [],
   "notes": [
     {
-      "_id": "NoteGreyhawk01",
+      "_id": "NoteGreyhawkCt01",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgBrassCrow",
       "x": 1010,
@@ -114,10 +114,10 @@
       "text": "The Brass Crow counting-house — Tinker's Way, Foreign Quarter",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk01"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt01"
     },
     {
-      "_id": "NoteGreyhawk02",
+      "_id": "NoteGreyhawkCt02",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgVerth",
       "x": 930,
@@ -145,10 +145,10 @@
       "text": "The Hand of Coals — Tellan Verth, back-left bench, after dusk",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk02"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt02"
     },
     {
-      "_id": "NoteGreyhawk03",
+      "_id": "NoteGreyhawkCt03",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgVelash",
       "x": 1090,
@@ -176,10 +176,10 @@
       "text": "Velash Manuscripts & Bindings — Garden Quarter",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk03"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt03"
     },
     {
-      "_id": "NoteGreyhawk04",
+      "_id": "NoteGreyhawkCt04",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgVone",
       "x": 330,
@@ -207,10 +207,10 @@
       "text": "Edrik Vone's private archive — High Quay, near the customs house",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk04"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt04"
     },
     {
-      "_id": "NoteGreyhawk05",
+      "_id": "NoteGreyhawkCt05",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgKestrel",
       "x": 860,
@@ -238,10 +238,10 @@
       "text": "Kestrel & Reed, Foreign Letters — Hawkstone Way",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk05"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt05"
     },
     {
-      "_id": "NoteGreyhawk06",
+      "_id": "NoteGreyhawkCt06",
       "entryId": "BR2P6InvestJrnl",
       "pageId": "BR2P6InPgKorreAddr",
       "x": 1090,
@@ -269,10 +269,10 @@
       "text": "V. Korre's monthly address — above a bakery, Cordwainer's Row",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk06"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt06"
     },
     {
-      "_id": "NoteGreyhawk07",
+      "_id": "NoteGreyhawkCt07",
       "entryId": "BR2P6CistJrnl",
       "pageId": "BR2P6CsPgIntro",
       "x": 960,
@@ -300,10 +300,10 @@
       "text": "Derelict bathhouse — the Old Stonecistern below (11th bell)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk07"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt07"
     },
     {
-      "_id": "NoteGreyhawk08",
+      "_id": "NoteGreyhawkCt08",
       "entryId": "BR2P6ArrivalJrnl",
       "pageId": "BR2P6ArPgArrival",
       "x": 240,
@@ -331,10 +331,10 @@
       "text": "River gate & High Quay wharves",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk08"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt08"
     },
     {
-      "_id": "NoteGreyhawk09",
+      "_id": "NoteGreyhawkCt09",
       "entryId": "BR2P6ArrivalJrnl",
       "pageId": "BR2P6ArPgArrival",
       "x": 680,
@@ -362,7 +362,7 @@
       "text": "South gate — the Wool Road south",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawk09"
+      "_key": "!scenes.notes!BR2P6SGreyhwkCty.NoteGreyhawkCt09"
     }
   ],
   "regions": [],

@@ -1,0 +1,323 @@
+{
+  "_key": "!journal!BR2P1PortraitJrn",
+  "_id": "BR2P1PortraitJrn",
+  "name": "Phase 1 — NPC Portraits",
+  "pages": [
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1PoPgIndex00",
+      "_id": "BR2P1PoPgIndex00",
+      "name": "The Cast at a Glance",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Phase 1 &mdash; The Cast</h1><p><em>Every Phase 1 NPC with committed art, one to a page, alphabetical. Use it to put a face to a name mid-scene without opening four journals.</em></p><p><strong>Showing a face to the table.</strong> Click the portrait itself and use <em>Show Players</em> from the image popout &mdash; that shares the picture alone. Do <em>not</em> share the page: the text under each portrait is written for you, not for them.</p><table><thead><tr><th>Who</th><th>In one line</th></tr></thead><tbody><tr><td><strong>Brennan Kepf</strong></td><td>The Little Palace&rsquo;s cook, and the midnight knock if you use it.</td></tr><tr><td><strong>Caelith Dunivar</strong></td><td>The Keeper of Foreign Correspondence: the party&rsquo;s host, and the quiet thread.</td></tr><tr><td><strong>Elsbet Vael</strong></td><td>The steward: the second key and the second signature.</td></tr><tr><td><strong>Haskur Vandrell</strong></td><td>The man they beat. Not in Loftwick; his gear is.</td></tr><tr><td><strong>Holyn Sevarian</strong></td><td>A name Caelith gives them and does not explain.</td></tr><tr><td><strong>Mira Holt</strong></td><td>New this week, and exactly what she appears to be.</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Po405e1c583",
+      "_id": "BR2P1Po405e1c583",
+      "name": "Brennan Kepf",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Brennan Kepf</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/brennan-kepf-portrait.png\" alt=\"Portrait of Brennan Kepf\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Cook at the Little Palace, in his sixties, nineteen years in service; he treats the building as his own house. If you run the Cook&rsquo;s Niece complication he is the soft knock on a page-room door near midnight: his niece&rsquo;s husband does small caravan work out of Hardby and has heard names, and he will not give them up easily. He is afraid for his family, not for himself (Insight DC 13).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Poe5d9348f7",
+      "_id": "BR2P1Poe5d9348f7",
+      "name": "Caelith Dunivar",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Caelith Dunivar</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/Caelith-Dunivar-Portrait.png\" alt=\"Portrait of Caelith Dunivar\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Keeper of Foreign Correspondence, the Yeomanry civic post that reads, classifies and replies to incoming political correspondence, and the party&rsquo;s host at the Little Palace. He walks them through Haskur&rsquo;s gear in the Strong Room, answers factual questions, offers no theories, and asks for their answer before midnight. He wants the eastern lead followed off the record. He will not fight the party: if a blade is drawn he disengages, puts a door between himself and the room, and the eastern thread of the campaign closes behind him.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Po3ec085840",
+      "_id": "BR2P1Po3ec085840",
+      "name": "Elsbet Vael",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Elsbet Vael</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/elsbet-vael-portrait.png\" alt=\"Portrait of Elsbet Vael\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Household steward of the Little Palace, once an audit-hall clerk: honest, capable, politically uninvolved. She holds one of the Strong Room&rsquo;s two keys and is waiting at the door with it, she signs the fair copy of the letter of credit as witness, and she brings the post at breakfast.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Po4b94ec0f0",
+      "_id": "BR2P1Po4b94ec0f0",
+      "name": "Haskur Vandrell",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Haskur Vandrell</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/haskur-vandrell-portrait.png\" alt=\"Portrait of Haskur Vandrell\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>The man the party beat, who got away on a contingency somebody else had underwritten. He does not appear in Phase 1. What does, in an open chest in the Strong Room: a battered spellbook with its ritual pages torn out, an oilcloth wallet of three letters, a signet ring with a crane above three coins, and a letter of credit that someone in Rel Astra prepared at least six weeks in advance. This is the face to show when a player asks who they are chasing. He is next seen in Greyhawk, in Phase 6, and diminished.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Poc3ad7fbac",
+      "_id": "BR2P1Poc3ad7fbac",
+      "name": "Holyn Sevarian",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Holyn Sevarian</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/holyn-sevarian-portrait.png\" alt=\"Portrait of Holyn Sevarian\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>A name only, in Phase 1, given without explanation: <em>&ldquo;If the credit is real, his counting house will know. He is not necessarily an enemy. Begin by treating him as a witness.&rdquo;</em> He is a bonded Rel Astran counting-house clerk, and the name pays off in Phase 4.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P1PortraitJrn.BR2P1Pod9da100af",
+      "_id": "BR2P1Pod9da100af",
+      "name": "Mira Holt",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Mira Holt</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/mira-holt-portrait.png\" alt=\"Portrait of Mira Holt\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Kitchen-girl, seventeen, three days in service, hired through the civic register on a recommendation from the seamstresses&rsquo; guild. She is exactly what she appears to be, and three days in service is the kind of fact a wary party seizes on; let it. She matters once: she was sweeping the front step when the crane-and-coins envelope came, and she can say the carrier was not the usual man.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 350000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "phase": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "categories": []
+}

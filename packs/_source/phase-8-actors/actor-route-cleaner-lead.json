@@ -13,8 +13,8 @@
     },
     "abilities": {
       "str": {
-        "value": 15,
-        "proficient": 1,
+        "value": 16,
+        "proficient": 0,
         "max": null,
         "bonuses": {
           "check": "",
@@ -22,7 +22,7 @@
         }
       },
       "dex": {
-        "value": 16,
+        "value": 18,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 14,
+        "value": 16,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -49,7 +49,7 @@
         }
       },
       "wis": {
-        "value": 11,
+        "value": 13,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -58,8 +58,8 @@
         }
       },
       "cha": {
-        "value": 14,
-        "proficient": 0,
+        "value": 16,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -140,7 +140,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 1,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -179,7 +179,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -244,7 +244,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -270,7 +270,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 2,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 16,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 52,
-        "max": 52,
+        "value": 112,
+        "max": 112,
         "temp": null,
         "tempmax": null,
-        "formula": "8d8 + 16"
+        "formula": "15d8 + 45"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Route-Cleaner Lead</h2><p><em>Captain-grade route-cleaner. Korre's senior on-site supervisor at Tarnsmere. New for Phase 8.</em></p><h3>Quick read</h3><ul><li>Mid-forties. Clean hands. A polished cudgel at the belt, an expensive-but-discreet rapier under a long coat.</li><li>Carries a leather case of paperwork &mdash; route notices, dispatch orders, blank permission slips with pre-stamped firm marks.</li><li>Speaks Aerdy commercial-court formal register. Scrupulously polite. Will negotiate before fighting.</li></ul><h3>Goals</h3><p>Keep the site quiet. Keep the door unforced. Keep the party from descending. Will <em>parley before lethal force</em> &mdash; the Lead does not want a body on Tarnsmere ground that has to be explained later.</p><h3>Tell</h3><p>When agitated, the Lead taps the brass clasp of the paperwork case &mdash; one soft, deliberate tap with the index finger. Three taps means a runner is about to be dispatched.</p><h3>Stat block</h3><p><strong>Bandit Captain (CR 2)</strong> with the following adjustments:</p><ul><li>HP 65 (10d8 + 20).</li><li>AC 15 (studded leather).</li><li>Multiattack: rapier + 2 daggers, or rapier + parley action.</li><li>Investigation +4, Insight +2, Deception +4, Persuasion +4 (paperwork specialist).</li><li>One sealed leather case containing route-cleaner instructions (Handout 4) and one blank pre-stamped permission slip.</li></ul><h3>If captured alive</h3><p>The Lead negotiates. Will offer specific information in exchange for safe passage out of Greyhawk City &mdash; specifically, the door's listening-tube location, the names of two senior route-cleaners in Greyhawk, and the route name (&ldquo;the First Under-Road&rdquo;), but not Korre's address, not Korre's superior, not anything that names &ldquo;K.&rdquo; They have a family they want to retire to.</p><h3>If killed</h3><p>Their paperwork case is the prize. Handout 4 (Route-Cleaner Instructions) is on their body. Their cudgel is plain but well-balanced (treat as a +0 magical cudgel for sentimental value; 50 gp resale).</p>",
+        "value": "<h2>Route-Cleaner Lead</h2><p><em>Captain-grade route-cleaner. Korre's senior on-site supervisor at Tarnsmere. New for Phase 8.</em></p><h3>Quick read</h3><ul><li>Mid-forties. Clean hands. A polished cudgel at the belt, an expensive-but-discreet blade under a long coat, and a hand crossbow nobody sees until it is needed.</li><li>Carries a leather case of paperwork &mdash; route notices, dispatch orders, blank permission slips with pre-stamped firm marks.</li><li>Speaks Aerdi commercial-court formal register. Scrupulously polite. Will negotiate before fighting.</li></ul><h3>Goals</h3><p>Keep the site quiet. Keep the door unforced. Keep the party from descending. Will <em>parley before lethal force</em> &mdash; the Lead does not want a body on Tarnsmere ground that has to be explained later.</p><h3>Tell</h3><p>When agitated, the Lead taps the brass clasp of the paperwork case &mdash; one soft, deliberate tap with the index finger. Three taps means a runner is about to be dispatched.</p><h3>Stat block</h3><p><strong>Bandit Captain (CR 2)</strong> with the following adjustments:</p><ul><li>HP 65 (10d8 + 20).</li><li>AC 15 (studded leather).</li><li>Multiattack: rapier + 2 daggers, or rapier + parley action.</li><li>Investigation +4, Insight +2, Deception +4, Persuasion +4 (paperwork specialist).</li><li>One sealed leather case containing route-cleaner instructions (Handout 4) and one blank pre-stamped permission slip.</li></ul><h3>If captured alive</h3><p>The Lead negotiates. Will offer specific information in exchange for safe passage out of Greyhawk City &mdash; specifically, the door's listening-tube location, the names of two senior route-cleaners in Greyhawk, and the route name (&ldquo;the First Under-Road&rdquo;), but not Korre's address, not Korre's superior, not anything that names &ldquo;K.&rdquo; They have a family they want to retire to.</p><h3>If killed</h3><p>Their paperwork case is the prize. Handout 4 (Route-Cleaner Instructions) is on their body. Their cudgel is plain but well-balanced (treat as a +0 magical cudgel for sentimental value; 50 gp resale).</p><h3>Stat</h3><p><em>House block, CR 5 (1,800 XP): AC 16, HP 112, three attacks a turn (+7), Parry. Comes out to talk first, alone, and means the offer. Orders: lethal at the surface only; never below the hearth. With the record-burner down too, the crew breaks.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 2,
+      "cr": 5,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -679,7 +679,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "slashing"
@@ -830,7 +830,7 @@
       "_key": "!actors.items!BR2P8A1a10c5e29e.BR2I97cb0fc6e52b"
     },
     {
-      "name": "Pistol",
+      "name": "Hand Crossbow",
       "system": {
         "description": {
           "value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
@@ -863,7 +863,7 @@
         "crewed": false,
         "range": {
           "value": 30,
-          "long": 90,
+          "long": 120,
           "units": "ft",
           "reach": null
         },
@@ -889,8 +889,8 @@
             }
           },
           "base": {
-            "number": 1,
-            "denomination": 10,
+            "number": 2,
+            "denomination": 6,
             "types": [
               "piercing"
             ],
@@ -914,11 +914,12 @@
         },
         "type": {
           "value": "martialR",
-          "baseItem": ""
+          "baseItem": "handcrossbow"
         },
         "magicalBonus": null,
         "properties": [
           "amm",
+          "lgt",
           "lod"
         ],
         "proficient": null,
@@ -951,7 +952,7 @@
             },
             "effects": [],
             "range": {
-              "value": "150",
+              "value": "30",
               "units": "ft",
               "special": "",
               "override": false
@@ -1005,15 +1006,15 @@
           }
         },
         "ammunition": {
-          "type": "firearmBullet"
+          "type": "crossbowBolt"
         },
         "mastery": "vex",
-        "identifier": "pistol"
+        "identifier": "hand-crossbow"
       },
       "_id": "BR2I076bffdf7e2e",
       "type": "weapon",
       "folder": "0qKr1rbesCSNE0MA",
-      "img": "modules/dnd-monster-manual/assets/icons/items/pistol.webp",
+      "img": "modules/dnd-players-handbook/assets/icons/items/hand-crossbow.webp",
       "effects": [],
       "sort": 300000,
       "ownership": {
@@ -1029,7 +1030,7 @@
         }
       },
       "_stats": {
-        "compendiumSource": "Compendium.dnd-players-handbook.equipment.phbwepPistol0000",
+        "compendiumSource": "Compendium.dnd-players-handbook.equipment.Item.phbwepHandCrossb",
         "duplicateSource": null,
         "coreVersion": "13.346",
         "systemId": "dnd5e",
@@ -1205,7 +1206,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes two attacks, using [[/item .w3cX0piuU875Hc2M]] and [[/item .2TB9ZSIbtbi4UtSv]] in any combination.</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three attacks, using [[/item .BR2I97cb0fc6e52b]] or [[/item .BR2I076bffdf7e2e]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",

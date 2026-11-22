@@ -13,7 +13,7 @@
     },
     "abilities": {
       "str": {
-        "value": 14,
+        "value": 20,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 13,
+        "value": 18,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -426,11 +426,11 @@
         "spent": 0
       },
       "hp": {
-        "value": 33,
-        "max": 33,
+        "value": 119,
+        "max": 119,
         "temp": null,
         "tempmax": null,
-        "formula": "6d8 + 6"
+        "formula": "14d8 + 56"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Tally Sentinel</h2><p><em>A route construct that wakes only on forced gate use or Alert Clock 5. Standing dormant in a wall niche of the Black Ledger Gate antechamber. New for Phase 9.</em></p><h3>Quick read</h3><ul><li>Roughly humanoid, four feet tall.</li><li>Body assembled from waystation mason-work blocks &mdash; the same dressed stone with the same black mineral seams as the rest of the waystation.</li><li>Stone tablet for a face, bearing a single incised mark &mdash; the deeper-authority mark (shallow arc with three notches).</li><li>Mute. Does not speak. Does not attack first.</li></ul><h3>Function</h3><p>The sentinel's function is to <strong>witness procedural irregularities</strong>. When awakened, it steps from its niche and takes a position adjacent to the irregularity. It does not attack unless attacked. If a PC drops to 0 HP within 5 feet, the sentinel uses its reaction to <em>witness</em>: it presses its tablet-face to the unconscious PC's forehead. The PC is not damaged. The PC is <strong>marked</strong> &mdash; invisible to mundane senses but detectable by Detect Magic at the Final Threshold Landing and beyond.</p><h3>Stat block</h3><p><strong>Animated Armor variant (CR 1 base, adjusted upward to CR 4)</strong>:</p><ul><li>HP 52 (7d10 + 14). AC 17.</li><li>Speed 25 ft.</li><li>STR 16 (+3), DEX 9 (-1), CON 16 (+3), INT 1 (-5), WIS 3 (-4), CHA 1 (-5).</li><li>Multiattack: 3 stone-fist attacks per turn (+6 to hit, 1d8 + 4 bludgeoning each).</li><li>Damage Immunities: poison, psychic.</li><li>Damage Resistances: bludgeoning, piercing, and slashing from nonmagical attacks not made with adamantine weapons.</li><li>Condition Immunities: blinded, charmed, deafened, exhaustion, frightened, paralyzed, petrified, poisoned.</li><li>Senses: blindsight 60 ft. (can't see beyond it), passive Perception 6.</li><li>Languages: none.</li></ul><h3>Special: Witnessing (reaction, 1/encounter)</h3><p>When a creature within 5 feet drops to 0 HP, sentinel may use its reaction to press its tablet to the creature's forehead. The creature takes no damage. The creature is <em>marked</em>; the mark persists indefinitely and is detectable by Detect Magic.</p><h3>If not engaged</h3><p>The sentinel follows the party at walking pace, observing, and stops at the Lower Route Fork. It does not pursue past the threshold. The party can simply walk past it.</p><h3>Carry-forward</h3><p>Witnessed PCs carry a <strong>route-mark</strong>. In Phase 10 and beyond, this mark may cause route personnel to recognise them, route gates to respond differently to them, or surface allies' Detect Magic to reveal the mark.</p>",
+        "value": "<h2>Tally Sentinel</h2><p><em>A route construct that wakes only on forced gate use or Alert Clock 5. Standing dormant in a wall niche of the Black Ledger Gate antechamber. New for Phase 9.</em></p><h3>Quick read</h3><ul><li>Roughly humanoid, four feet tall.</li><li>Body assembled from waystation mason-work blocks &mdash; the same dressed stone with the same black mineral seams as the rest of the waystation.</li><li>Stone tablet for a face, bearing a single incised mark &mdash; the deeper-authority mark (shallow arc with three notches).</li><li>Mute. Does not speak. Does not attack first.</li></ul><h3>Function</h3><p>The sentinel's function is to <strong>witness procedural irregularities</strong>. When awakened, it steps from its niche and takes a position adjacent to the irregularity. It does not attack unless attacked. If a PC drops to 0 HP within 5 feet, the sentinel uses its reaction to <em>witness</em>: it presses its tablet-face to the unconscious PC's forehead. The PC is not damaged. The PC is <strong>marked</strong> &mdash; invisible to mundane senses but detectable by Detect Magic at the Final Threshold Landing and beyond.</p><h3>Stat</h3><p><em>House block, CR 7 (2,900 XP): AC 18, HP 119, speed 25 ft., three slams a turn (+8, 14 bludgeoning each), blindsight 60 ft. It stands in a niche at the end of the Marker Gallery, on the station side of the gate. It wakes if a door or gate on this stair is forced or the Alert Clock reaches 5. It does not attack first, and it follows nobody past the threshold of the Lower Route Fork.</em></p><h3>If not engaged</h3><p>The sentinel follows the party at walking pace, observing, and stops at the Lower Route Fork. It does not pursue past the threshold. The party can simply walk past it.</p><h3>Carry-forward</h3><p>Witnessed PCs carry a <strong>route-mark</strong>. In the next module and beyond, this mark may cause route personnel to recognise them, route gates to respond differently to them, or surface allies' Detect Magic to reveal the mark.</p>",
         "public": ""
       },
       "alignment": "Unaligned",
@@ -457,7 +457,7 @@
         "value": "construct"
       },
       "environment": "",
-      "cr": 1,
+      "cr": 7,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -733,8 +733,8 @@
         "ammunition": {},
         "damage": {
           "base": {
-            "number": 1,
-            "denomination": 6,
+            "number": 2,
+            "denomination": 8,
             "types": [
               "bludgeoning"
             ],
@@ -855,7 +855,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes two [[/item Slam]] attacks.</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three [[/item .BR2I8b86b652a1c9]] attacks.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -900,6 +900,116 @@
       },
       "sort": 1,
       "_key": "!actors.items!BR2P9A5f13e0b12c.BR2I498d4f7bc651"
+    },
+    {
+      "_id": "BR2I62b65f0d8b4a",
+      "name": "Witness, Not Warden",
+      "type": "feat",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p>The [[lookup @name lowercase]] does not attack first. It attacks a creature that attacks it, and a creature that lays a tool or a spell on the Black Ledger Gate while it is watching, and it goes on until that creature is down or has left the gate.</p>",
+          "chat": ""
+        },
+        "identifier": "witness-not-warden",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": []
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/svg/aura.svg",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.346",
+        "systemId": "dnd5e",
+        "systemVersion": "4.2.0",
+        "createdTime": 1737516494229,
+        "modifiedTime": 1737516510958,
+        "lastModifiedBy": "nz2MP9ZyYHJtyLHc",
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "nz2MP9ZyYHJtyLHc": 3
+      },
+      "sort": 100001,
+      "_key": "!actors.items!BR2P9A5f13e0b12c.BR2I62b65f0d8b4a"
+    },
+    {
+      "_id": "BR2I2f46e6615a50",
+      "name": "Witnessing",
+      "type": "feat",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p><strong>Reaction.</strong> <em>Trigger:</em> A creature within 5 feet of the [[lookup @name lowercase]] drops to 0 Hit Points. <em>Response:</em> The [[lookup @name lowercase]] presses its tablet to that creature&rsquo;s forehead. The creature takes no damage and is marked: the mark is invisible, does not fade, and shows to Detect Magic. The [[lookup @name lowercase]] makes no further attack against a marked creature.</p>",
+          "chat": ""
+        },
+        "identifier": "witnessing",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": []
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/svg/aura.svg",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.346",
+        "systemId": "dnd5e",
+        "systemVersion": "4.2.0",
+        "createdTime": 1737516494229,
+        "modifiedTime": 1737516510958,
+        "lastModifiedBy": "nz2MP9ZyYHJtyLHc",
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "nz2MP9ZyYHJtyLHc": 3
+      },
+      "sort": 200001,
+      "_key": "!actors.items!BR2P9A5f13e0b12c.BR2I2f46e6615a50"
     }
   ],
   "effects": [],

@@ -98,11 +98,11 @@
         "limit": 1
       },
       "hp": {
-        "value": 65,
-        "max": 65,
+        "value": 104,
+        "max": 104,
         "temp": 0,
         "tempmax": 0,
-        "formula": "10d8+20"
+        "formula": "16d8 + 32"
       },
       "ac": {
         "flat": 16,
@@ -117,7 +117,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p><strong>Master of the <em>Grey Fee</em>, a Pomarj coaster working out of Fax.</strong> Forties, burnt dark, missing the top joint of two fingers on his left hand. CR 4.</p><p>A contractor, not a fanatic \u2014 the same species as Merev Sarth, and worth playing the same way. A man at a wharf handed him a circular and a price list a month ago and he has been reading the same four lines ever since, working out how to earn six hundred a head without dying for it. He takes what Fax sends him for crew, which is why his boarding party is two professionals and a dozen boys with hangers.</p><p><strong>Fights to take, not to kill.</strong> Net first; Parry against whoever hits hardest; <em>Subdue</em> spent on the PC closest to going down rather than on the most dangerous one. Alive is worth six hundred; dead is worth an argument at a wharf. He breaks off the moment the arithmetic turns, and he does it while people are still swinging.</p><p><strong>What he knows:</strong> the third wharf at Hardby; that a man who shows the mark on the seal will pay him there; and that his money comes as trade-drafts on a Hardby house that is not Cindren &amp; Vhal. He has never read the papers he was sent to take, because he was told not to and is proud of having obeyed. He does not know that the letter <em>E.</em> means anything at all.</p><p><em>Sheet derived from the Marshal Rennic Thale stat block (CR 4, 65 hp) \u2014 same chassis, renamed kit, AC dropped to 16. Subdue is the reason this sheet was chosen.</em></p>",
+        "value": "<p><strong>Master of the <em>Grey Fee</em>, a Pomarj coaster working out of Fax.</strong> Forties, burnt dark, missing the top joint of two fingers on his left hand. House CR 5 (1,800 XP): AC 16, HP 104, three attacks a turn.</p><p>A contractor, not a fanatic \u2014 the same species as Merev Sarth, and worth playing the same way. A man at a wharf handed him a circular and a price list a month ago and he has been reading the same four lines ever since, working out how to earn six hundred a head without dying for it. He takes what Fax sends him for crew, which is why his boarding party is two professionals and a dozen boys with hangers.</p><p><strong>Fights to take, not to kill.</strong> Net first; Parry against whoever hits hardest; <em>Subdue</em> spent on the PC closest to going down rather than on the most dangerous one. Alive is worth six hundred; dead is worth an argument at a wharf. He breaks off the moment the arithmetic turns, and he does it while people are still swinging.</p><p><strong>What he knows:</strong> the third wharf at Hardby; that a man who shows the mark on the seal will pay him there; and that his money comes as trade-drafts on a Hardby house that is not Cindren &amp; Vhal. He has never read the papers he was sent to take, because he was told not to and is proud of having obeyed. He does not know that the letter <em>E.</em> means anything at all.</p><p><em>Sheet derived from the Marshal Rennic Thale stat block (CR 4, 65 hp) \u2014 same chassis, renamed kit, AC dropped to 16. Subdue is the reason this sheet was chosen.</em></p>",
         "public": ""
       },
       "alignment": "Lawful Neutral",
@@ -129,7 +129,7 @@
         "custom": ""
       },
       "environment": "urban",
-      "cr": 4,
+      "cr": 5,
       "spellLevel": 0,
       "source": {
         "custom": "Blooming Rot, Part 2 \u2014 First Travel Intermission",
@@ -455,7 +455,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 8,
             "types": [
               "slashing"
@@ -1421,7 +1421,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>[[lookup @name]] makes two attacks, using [[/item .BR2Ife0f4d360716]], [[/item .BR2Ibff56a06033e]] or [[/item .BR2I13bef6283904]] in any combination. [[lookup @name]] can throw a [[/item .BR2I5ccfc762b7ff]] in place of one of them.</p>",
+          "value": "<p>[[lookup @name]] makes three attacks, using [[/item .BR2Ife0f4d360716]], [[/item .BR2Ibff56a06033e]] or [[/item .BR2I13bef6283904]] in any combination. [[lookup @name]] can throw a [[/item .BR2I5ccfc762b7ff]] in place of one of them.</p>",
           "chat": ""
         },
         "identifier": "multiattack",

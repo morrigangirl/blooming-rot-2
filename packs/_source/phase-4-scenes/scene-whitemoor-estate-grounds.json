@@ -37,9 +37,9 @@
     "distance": 5,
     "units": "ft"
   },
-  "tokenVision": false,
+  "tokenVision": true,
   "fog": {
-    "exploration": false,
+    "exploration": true,
     "reset": null,
     "overlay": null,
     "colors": {

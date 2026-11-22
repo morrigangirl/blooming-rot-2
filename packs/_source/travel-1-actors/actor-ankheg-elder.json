@@ -12,7 +12,7 @@
     },
     "abilities": {
       "str": {
-        "value": 17,
+        "value": 20,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -58,7 +58,7 @@
         }
       },
       "con": {
-        "value": 14,
+        "value": 18,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -500,18 +500,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": 14,
-        "calc": "natural"
+        "flat": 15,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 65,
-        "max": 65,
+        "value": 142,
+        "max": 142,
         "temp": null,
         "tempmax": null,
-        "formula": "6d10 + 32"
+        "formula": "15d10 + 60"
       },
       "death": {
         "roll": {
@@ -537,7 +537,7 @@
     "details": {
       "biography": {
         "public": "",
-        "value": "<p><strong>The old one: the Fallow Ford brood's elder. CR 2. One of the six, and the one north-east across the ford.</strong></p><p>It does not close. It surfaces at distance, lines up the longest row of bodies or the highest-value target it can see, and sprays. It targets the sample cart in preference to a person, because it is trying to drive the herd, not win a battle. Like every ankheg, it will not cross moving water.</p><p><em>Sheet derived from the Ankheg stat block (CR 2, 45 hp): 20 more hit points, and Acid Spray recharges on a 5–6. Bite damage is Slashing, as printed.</em></p>"
+        "value": "<p><strong>The old one: the Fallow Ford brood's elder. House CR 7 (2,900 XP). One of the six, and the one north-east across the ford.</strong></p><p>It does not close. It surfaces at distance, lines up the longest row of bodies or the highest-value target it can see, and sprays. It targets the sample cart in preference to a person, because it is trying to drive the herd, not win a battle. Like every ankheg, it will not cross moving water.</p><p><em>House block built on the Ankheg: AC 15, HP 142, a bite at +8 for 15 slashing and 7 acid that grapples, and Acid Spray (recharge 5&ndash;6) for 31 acid in a line, Dexterity DC 15 for half.</em></p>"
       },
       "alignment": "Unaligned",
       "ideal": "",
@@ -547,7 +547,7 @@
       "type": {
         "value": "monstrosity"
       },
-      "cr": 2,
+      "cr": 7,
       "habitat": {
         "value": [
           {
@@ -636,8 +636,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -701,7 +701,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -857,18 +857,20 @@
               "includeBase": true,
               "parts": [
                 {
-                  "custom": {
-                    "enabled": false,
-                    "formula": ""
-                  },
-                  "number": 1,
+                  "number": 2,
                   "denomination": 6,
                   "bonus": "",
                   "types": [
                     "acid"
                   ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
                   "scaling": {
-                    "number": 1
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
                   }
                 }
               ]
@@ -990,7 +992,7 @@
           "base": {
             "denomination": 6,
             "bonus": "",
-            "number": 2,
+            "number": 3,
             "types": [
               "slashing"
             ],
@@ -1185,7 +1187,7 @@
                     "enabled": false,
                     "formula": ""
                   },
-                  "number": 4,
+                  "number": 9,
                   "denomination": 6,
                   "bonus": "",
                   "types": [

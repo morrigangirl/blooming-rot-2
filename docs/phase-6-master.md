@@ -1,5 +1,8 @@
 # Phase 6 — The Brass Crow — Master GM Walkthrough
 
+> **Superseded by the v2 consistency pass (November 2026).** The journals in `packs/_source` are the record. This file predates that pass and is kept for history; where it disagrees with the journals, the journals are right. See `docs/v2-remaining-fixes.md`.
+
+
 *A spoon-fed run guide. Read top to bottom; the order on this page is the order at the table.*
 
 ---

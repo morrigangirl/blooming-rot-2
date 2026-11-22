@@ -22,7 +22,7 @@
         }
       },
       "dex": {
-        "value": 16,
+        "value": 18,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 12,
+        "value": 14,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -41,7 +41,7 @@
       },
       "int": {
         "value": 14,
-        "proficient": 1,
+        "proficient": 0,
         "max": null,
         "bonuses": {
           "check": "",
@@ -50,7 +50,7 @@
       },
       "wis": {
         "value": 15,
-        "proficient": 0,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -101,7 +101,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -322,7 +322,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 16,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 66,
-        "max": 66,
+        "value": 110,
+        "max": 110,
         "temp": null,
         "tempmax": null,
-        "formula": "12d8 + 12"
+        "formula": "17d8 + 34"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Deep-Route Courier</h2><p><em>A specialised courier who travels the under-road. Transient at Tarnsmere; will rarely engage in extended combat. New for Phase 8.</em></p><h3>Quick read</h3><ul><li>Late thirties to early fifties. Lean, weathered, dressed for long crossings &mdash; reinforced boots, a route-mask hung at the belt (a leather mask with smoked-quartz lenses; used in the under-road), a writing case with brass clasps.</li><li>A short-sword and a hand crossbow. Does not show them unless attacked.</li><li>Carries a brass token at the belt &mdash; an older, more weathered version of the Tarnsmere descent token, marked with a route-account number rather than a date.</li></ul><h3>Goals</h3><p>Get past Tarnsmere and on to wherever they are going. <em>The courier does not work for Korre directly</em>; they work for the route. They will engage the party only if directly threatened, and even then they will prefer to disengage rather than die. <strong>The courier knows things about Phase 9 that no one else in Phase 8 does.</strong></p><h3>Tell</h3><p>The courier reaches for the route-mask at their belt when they are about to flee &mdash; checking it is still there before bolting downstair.</p><h3>Stat block</h3><p><strong>Scout Captain (CR 3)</strong> with the following adjustments:</p><ul><li>HP 58 (9d8 + 18).</li><li>AC 14 (studded leather + cloak of dust-grey).</li><li>Multiattack: short-sword + hand crossbow.</li><li>Stealth +6, Survival +4, Perception +5.</li><li>Special: <em>Route-Mask</em>. While the mask is worn, the courier ignores difficult terrain caused by smoke, dust, or low light, and has darkvision 60 ft.</li><li>Special: <em>Disengage as a bonus action.</em></li></ul><h3>If captured alive</h3><p>The courier is the GM's most valuable Phase 9 NPC if captured. They have walked the First Under-Road and the longer under-roads beyond. They will not betray <em>what they have seen</em>, but they will, under sustained pressure (Persuasion 18 or sustained interrogation over a day), give the party:</p><ul><li>A name for the First Under-Road: it is called <em>the courier-road</em> by those who walk it.</li><li>An estimate of distance: the courier-road runs east-southeast under the Cairn Hills for at least sixty miles before branching.</li><li>The location of the first major junction: a milestone marked &ldquo;ECN/IV&rdquo; (Empire's Council Numeral Four), where four under-roads meet.</li><li>The standing advice every under-road walker is given: <em>&ldquo;Greet stone politely. Do not name what passes you. Do not bring a torch on the third day.&rdquo;</em></li></ul><h3>If killed</h3><p>The brass-clasped writing case contains: a sealed letter (currently being carried below; if Lockdown 4+, addressed to a recipient with the single initial &ldquo;E.&rdquo;), route notes from the past three crossings (mileage, conditions, hazards), and the courier's route-account token. <em>The sealed letter is one of the campaign's quietest tells about &ldquo;E.&rdquo; The handwriting on the envelope is plain. The seal is unmarked.</em></p>",
+        "value": "<h2>Deep-Route Courier</h2><p><em>A specialised courier who travels the under-road. Transient at Tarnsmere; will rarely engage in extended combat. New for Phase 8.</em></p><h3>Quick read</h3><ul><li>Late thirties to early fifties. Lean, weathered, dressed for long crossings &mdash; reinforced boots, a route-mask hung at the belt (a leather mask with smoked-quartz lenses; used in the under-road), a writing case with brass clasps.</li><li>A short-sword and a hand crossbow. Does not show them unless attacked.</li><li>Carries a brass token at the belt &mdash; an older, more weathered version of the Tarnsmere descent token, marked with a route-account number rather than a date.</li></ul><h3>Goals</h3><p>Get past Tarnsmere and on to wherever they are going. <em>The courier does not work for Korre directly</em>; they work for the route. They will engage the party only if directly threatened, and even then they will prefer to disengage rather than die. <strong>The courier knows things about Phase 9 that no one else in Phase 8 does.</strong></p><h3>Tell</h3><p>The courier reaches for the route-mask at their belt when they are about to flee &mdash; checking it is still there before bolting downstair.</p><h3>Stat block</h3><p><strong>Scout Captain (CR 3)</strong> with the following adjustments:</p><ul><li>HP 58 (9d8 + 18).</li><li>AC 14 (studded leather + cloak of dust-grey).</li><li>Multiattack: short-sword + hand crossbow.</li><li>Stealth +6, Survival +4, Perception +5.</li><li>Special: <em>Route-Mask</em>. While the mask is worn, the courier ignores difficult terrain caused by smoke, dust, or low light, and has darkvision 60 ft.</li><li>Special: <em>Disengage as a bonus action.</em></li></ul><h3>If captured alive</h3><p>The courier is the GM's most valuable Phase 9 NPC if captured. They have walked the First Under-Road and the longer under-roads beyond. They will not betray <em>what they have seen</em>, but they will, under sustained pressure (Persuasion 18 or sustained interrogation over a day), give the party:</p><ul><li>A name for the First Under-Road: it is called <em>the courier-road</em> by those who walk it.</li><li>An estimate of distance: the courier-road runs east-southeast under the Cairn Hills for at least sixty miles before branching.</li><li>The location of the first major junction: a milestone marked &ldquo;ECN/IV&rdquo; (Empire's Council Numeral Four), where four under-roads meet.</li><li>The standing advice every under-road walker is given: <em>&ldquo;Greet stone politely. Do not name what passes you. Do not bring a torch on the third day.&rdquo;</em></li></ul><h3>If killed</h3><p>The brass-clasped writing case contains: a sealed letter (currently being carried below; if Lockdown 4+, addressed to a recipient with the single initial &ldquo;E.&rdquo;), route notes from the past three crossings (mileage, conditions, hazards), and the courier's route-account token. <em>The sealed letter is one of the campaign's quietest tells about &ldquo;E.&rdquo; The handwriting on the envelope is plain. The seal is unmarked.</em></p><h3>Stat</h3><p><em>House block, CR 7 (2,900 XP): AC 16, HP 110, three attacks a turn (+7), Aim, Uncanny Dodge. Has a sealed letter and a door to go through: shoots for two rounds from the head of the descent corridor, then opens the Permission Door by channel and is gone. Does not fight for the room.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 3,
+      "cr": 7,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -543,8 +543,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -608,7 +608,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -627,7 +627,7 @@
       "name": "Shortsword",
       "system": {
         "description": {
-          "value": "<p>[[/attack extended]]. [[/damage average extended]], plus plus 10 (3d6) Piercing damage if the attack was made with Advantage.</p>",
+          "value": "<p>[[/attack extended]]. [[/damage average extended]], plus 10 (3d6) Piercing damage if the attack was made with Advantage.</p>",
           "chat": ""
         },
         "price": {
@@ -1400,7 +1400,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes two attacks, using [[/item .lPlB7NmujNipH61R]] or [[/item .5hkcwWhPWB1jJtji]] in any combination.</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three attacks, using [[/item .BR2Ic61dfc78eaa2]] or [[/item .BR2I80c5448e0bd9]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",

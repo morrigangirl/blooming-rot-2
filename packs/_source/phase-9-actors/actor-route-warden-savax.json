@@ -13,8 +13,8 @@
     },
     "abilities": {
       "str": {
-        "value": 15,
-        "proficient": 1,
+        "value": 12,
+        "proficient": 0,
         "max": null,
         "bonuses": {
           "check": "",
@@ -22,7 +22,7 @@
         }
       },
       "dex": {
-        "value": 16,
+        "value": 18,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 14,
+        "value": 18,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -40,8 +40,8 @@
         }
       },
       "int": {
-        "value": 14,
-        "proficient": 0,
+        "value": 18,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -49,7 +49,7 @@
         }
       },
       "wis": {
-        "value": 11,
+        "value": 16,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -140,7 +140,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 1,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -166,7 +166,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -179,7 +179,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -205,7 +205,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -244,7 +244,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -270,7 +270,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -396,12 +396,12 @@
       },
       "senses": {
         "ranges": {
-          "darkvision": null,
+          "darkvision": 120,
           "blindsight": null,
           "tremorsense": null,
           "truesight": null
         },
-        "units": null,
+        "units": "ft",
         "special": ""
       },
       "spellcasting": "str",
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 17,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 52,
-        "max": 52,
+        "value": 153,
+        "max": 153,
         "temp": null,
         "tempmax": null,
-        "formula": "8d8 + 16"
+        "formula": "18d8 + 72"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Route Warden Savax</h2><p><em>Warden of Witness Station Seven, the First Under-Road Waystation. New for Phase 9. Career procedural administrator.</em></p><h3>Quick read</h3><ul><li>Indeterminate age &mdash; could be early forties, could be late sixties. Skin that has not seen sun in long enough that surface ageing markers do not apply.</li><li>Pale or shadowed features. Eyes that avoid the direct light of a torch.</li><li>Careful diction. Gloves &mdash; thin, dark leather, well-fitted. Always worn.</li><li>Silence around the feet. Walks without making sound.</li><li>Discomfort at open flame.</li></ul><p><strong>GM note:</strong> Do not confirm Savax's species in player-facing text. The physical details are deliberately ambiguous. Phase 9 player-facing language constraint: no naming of deep factions or species.</p><h3>Motive</h3><p>Keep the waystation operational. Process all transit cleanly. Avoid creating procedural irregularities that would draw attention from the deeper authority. <em>His career is the procedure.</em> Not personally invested in the Blooming Rot conspiracy; he administers transits without judgment of their purpose.</p><h3>Tell</h3><p>When Savax is genuinely uncertain about a procedural decision, he removes one glove, flexes the hand briefly, then replaces the glove. <em>This is the only physical sign that he is operating outside his comfort zone.</em></p><h3>Useful lines</h3><ul><li>\"Names are for surfaces.\"</li><li>\"If you are not witnessed, you are cargo.\"</li><li>\"You have descended without category.\"</li><li>\"Correction is still available.\"</li><li>\"I am the warden here. I am not the authority. I have been instructed.\"</li></ul><h3>Stat block</h3><p><strong>Bandit Captain (CR 2 base, adjusted to CR 5)</strong>:</p><ul><li>HP 75 (10d8 + 30). AC 16 (studded leather + route brace).</li><li>Multiattack: short-sword + dagger; or, in command mode, foregoes attack to issue a command.</li><li><strong>Procedural Command.</strong> Once per turn, when a route-cleaner or Silent Courier within 30 ft. takes Disengage or Dodge, that ally may also move up to 10 ft. as a reaction.</li><li><strong>Route Cant.</strong> Spoken commands in route shorthand; Insight DC 17 catches the gist.</li><li>Skills: Investigation +6, Insight +6, Persuasion +5, Deception +5, History +6, Arcana +4.</li><li>Saving throws: Wis +5, Int +5.</li><li>Equipment: route lock-pin, Warden Instruction Strip, bone fingerstamp matching his warden authority mark.</li></ul><h3>If captured alive</h3><p>Negotiates. Wants the party to leave the waystation intact and to allow him to file the day's events in a way that does not implicate him personally. Will trade information about Haskur's transfer, Kethren's authority, the next waystation, and Korre's channel closure for safe passage. Will not discuss the deeper authority.</p>",
+        "value": "<h2>Route Warden Savax</h2><p><em>Warden of Witness Station Seven, the First Under-Road Waystation. New for Phase 9. Career procedural administrator.</em></p><h3>Quick read</h3><ul><li>Indeterminate age &mdash; could be early forties, could be late sixties. Skin that has not seen sun in long enough that surface ageing markers do not apply.</li><li>Pale or shadowed features. Eyes that avoid the direct light of a torch.</li><li>Careful diction. Gloves &mdash; thin, dark leather, well-fitted. Always worn.</li><li>Silence around the feet. Walks without making sound.</li><li>Discomfort at open flame.</li></ul><p><strong>GM note:</strong> Do not confirm Savax's species in player-facing text. The physical details are deliberately ambiguous. Phase 9 player-facing language constraint: no naming of deep factions or species.</p><h3>Motive</h3><p>Keep the waystation operational. Process all transit cleanly. Avoid creating procedural irregularities that would draw attention from the deeper authority. <em>His career is the procedure.</em> Not personally invested in the Blooming Rot conspiracy; he administers transits without judgment of their purpose.</p><h3>Tell</h3><p>When Savax is genuinely uncertain about a procedural decision, he removes one glove, flexes the hand briefly, then replaces the glove. <em>This is the only physical sign that he is operating outside his comfort zone.</em></p><h3>Useful lines</h3><ul><li>\"Names are for surfaces.\"</li><li>\"If you are not witnessed, you are cargo.\"</li><li>\"You have descended without category.\"</li><li>\"Correction is still available.\"</li><li>\"I am the warden here. I am not the authority. I have been instructed.\"</li></ul><h3>Stat</h3><p><em>House block, CR 9 (5,000 XP): AC 17 (22 behind the Warden Post shutter), HP 153, three attacks a turn (+8; scimitar 11 slashing, heavy crossbow 15 piercing), Parry, Procedural Command, darkvision 120 ft. He offers correction once before any blade is drawn, and he will accept a declared category at any point in the fight. He carries the pin for the Warden Post&rsquo;s inner shutters. It opens nothing else; the gate has no keyhole.</em></p><h3>If captured alive</h3><p>Negotiates. Wants the party to leave the waystation intact and to allow him to file the day's events in a way that does not implicate him personally. Will trade information about Haskur's transfer, Kethren's authority, the next waystation, and Korre's channel closure for safe passage. Will not discuss the deeper authority.</p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 2,
+      "cr": 9,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -679,7 +679,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "slashing"
@@ -830,7 +830,7 @@
       "_key": "!actors.items!BR2P9A41b1c7fdf7.BR2Ifb87f3a8cd6a"
     },
     {
-      "name": "Pistol",
+      "name": "Heavy Crossbow",
       "system": {
         "description": {
           "value": "<p>[[/attack extended]]. [[/damage average extended]].</p>",
@@ -862,8 +862,8 @@
         "cover": null,
         "crewed": false,
         "range": {
-          "value": 30,
-          "long": 90,
+          "value": 100,
+          "long": 400,
           "units": "ft",
           "reach": null
         },
@@ -889,7 +889,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 10,
             "types": [
               "piercing"
@@ -914,12 +914,14 @@
         },
         "type": {
           "value": "martialR",
-          "baseItem": ""
+          "baseItem": "heavycrossbow"
         },
         "magicalBonus": null,
         "properties": [
           "amm",
-          "lod"
+          "hvy",
+          "lod",
+          "two"
         ],
         "proficient": null,
         "activities": {
@@ -951,7 +953,7 @@
             },
             "effects": [],
             "range": {
-              "value": "150",
+              "value": "100",
               "units": "ft",
               "special": "",
               "override": false
@@ -1005,15 +1007,15 @@
           }
         },
         "ammunition": {
-          "type": "firearmBullet"
+          "type": "crossbowBolt"
         },
         "mastery": "vex",
-        "identifier": "pistol"
+        "identifier": "heavy-crossbow"
       },
       "_id": "BR2I68b5be0a9458",
       "type": "weapon",
       "folder": "0qKr1rbesCSNE0MA",
-      "img": "modules/dnd-monster-manual/assets/icons/items/pistol.webp",
+      "img": "modules/dnd-players-handbook/assets/icons/items/heavy-crossbow.webp",
       "effects": [],
       "sort": 300000,
       "ownership": {
@@ -1029,7 +1031,7 @@
         }
       },
       "_stats": {
-        "compendiumSource": "Compendium.dnd-players-handbook.equipment.phbwepPistol0000",
+        "compendiumSource": "Compendium.dnd-players-handbook.equipment.Item.phbwepHeavyCross",
         "duplicateSource": null,
         "coreVersion": "13.346",
         "systemId": "dnd5e",
@@ -1205,7 +1207,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes two attacks, using [[/item .w3cX0piuU875Hc2M]] and [[/item .2TB9ZSIbtbi4UtSv]] in any combination.</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three attacks, using [[/item .BR2Ifb87f3a8cd6a]] or [[/item .BR2I68b5be0a9458]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -1260,75 +1262,14 @@
           "value": "monster",
           "subtype": ""
         },
-        "activities": {
-          "aLG3BRZL7P6OEjwd": {
-            "type": "utility",
-            "name": "Use",
-            "_id": "aLG3BRZL7P6OEjwd",
-            "sort": 0,
-            "activation": {
-              "type": "reaction",
-              "value": null,
-              "override": false,
-              "condition": "hit by a melee attack roll while holding a weapon"
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": ""
-              },
-              "override": false,
-              "prompt": true
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "roll": {
-              "prompt": false,
-              "visible": false,
-              "name": "Bonus AC",
-              "formula": "@prof"
-            },
-            "img": "",
-            "appliedEffects": []
-          }
-        },
+        "activities": {},
         "uses": {
           "spent": 0,
           "recovery": [],
           "max": ""
         },
         "description": {
-          "value": "<p><em>Trigger:</em> The [[lookup @name lowercase]] is [[lookup @activation.condition activity=aLG3BRZL7P6OEjwd]]. <em>Response:</em> The [[lookup @name lowercase]] adds [[lookup @prof]] to its AC against that attack, possibly causing it to miss.</p>",
+          "value": "<p><strong>Reaction.</strong> When [[lookup @name]] is hit by a melee attack roll while holding a weapon, he adds 2 to his AC against that attack, possibly causing it to miss.</p>",
           "chat": ""
         },
         "identifier": "parry",
@@ -1342,8 +1283,7 @@
         },
         "enchant": {},
         "prerequisites": {
-          "level": null,
-          "repeatable": false
+          "level": null
         },
         "properties": [],
         "requirements": "",
@@ -1372,6 +1312,116 @@
       },
       "sort": 1,
       "_key": "!actors.items!BR2P9A41b1c7fdf7.BR2Ifbd8cc74f058"
+    },
+    {
+      "_id": "BR2Ic27375eb153c",
+      "name": "Procedural Command",
+      "type": "feat",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p><strong>Bonus Action.</strong> The [[lookup @name lowercase]] names one ally within 60 feet that can hear it. That ally can use its Reaction to make one weapon attack, or to move up to its Speed without provoking Opportunity Attacks.</p>",
+          "chat": ""
+        },
+        "identifier": "procedural-command",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": []
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/svg/aura.svg",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.346",
+        "systemId": "dnd5e",
+        "systemVersion": "4.2.0",
+        "createdTime": 1737477331843,
+        "modifiedTime": 1737477731020,
+        "lastModifiedBy": "p7W6V9dOCsYphtv6",
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "sort": 400000,
+      "_key": "!actors.items!BR2P9A41b1c7fdf7.BR2Ic27375eb153c"
+    },
+    {
+      "_id": "BR2I313cb615091a",
+      "name": "Route Cant",
+      "type": "feat",
+      "system": {
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "activities": {},
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "description": {
+          "value": "<p>The [[lookup @name lowercase]] gives its orders in route shorthand. A creature that does not know the cant needs a successful DC 17 Wisdom (Insight) check to catch the gist of an order as it is given.</p>",
+          "chat": ""
+        },
+        "identifier": "route-cant",
+        "source": {
+          "revision": 1,
+          "rules": "2024"
+        },
+        "enchant": {},
+        "prerequisites": {
+          "level": null,
+          "repeatable": false
+        },
+        "properties": [],
+        "requirements": "",
+        "advancement": []
+      },
+      "folder": "4T18pEvubPMQLzvD",
+      "img": "icons/svg/aura.svg",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.346",
+        "systemId": "dnd5e",
+        "systemVersion": "4.2.0",
+        "createdTime": 1737477331843,
+        "modifiedTime": 1737477731020,
+        "lastModifiedBy": "p7W6V9dOCsYphtv6",
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "sort": 500000,
+      "_key": "!actors.items!BR2P9A41b1c7fdf7.BR2I313cb615091a"
     }
   ],
   "effects": [],

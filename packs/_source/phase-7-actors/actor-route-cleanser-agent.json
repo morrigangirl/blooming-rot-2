@@ -2,7 +2,7 @@
   "_id": "BR2P7Ae1044f760b",
   "name": "Route-Cleanser Agent",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/journal-art/spies.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/route-cleanser-agent-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -13,7 +13,7 @@
     },
     "abilities": {
       "str": {
-        "value": 10,
+        "value": 11,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -22,8 +22,8 @@
         }
       },
       "dex": {
-        "value": 15,
-        "proficient": 0,
+        "value": 16,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 10,
+        "value": 14,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -49,8 +49,8 @@
         }
       },
       "wis": {
-        "value": 14,
-        "proficient": 0,
+        "value": 16,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -58,7 +58,7 @@
         }
       },
       "cha": {
-        "value": 16,
+        "value": 11,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -153,7 +153,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 1,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -179,7 +179,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 1,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -205,7 +205,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 0,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -322,7 +322,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 15,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 27,
-        "max": 27,
+        "value": 58,
+        "max": 58,
         "temp": null,
         "tempmax": null,
-        "formula": "6d8"
+        "formula": "9d8 + 18"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Route-Cleanser Agent</h2><p><em>Drop-in token. Used at the False Stair (Node 6), the road-side waymark encounter (Node 7 option C), and the cistern climax retrieval (Clock 2 segment 4 extraction).</em></p><p>Lean, quiet, dressed for not being noticed. Wears a working-mason's apron with a small mallet and chisel set. Carries one or two poison-tipped darts in addition to a short blade.</p><p>Goals: deface waymarks, destroy or substitute documents, retrieve prisoners. <strong>Never fights to the death.</strong> Disengages if any party member is captured or any trap fires.</p><p><em>Stat block: Spy (CR 1) with one prepared dose of poison.</em></p>",
+        "value": "<h2>Route-Cleanser Agent</h2><p><em>Drop-in token. Used at the False Stair (Node 6), the road-side waymark encounter (Node 7 option C), and the cistern climax retrieval (Clock 2 segment 4 extraction).</em></p><p>Lean, quiet, dressed for not being noticed. Wears a working-mason's apron with a small mallet and chisel set. Carries one or two poison-tipped darts in addition to a short blade.</p><p>Goals: deface waymarks, destroy or substitute documents, retrieve prisoners. <strong>Never fights to the death.</strong> Disengages if any party member is captured or any trap fires.</p><p><em>Stat block: Scout Captain (MM 2024, CR 3, 700 XP). AC 15, HP 58; two attacks a turn, blade or crossbow. Shoots from height and cover, at spellcasters and at whoever carries the papers.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 1,
+      "cr": 3,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -537,7 +537,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/spy-master-*.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/route-cleanser-agent-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,
@@ -613,7 +613,7 @@
       }
     },
     "flags": {},
-    "randomImg": true,
+    "randomImg": false,
     "turnMarker": {
       "mode": 1,
       "animation": null,
@@ -840,7 +840,7 @@
     {
       "_key": "!actors.items!BR2P7Ae1044f760b.BR2I7dc8952b5c29",
       "_id": "BR2I7dc8952b5c29",
-      "name": "Hand Crossbow",
+      "name": "Light Crossbow",
       "type": "weapon",
       "img": "modules/dnd-players-handbook/assets/icons/items/hand-crossbow.webp",
       "system": {
@@ -873,8 +873,8 @@
         "cover": null,
         "crewed": false,
         "range": {
-          "value": 30,
-          "long": 120,
+          "value": 80,
+          "long": 320,
           "units": "ft",
           "reach": null
         },
@@ -901,7 +901,7 @@
           },
           "base": {
             "number": 1,
-            "denomination": 6,
+            "denomination": 8,
             "types": [
               "piercing"
             ],
@@ -924,14 +924,14 @@
           "conditions": ""
         },
         "type": {
-          "value": "martialR",
-          "baseItem": "handcrossbow"
+          "value": "simpleR",
+          "baseItem": "lightcrossbow"
         },
         "magicalBonus": null,
         "properties": [
           "amm",
-          "lgt",
-          "lod"
+          "lod",
+          "two"
         ],
         "proficient": null,
         "activities": {
@@ -963,7 +963,7 @@
             },
             "effects": [],
             "range": {
-              "value": "30",
+              "value": "80",
               "units": "ft",
               "special": "",
               "override": false
@@ -1022,7 +1022,7 @@
           "type": "crossbowBolt"
         },
         "mastery": "vex",
-        "identifier": "hand-crossbow"
+        "identifier": "light-crossbow"
       },
       "effects": [],
       "folder": "0qKr1rbesCSNE0MA",
@@ -1055,14 +1055,14 @@
       }
     },
     {
-      "_key": "!actors.items!BR2P7Ae1044f760b.BR2I5f2f5f6bdc61",
-      "_id": "BR2I5f2f5f6bdc61",
-      "name": "Cunning Action",
+      "_key": "!actors.items!BR2P7Ae1044f760b.BR2I2d00fa04e519",
+      "_id": "BR2I2d00fa04e519",
+      "name": "Multiattack",
       "type": "feat",
-      "img": "icons/skills/movement/figure-running-gray.webp",
+      "img": "icons/svg/aura.svg",
       "system": {
         "description": {
-          "value": "<p>Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: &amp;Reference[Dash], &amp;Reference[Disengage], or &amp;Reference[Hide].</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes two attacks, using [[/item .BR2I1c0a632428f9]] or [[/item .BR2I7dc8952b5c29]] in any combination.</p>",
           "chat": ""
         },
         "source": {
@@ -1075,7 +1075,7 @@
           "recovery": []
         },
         "type": {
-          "value": "class",
+          "value": "monster",
           "subtype": ""
         },
         "prerequisites": {
@@ -1083,250 +1083,20 @@
         },
         "properties": [],
         "requirements": "",
-        "activities": {
-          "NtS3iThuWWwm8O62": {
-            "type": "utility",
-            "_id": "NtS3iThuWWwm8O62",
-            "activation": {
-              "type": "bonus",
-              "value": null,
-              "override": false,
-              "condition": ""
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": ""
-              },
-              "override": false,
-              "prompt": true
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "sort": 100000,
-            "roll": {
-              "prompt": false,
-              "visible": false,
-              "name": "",
-              "formula": ""
-            },
-            "name": "Dash",
-            "img": "",
-            "appliedEffects": []
-          },
-          "AeCciDTvw3kS583a": {
-            "type": "utility",
-            "name": "Disengage",
-            "_id": "AeCciDTvw3kS583a",
-            "activation": {
-              "type": "bonus",
-              "value": null,
-              "override": false,
-              "condition": ""
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": ""
-              },
-              "override": false,
-              "prompt": false
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "sort": 300000,
-            "roll": {
-              "prompt": false,
-              "visible": false,
-              "name": "",
-              "formula": ""
-            },
-            "img": "",
-            "appliedEffects": []
-          },
-          "NiI5qEhg9TepZxMh": {
-            "type": "utility",
-            "_id": "NiI5qEhg9TepZxMh",
-            "activation": {
-              "type": "bonus",
-              "value": null,
-              "override": false,
-              "condition": ""
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": []
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [
-              {
-                "_id": "YLfpwyCVUObRTopP"
-              }
-            ],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": "self"
-              },
-              "override": false,
-              "prompt": true
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "sort": 0,
-            "roll": {
-              "prompt": false,
-              "visible": false,
-              "name": "",
-              "formula": ""
-            },
-            "name": "Hide",
-            "img": "",
-            "appliedEffects": []
-          }
-        },
+        "activities": {},
         "enchant": {},
-        "identifier": "cunning-action"
+        "identifier": "multiattack"
       },
-      "effects": [
-        {
-          "name": "Hiding",
-          "img": "icons/skills/movement/figure-running-gray.webp",
-          "origin": "Compendium.dnd-players-handbook.classes.Item.phbrgeCunningAct",
-          "transfer": false,
-          "_id": "YLfpwyCVUObRTopP",
-          "type": "base",
-          "system": {},
-          "changes": [],
-          "disabled": false,
-          "duration": {
-            "startTime": null,
-            "seconds": null,
-            "combat": null,
-            "rounds": null,
-            "turns": null,
-            "startRound": null,
-            "startTurn": null
-          },
-          "description": "",
-          "tint": "#ffffff",
-          "statuses": [
-            "hiding"
-          ],
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "coreVersion": "13.346",
-            "systemId": "dnd5e",
-            "systemVersion": "4.0.0",
-            "createdTime": 1724986029023,
-            "modifiedTime": 1726859963646,
-            "lastModifiedBy": "rL0ykqNFC97PcTW6",
-            "exportSource": null
-          },
-          "_key": "!actors.items.effects!BR2P7Ae1044f760b.BR2I5f2f5f6bdc61.YLfpwyCVUObRTopP"
-        }
-      ],
+      "effects": [],
       "folder": "4T18pEvubPMQLzvD",
-      "sort": 0,
+      "sort": 100000,
       "ownership": {
         "default": 0,
         "p7W6V9dOCsYphtv6": 3
       },
-      "flags": {
-        "dnd5e": {},
-        "core": {
-          "sourceId": "Compendium.dnd-players-handbook.classes.Item.phbrgeCunningAct"
-        }
-      },
+      "flags": {},
       "_stats": {
-        "compendiumSource": "Compendium.dnd-players-handbook.classes.Item.phbrgeCunningAct",
+        "compendiumSource": null,
         "duplicateSource": null,
         "coreVersion": "13.351",
         "systemId": "dnd5e",

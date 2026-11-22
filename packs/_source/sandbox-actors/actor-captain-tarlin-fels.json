@@ -543,8 +543,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -608,7 +608,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -1213,7 +1213,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes {count} [[/item]] attacks and uses [[/item]].</p>",
+          "value": "<p>[[lookup @name]] makes two attacks, using [[/item .BR2I0d4e0b7e7e31]] or [[/item .BR2I29e15f53bd49]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -1266,7 +1266,7 @@
       "img": "icons/skills/melee/shield-block-bash-blue.webp",
       "system": {
         "description": {
-          "value": "<p>When another creature damages you with a melee attack roll, you can take a Reaction and expend one Superiority Die to reduce the damage by the number you roll on your Superiority Die plus your Strength or Dexterity modifier (your choice).</p><section class=\"secret\" id=\"secret-0wY3O9dAMQDKj066\"><p><strong>Foundry Note</strong></p><p>This feature includes a Healing Reaction activity which can be used to retroactively recover the received damage.</p></section>",
+          "value": "<p><strong>Reaction.</strong> <em>Trigger:</em> [[lookup @name]] is hit by a melee attack roll while holding a weapon. <em>Response:</em> [[lookup @name]] adds 2 to AC against that attack, possibly causing it to miss.</p>",
           "chat": ""
         },
         "source": {
@@ -1279,92 +1279,15 @@
           "recovery": []
         },
         "type": {
-          "value": "class",
-          "subtype": "maneuver"
+          "value": "monster",
+          "subtype": ""
         },
         "prerequisites": {
-          "level": 3
+          "level": null
         },
         "properties": [],
         "requirements": "",
-        "activities": {
-          "F4UxiihGgkdv4orJ": {
-            "type": "heal",
-            "_id": "F4UxiihGgkdv4orJ",
-            "activation": {
-              "type": "reaction",
-              "value": null,
-              "override": false,
-              "condition": "When another creature damages you with a melee attack roll"
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": [
-                {
-                  "type": "itemUses",
-                  "value": "1",
-                  "target": "Compendium.dnd-players-handbook.classes.Item.phbftrCombatSupe"
-                }
-              ]
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": "self",
-                "special": ""
-              },
-              "override": false,
-              "prompt": false
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "sort": 0,
-            "healing": {
-              "number": null,
-              "denomination": "",
-              "types": [
-                "healing"
-              ],
-              "custom": {
-                "enabled": true,
-                "formula": "@scale.battle-master.superiority.die + max(@abilities.str.mod, @abilities.dex.mod)"
-              },
-              "scaling": {
-                "number": 1
-              },
-              "bonus": ""
-            },
-            "name": "",
-            "img": "",
-            "appliedEffects": []
-          }
-        },
+        "activities": {},
         "enchant": {},
         "identifier": "parry"
       },

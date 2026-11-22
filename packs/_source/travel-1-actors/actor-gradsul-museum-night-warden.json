@@ -2,7 +2,7 @@
   "_id": "BR2T1ActWarden00",
   "name": "Museum Night Warden",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/portraits/scout.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/museum-night-warden-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -543,7 +543,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/scout.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/museum-night-warden-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,

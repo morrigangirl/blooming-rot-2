@@ -2,7 +2,7 @@
   "_id": "BR2T1ActWatch000",
   "name": "Gradsul Watchman",
   "type": "npc",
-  "img": "modules/dnd-monster-manual/assets/journal-art/toughs.webp",
+  "img": "modules/blooming-rot-2/assets/portraits/gradsul-watchman-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -538,14 +538,14 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/dnd-monster-manual/assets/tokens/tough.webp",
+      "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -609,7 +609,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },

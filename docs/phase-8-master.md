@@ -1,5 +1,8 @@
 # Phase 8 — The Stair Beneath Tarnsmere — Master GM Walkthrough
 
+> **Superseded by the v2 consistency pass (November 2026).** The journals in `packs/_source` are the record. This file predates that pass and is kept for history; where it disagrees with the journals, the journals are right. See `docs/v2-remaining-fixes.md`.
+
+
 *A spoon-fed run guide. Read top to bottom; the order on this page is the order at the table. Phase 8 is a location crawl, not a scene sequence — but the locations resolve in a roughly fixed shape: surface, threshold, door, descent.*
 
 ---

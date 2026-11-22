@@ -16,7 +16,7 @@
         }
       },
       "dex": {
-        "value": 16,
+        "value": 18,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -98,14 +98,14 @@
         "limit": 1
       },
       "hp": {
-        "value": 65,
-        "max": 65,
+        "value": 97,
+        "max": 97,
         "temp": 0,
         "tempmax": 0,
-        "formula": "10d8+20"
+        "formula": "15d8 + 30"
       },
       "ac": {
-        "flat": 15,
+        "flat": 16,
         "calc": "natural",
         "formula": ""
       },
@@ -117,7 +117,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Vesten Quill — The Courier Handler</h2>\n<p><em>The handler above Trell, the courier in the dead-drop chain. Late thirties, lean, sharp-faced, soft-spoken. Operates from a rented room above a printer's shop on Quill Street under the cover identity of a quiet northern lawyer. Receives packets from Trell via the Hall of Bonds dead-drop; forwards them by his own channel to a Hardby-aligned letter agency operating out of a Greyhawk City address. Does not know the conspiracy's larger structure; treats the work as paid intermediary services. Will surrender at half HP. Will name the next layer up. Will not name the layer above that (he does not know).</em></p>\n<h3>Combat behavior</h3>\n<p><strong>Surrenders at half HP.</strong> Carries a scimitar, a hand crossbow, and a concealed dagger. Has a whistle on a cord around his neck — uses it on round 1 to summon one Thug from a neighboring rooftop (arrives round 3). Parry reaction makes him hard to hit on the first round of any engagement.</p>\n<h3>Statblock summary (CR 2, PB +2 — Bandit Captain analog)</h3>\n<p>AC 15 (studded leather) · HP 65 (10d8+20) · Speed 30 ft. · Init +3 · Passive Perception 10</p>\n<p>STR 15 · DEX 16 · CON 14 · INT 14 · WIS 11 · CHA 14. Saves: STR +4, DEX +5, WIS +2.</p>\n<p>Skills: Athletics +4, Deception +4. Senses: Passive Perception 10. Languages: Common, Old Aerdi, Hardby trade cipher.</p>\n<h3>Actions</h3>\n<ul>\n<li><strong>Multiattack.</strong> Two melee attacks (scimitar + dagger, or two scimitar) and one Hand Crossbow.</li>\n<li><strong>Scimitar.</strong> +5 melee, 1d6+3 slashing.</li>\n<li><strong>Dagger.</strong> +5 melee or thrown 20/60, 1d4+3 piercing.</li>\n<li><strong>Hand Crossbow.</strong> +5 ranged, range 30/120, 1d6+3 piercing.</li>\n</ul>\n<h3>Reactions</h3>\n<ul>\n<li><strong>Parry.</strong> When hit by a melee attack he can see, +2 to AC against that attack.</li>\n</ul>\n<h3>Optional support</h3>\n<ul>\n<li><strong>Thug 1</strong> in the room with Quill (only if Quill has been warned). CR 1/2 SRD Thug. AC 11, HP 32, mace + heavy crossbow.</li>\n<li><strong>Thug 2</strong> arrives from a neighboring rooftop on round 3. Identical to Thug 1.</li>\n</ul>\n<h3>Source</h3>\n<p><em>Blooming Rot, Part 2 — Phase 5.</em> See <em>The Courier Chain — Tracing Up From Pell</em> in the Leak Operation journal for the encounter setup. <strong>This is the only combat encounter in Phase 5.</strong></p>",
+        "value": "<h2>Vesten Quill — The Courier Handler</h2>\n<p><em>The handler above Trell, the courier in the dead-drop chain. Late thirties, lean, sharp-faced, soft-spoken. Operates from a rented room above a printer's shop on Quill Street under the cover identity of a quiet northern lawyer. Receives packets from Trell via the Hall of Bonds dead-drop; forwards them by his own channel to a Hardby-aligned letter agency operating out of a Greyhawk City address. Does not know the conspiracy's larger structure; treats the work as paid intermediary services. Will surrender at half HP. Will name the next layer up. Will not name the layer above that (he does not know).</em></p>\n<h3>Combat behavior</h3>\n<p>He is a handler, not a soldier, and he fights for exactly as long as it takes his papers to burn and his people to arrive. Round 1: the whistle, the cabinet, the brazier. After that he fights with his back to the window, Parry for the hardest hitter, and goes out of it the moment the roofs are his. He yields at half his hit points if he cannot reach the window, and at once if the militia is in the street.</p>\n<h3>Stat block (house, CR 5, 1,800 XP)</h3>\n<p>AC 16 · HP 97 (15d8 + 30) · Speed 30 ft. · Initiative +4</p>\n<p>STR 15 · DEX 18 · CON 14 · INT 14 · WIS 11 · CHA 14. Saves: STR +5, DEX +7, WIS +3.</p>\n<p>Skills: Athletics +5, Deception +5. Languages: Common, Old Aerdi, Hardby trade cipher.</p>\n<p><strong>Multiattack.</strong> Three attacks, with scimitar, dagger or hand crossbow in any combination.</p>\n<p><strong>Scimitar.</strong> +7, 2d6 + 4 slashing. <strong>Dagger.</strong> +7, melee or thrown 20/60, 2d4 + 4 piercing. <strong>Hand Crossbow.</strong> +7, range 30/120, 2d6 + 4 piercing.</p>\n<p><strong>Parry (reaction).</strong> +3 to AC against one melee attack that would hit him.</p>\n<h3>His people</h3>\n<p>A clerk (MM Tough Boss), four roof men (MM Warrior Veteran), a marksman (MM Scout Captain), and a lane team of two knife-hands and four Thugs (MM Bandit Captain, MM Tough). See The Courier Chain. The numbers and his people's plan are there.</p>\n<h3>Source</h3>\n<p><em>Blooming Rot, Part 2 — Phase 5.</em> See <em>The Courier Chain — Tracing Up From Pell</em> in the Leak Operation journal for the encounter setup. <strong>The numbers and his people's plan are there.</strong></p>",
         "public": ""
       },
       "alignment": "Neutral Evil",
@@ -129,7 +129,7 @@
         "custom": ""
       },
       "environment": "urban",
-      "cr": 2,
+      "cr": 5,
       "spellLevel": 0,
       "source": {
         "custom": "Blooming Rot, Part 2",
@@ -447,7 +447,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "slashing"
@@ -660,7 +660,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 4,
             "types": [
               "piercing"
@@ -874,7 +874,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "piercing"
@@ -1272,7 +1272,7 @@
       "img": "icons/sundries/misc/whistle-pipe-bronze.webp",
       "system": {
         "description": {
-          "value": "<p>A thin silver whistle on a cord around his neck. Calls one Thug from a neighboring rooftop; the Thug arrives by round 3 of any combat. (Use SRD Thug stat block.)</p>",
+          "value": "<p>A thin silver whistle on a cord around his neck. Two blasts bring his roof men; see The Courier Chain for who they are and when they arrive.</p>",
           "chat": ""
         },
         "source": {
@@ -1383,7 +1383,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes {count} [[/item]] attacks and uses [[/item]].</p>",
+          "value": "<p>[[lookup @name]] makes three attacks, using [[/item .BR2I7d6b71b2a135]], [[/item .BR2I9829a55c1122]] or [[/item .BR2Ib11d26afc7a8]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -1435,7 +1435,7 @@
       "img": "icons/skills/melee/shield-block-bash-blue.webp",
       "system": {
         "description": {
-          "value": "<p>When another creature damages you with a melee attack roll, you can take a Reaction and expend one Superiority Die to reduce the damage by the number you roll on your Superiority Die plus your Strength or Dexterity modifier (your choice).</p><section class=\"secret\" id=\"secret-0wY3O9dAMQDKj066\"><p><strong>Foundry Note</strong></p><p>This feature includes a Healing Reaction activity which can be used to retroactively recover the received damage.</p></section>",
+          "value": "<p><strong>Reaction.</strong> When [[lookup @name]] is hit by a melee attack roll while holding a weapon, he adds 3 to his AC against that attack, possibly causing it to miss.</p>",
           "chat": ""
         },
         "source": {
@@ -1448,92 +1448,15 @@
           "recovery": []
         },
         "type": {
-          "value": "class",
-          "subtype": "maneuver"
+          "value": "monster",
+          "subtype": ""
         },
         "prerequisites": {
-          "level": 3
+          "level": null
         },
         "properties": [],
         "requirements": "",
-        "activities": {
-          "F4UxiihGgkdv4orJ": {
-            "type": "heal",
-            "_id": "F4UxiihGgkdv4orJ",
-            "activation": {
-              "type": "reaction",
-              "value": null,
-              "override": false,
-              "condition": "When another creature damages you with a melee attack roll"
-            },
-            "consumption": {
-              "scaling": {
-                "allowed": false
-              },
-              "spellSlot": true,
-              "targets": [
-                {
-                  "type": "itemUses",
-                  "value": "1",
-                  "target": "Compendium.dnd-players-handbook.classes.Item.phbftrCombatSupe"
-                }
-              ]
-            },
-            "description": {
-              "chatFlavor": ""
-            },
-            "duration": {
-              "units": "inst",
-              "concentration": false,
-              "override": false
-            },
-            "effects": [],
-            "range": {
-              "override": false,
-              "units": "self",
-              "special": ""
-            },
-            "target": {
-              "template": {
-                "contiguous": false,
-                "units": "ft",
-                "type": ""
-              },
-              "affects": {
-                "choice": false,
-                "count": "",
-                "type": "self",
-                "special": ""
-              },
-              "override": false,
-              "prompt": false
-            },
-            "uses": {
-              "spent": 0,
-              "recovery": [],
-              "max": ""
-            },
-            "sort": 0,
-            "healing": {
-              "number": null,
-              "denomination": "",
-              "types": [
-                "healing"
-              ],
-              "custom": {
-                "enabled": true,
-                "formula": "@scale.battle-master.superiority.die + max(@abilities.str.mod, @abilities.dex.mod)"
-              },
-              "scaling": {
-                "number": 1
-              },
-              "bonus": ""
-            },
-            "name": "",
-            "img": "",
-            "appliedEffects": []
-          }
-        },
+        "activities": {},
         "enchant": {},
         "identifier": "parry"
       },

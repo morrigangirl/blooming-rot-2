@@ -2,7 +2,7 @@
   "_id": "BR2P3A3c0367a197",
   "name": "Berrin Onn",
   "type": "npc",
-  "img": "modules/blooming-rot-2/assets/portraits/halver-onn-portrait.png",
+  "img": "modules/blooming-rot-2/assets/portraits/berrin-onn-portrait.png",
   "system": {
     "currency": {
       "pp": 0,
@@ -536,7 +536,7 @@
     "width": 1,
     "height": 1,
     "texture": {
-      "src": "modules/blooming-rot-2/assets/tokens/halver-onn-token.png",
+      "src": "modules/blooming-rot-2/assets/tokens/berrin-onn-token.png",
       "anchorX": 0.5,
       "anchorY": 0.5,
       "offsetX": 0,

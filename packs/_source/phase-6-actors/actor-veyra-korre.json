@@ -22,8 +22,8 @@
         }
       },
       "dex": {
-        "value": 15,
-        "proficient": 0,
+        "value": 18,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 10,
+        "value": 14,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -40,7 +40,7 @@
         }
       },
       "int": {
-        "value": 12,
+        "value": 14,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -50,7 +50,7 @@
       },
       "wis": {
         "value": 14,
-        "proficient": 0,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -59,7 +59,7 @@
       },
       "cha": {
         "value": 16,
-        "proficient": 0,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -153,7 +153,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 1,
+        "value": 2,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -205,7 +205,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -244,7 +244,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -309,7 +309,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 15,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 27,
-        "max": 27,
+        "value": 78,
+        "max": 78,
         "temp": null,
         "tempmax": null,
-        "formula": "6d8"
+        "formula": "12d8 + 24"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Veyra Korre — V. Korre, Greyhawk Handler</h2><p><em>Surface operator. Not mastermind. Treat as Spy (CR 1) with Bandit Captain tactical features (Parry reaction, Cunning Action) for an effective CR 4-5 in the cistern.</em></p><p>Late thirties or early forties — she has worked at making her age unreadable. Medium frame, contained, hands always free. Dresses to be three different women in the same week.</p><p><strong>Veyra Korre is itself an alias.</strong> Her birth name is not the campaign's payoff and the GM should not pursue it.</p><h3>Motive</h3><p>To run her correspondence-handling business for three more years and retire to a small Aerdy port town. She has been disciplined about not asking what is in the packets.</p><h3>Tell</h3><p>When she is about to lie, she touches her left wrist with her right thumb. Insight DC 16.</p><h3>Leverage</h3><p>Threat of formal exposure to her Aerdy correspondents; promise of safe passage out of the trade; concrete evidence that her client is using her without telling her. Bribery in coin does not work.</p><h3>What she knows</h3><ul><li>Haskur arrived from an eastern financial route.</li><li>He is being transferred to a route called the Seventh Stair.</li><li>The younger man (\"the courier\") is the route's courier, not Haskur's subordinate.</li><li>\"E.\" is not someone she has met. Instructions arrive through sealed packets with nonstandard wax.</li><li>The phrase \"clean hands drown first\" came in one of the packets. She does not know its origin.</li></ul><h3>What she does not know</h3><p>E.'s identity. The final destination beyond the Seventh Stair. The deeper organization. The full purpose of Blooming Rot.</p><h3>Behaviour if cornered</h3><p>Burns records before fighting. Runs before being captured. Has rehearsed her exit from every room she rents. Can be captured by excellent play.</p>",
+        "value": "<h2>Veyra Korre — V. Korre, Greyhawk Handler</h2><p><em>Surface operator. Not mastermind. House block, CR 4 (1,100 XP): AC 15, HP 78, two attacks a turn (+6, poisoned), Cunning Action, Parry. She comes to the cistern only if the Trail Clock stands at 0&ndash;2, says two words, and is through the service door on her own first turn. The numbers are for the turn it takes her to reach a door.</em></p><p>Late thirties or early forties — she has worked at making her age unreadable. Medium frame, contained, hands always free. Dresses to be three different women in the same week.</p><p><strong>Veyra Korre is itself an alias.</strong> Her birth name is not the campaign's payoff and the GM should not pursue it.</p><h3>Motive</h3><p>To run her correspondence-handling business for three more years and retire to a small Aerdy port town. She has been disciplined about not asking what is in the packets.</p><h3>Tell</h3><p>When she is about to lie, she touches her left wrist with her right thumb. Insight DC 16.</p><h3>Leverage</h3><p>Threat of formal exposure to her Aerdy correspondents; promise of safe passage out of the trade; concrete evidence that her client is using her without telling her. Bribery in coin does not work.</p><h3>What she knows</h3><ul><li>Haskur arrived from an eastern financial route.</li><li>He is being transferred to a route called the Seventh Stair.</li><li>The younger man (\"the courier\") is the route's courier, not Haskur's subordinate.</li><li>\"E.\" is not someone she has met. Instructions arrive through sealed packets with nonstandard wax.</li><li>The phrase \"clean hands drown first\" came in one of the packets. She does not know its origin.</li></ul><h3>What she does not know</h3><p>E.'s identity. The final destination beyond the Seventh Stair. The deeper organization. The full purpose of Blooming Rot.</p><h3>Behaviour if cornered</h3><p>Burns records before fighting. Runs before being captured. Has rehearsed her exit from every room she rents. Can be captured by excellent play.</p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 1,
+      "cr": 4,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -789,7 +789,25 @@
                 "bonus": ""
               },
               "includeBase": true,
-              "parts": []
+              "parts": [
+                {
+                  "number": 2,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "poison"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
             },
             "uses": {
               "spent": 0,
@@ -1004,7 +1022,25 @@
                 "bonus": ""
               },
               "includeBase": true,
-              "parts": []
+              "parts": [
+                {
+                  "number": 2,
+                  "denomination": 6,
+                  "bonus": "",
+                  "types": [
+                    "poison"
+                  ],
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  },
+                  "scaling": {
+                    "mode": "",
+                    "number": null,
+                    "formula": ""
+                  }
+                }
+              ]
             },
             "uses": {
               "spent": 0,
@@ -1327,6 +1363,112 @@
       },
       "_stats": {
         "compendiumSource": "Compendium.dnd-players-handbook.classes.Item.phbrgeCunningAct",
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1724425981415,
+        "modifiedTime": 1726075582469,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P6A9de18b52c6.BR2I1e3b08aaadc6",
+      "_id": "BR2I1e3b08aaadc6",
+      "name": "Multiattack",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": {
+          "value": "<p>[[lookup @name]] makes two attacks, using [[/item .BR2I28835146911f]] or [[/item .BR2I5660d9029bbe]] in any combination. Blade and bolts are dressed: each hit deals an extra 7 (2d6) Poison damage.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "",
+          "rules": "2024"
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 2
+        },
+        "properties": [],
+        "requirements": "",
+        "activities": {},
+        "enchant": {},
+        "identifier": "multiattack"
+      },
+      "effects": [],
+      "folder": "4T18pEvubPMQLzvD",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": 1724425981415,
+        "modifiedTime": 1726075582469,
+        "lastModifiedBy": "dnd5ebuilder0000",
+        "exportSource": null
+      }
+    },
+    {
+      "_key": "!actors.items!BR2P6A9de18b52c6.BR2I26da08dfcf5b",
+      "_id": "BR2I26da08dfcf5b",
+      "name": "Parry",
+      "type": "feat",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "description": {
+          "value": "<p><strong>Reaction.</strong> When [[lookup @name]] is hit by a melee attack roll while holding a weapon, she adds 2 to her AC against that attack, possibly causing it to miss.</p>",
+          "chat": ""
+        },
+        "source": {
+          "custom": "",
+          "rules": "2024"
+        },
+        "uses": {
+          "max": "",
+          "spent": 0,
+          "recovery": []
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "prerequisites": {
+          "level": 2
+        },
+        "properties": [],
+        "requirements": "",
+        "activities": {},
+        "enchant": {},
+        "identifier": "parry"
+      },
+      "effects": [],
+      "folder": "4T18pEvubPMQLzvD",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "p7W6V9dOCsYphtv6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
         "duplicateSource": null,
         "coreVersion": "13.351",
         "systemId": "dnd5e",

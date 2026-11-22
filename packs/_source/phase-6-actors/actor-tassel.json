@@ -1210,7 +1210,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes {count} [[/item]] attacks and uses [[/item]].</p>",
+          "value": "<p>[[lookup @name]] makes two attacks, using [[/item .BR2I8a10ebc17e15]] or [[/item .BR2I6d23ad818d5c]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",

@@ -22,7 +22,7 @@
         }
       },
       "dex": {
-        "value": 16,
+        "value": 18,
         "proficient": 1,
         "max": null,
         "bonuses": {
@@ -31,7 +31,7 @@
         }
       },
       "con": {
-        "value": 12,
+        "value": 14,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -41,7 +41,7 @@
       },
       "int": {
         "value": 14,
-        "proficient": 1,
+        "proficient": 0,
         "max": null,
         "bonuses": {
           "check": "",
@@ -50,7 +50,7 @@
       },
       "wis": {
         "value": 15,
-        "proficient": 0,
+        "proficient": 1,
         "max": null,
         "bonuses": {
           "check": "",
@@ -101,7 +101,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 0,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -322,7 +322,7 @@
           "max": null,
           "mode": 0
         },
-        "value": 2,
+        "value": 1,
         "bonuses": {
           "check": "",
           "passive": ""
@@ -396,12 +396,12 @@
       },
       "senses": {
         "ranges": {
-          "darkvision": null,
+          "darkvision": 60,
           "blindsight": null,
           "tremorsense": null,
           "truesight": null
         },
-        "units": null,
+        "units": "ft",
         "special": ""
       },
       "spellcasting": "str",
@@ -419,18 +419,18 @@
         "limit": 1
       },
       "ac": {
-        "flat": null,
-        "calc": "default"
+        "flat": 16,
+        "calc": "flat"
       },
       "hd": {
         "spent": 0
       },
       "hp": {
-        "value": 66,
-        "max": 66,
+        "value": 110,
+        "max": 110,
         "temp": null,
         "tempmax": null,
-        "formula": "12d8 + 12"
+        "formula": "17d8 + 34"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Silent Courier</h2><p><em>A subordinate route courier. Generic drop-in for Phase 9 transit encounters. Distinct from the Phase 7 Silent Scout (which is a Cairn Hills surface-side scout).</em></p><h3>Quick read</h3><ul><li>Indeterminate age, hard to tell. Lean. Always at full attention.</li><li>Grey-and-bone clothing, similar to Kethren but with simpler braid and no fingerstamp.</li><li>Smoked-quartz route-mask hanging at the belt. Reinforced boots.</li><li>Small writing case with brass clasps at the hip, containing route notes and (possibly) one sealed dispatch.</li></ul><h3>Motive</h3><p>Get past the waystation and on to wherever they are going. Does not work for Korre directly &mdash; works for the route's dispatch system. Engages the party only if directly threatened, and even then prefers to disengage.</p><h3>Tell</h3><p>Reaches for the route-mask at their belt when about to flee &mdash; checking it is still there before bolting.</p><h3>Useful lines</h3><ul><li>(usually silent)</li><li>\"Channel.\"</li><li>\"Authorised passage.\"</li><li>\"Escort declared.\"</li><li>\"If you do not let me go, the route will recall me. I will tell you anything you want if you do not let them recall me.\"</li></ul><h3>Stat block</h3><p><strong>Scout Captain (CR 3 base, adjusted)</strong>:</p><ul><li>HP 58 (9d8 + 18). AC 14.</li><li>Multiattack: short-sword + hand crossbow.</li><li>Speed 35 ft. Disengage as bonus action.</li><li><strong>Evasive.</strong> Dexterity-save effects for half damage take no damage on success.</li><li><strong>Route-Mask.</strong> Ignores difficult terrain from smoke/dust/low light; darkvision 60 ft. while worn.</li><li>Skills: Stealth +7, Survival +5, Perception +6.</li><li>Equipment: short-sword, hand crossbow with 20 bolts, route-mask, writing case (route notes + 1 sealed dispatch).</li></ul><h3>Capture value</h3><p>A captured Silent Courier is a major Phase 9 intelligence prize. The sealed dispatch in their writing case tells the party where the courier was going and roughly what category of business they were carrying. Reading: Investigation DC 14, History DC 16 for full translation.</p>",
+        "value": "<h2>Silent Courier</h2><p><em>A subordinate route courier. Generic drop-in for Phase 9 transit encounters. Distinct from the Phase 7 Silent Scout (which is a Cairn Hills surface-side scout).</em></p><h3>Quick read</h3><ul><li>Indeterminate age, hard to tell. Lean. Always at full attention.</li><li>Grey-and-bone clothing, similar to Kethren but with simpler braid and no fingerstamp.</li><li>Smoked-quartz route-mask hanging at the belt. Reinforced boots.</li><li>Small writing case with brass clasps at the hip, containing route notes and (possibly) one sealed dispatch.</li></ul><h3>Motive</h3><p>Get past the waystation and on to wherever they are going. Does not work for Korre directly &mdash; works for the route's dispatch system. Engages the party only if directly threatened, and even then prefers to disengage.</p><h3>Tell</h3><p>Reaches for the route-mask at their belt when about to flee &mdash; checking it is still there before bolting.</p><h3>Useful lines</h3><ul><li>(usually silent)</li><li>\"Channel.\"</li><li>\"Authorised passage.\"</li><li>\"Escort declared.\"</li><li>\"If you do not let me go, the route will recall me. I will tell you anything you want if you do not let them recall me.\"</li></ul><h3>Stat</h3><p><em>House block, CR 7 (2,900 XP): AC 16, HP 110, three attacks a turn (+7), Aim, Uncanny Dodge, darkvision 60 ft. through the route-mask. Does not fight for the room. Orders: get the station&rsquo;s report through the gate. Runs for it, shoots only at whoever is in the way, and goes into the cistern slit if the gallery is closed.</em></p><h3>Capture value</h3><p>A captured Silent Courier is a major Phase 9 intelligence prize. The sealed dispatch in their writing case tells the party where the courier was going and roughly what category of business they were carrying. Reading: Investigation DC 14, History DC 16 for full translation.</p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 3,
+      "cr": 7,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -543,8 +543,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -608,7 +608,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -627,7 +627,7 @@
       "name": "Shortsword",
       "system": {
         "description": {
-          "value": "<p>[[/attack extended]]. [[/damage average extended]], plus plus 10 (3d6) Piercing damage if the attack was made with Advantage.</p>",
+          "value": "<p>[[/attack extended]]. [[/damage average extended]], plus 10 (3d6) Piercing damage if the attack was made with Advantage.</p>",
           "chat": ""
         },
         "price": {
@@ -1400,7 +1400,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>The [[lookup @name lowercase]] makes two attacks, using [[/item .lPlB7NmujNipH61R]] or [[/item .5hkcwWhPWB1jJtji]] in any combination.</p>",
+          "value": "<p>The [[lookup @name lowercase]] makes three attacks, using [[/item .BR2I3d4dcb185fd2]] or [[/item .BR2I031b2a91fe4a]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",

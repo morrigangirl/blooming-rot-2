@@ -24,7 +24,7 @@
   "thumb": null,
   "width": 3072,
   "height": 4096,
-  "padding": 0.25,
+  "padding": 0,
   "initial": null,
   "backgroundColor": "#999999",
   "grid": {
@@ -86,7 +86,7 @@
   "lights": [],
   "notes": [
     {
-      "_id": "NoteP5Chain01",
+      "_id": "NoteP5ChainLwk01",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChain",
       "x": 1753,
@@ -114,10 +114,10 @@
       "text": "Civic copy room — dead-drop brick (3rd from bottom, 4th from left)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain01"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk01"
     },
     {
-      "_id": "NoteP5Chain02",
+      "_id": "NoteP5ChainLwk02",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChain",
       "x": 1271,
@@ -145,10 +145,10 @@
       "text": "Cooper's lane crossing — Trell passes Tue/Fri, 7th-8th bells",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain02"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk02"
     },
     {
-      "_id": "NoteP5Chain03",
+      "_id": "NoteP5ChainLwk03",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChain",
       "x": 1804,
@@ -176,10 +176,10 @@
       "text": "Civic courier desk — Pell Garven (honest, no relation)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain03"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk03"
     },
     {
-      "_id": "NoteP5Chain04",
+      "_id": "NoteP5ChainLwk04",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChain",
       "x": 1066,
@@ -207,10 +207,10 @@
       "text": "Quill Street — rented room above Ven Sallis's printshop",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain04"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk04"
     },
     {
-      "_id": "NoteP5Chain05",
+      "_id": "NoteP5ChainLwk05",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChain",
       "x": 2214,
@@ -238,10 +238,10 @@
       "text": "Hall of Bonds — sealed lead pipe behind south buttress",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain05"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk05"
     },
     {
-      "_id": "NoteP5Chain06",
+      "_id": "NoteP5ChainLwk06",
       "entryId": "BR2P5LkOpJrnl",
       "pageId": "BR2P5LkPgChoices",
       "x": 1435,
@@ -269,7 +269,7 @@
       "text": "Wick Lane — Sera Pell's dressmaker's shop (protection detail)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5Chain06"
+      "_key": "!scenes.notes!BR2P5S2cfb733387.NoteP5ChainLwk06"
     }
   ],
   "regions": [],

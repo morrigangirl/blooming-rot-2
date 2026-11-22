@@ -426,11 +426,11 @@
         "spent": 0
       },
       "hp": {
-        "value": 32,
-        "max": 32,
+        "value": 45,
+        "max": 45,
         "temp": null,
         "tempmax": null,
-        "formula": "5d8 + 10"
+        "formula": "7d8 + 14"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p><strong>Dockside crew off the <em>Grey Fee</em>. CR 1/2. Use four on the party's side of the deck; four more are the second wave if the Kestrel Wife's crew line breaks.</strong></p><p>Boys and men out of Fax with hangers and no discipline, who came over the rail because Sarn promised them a share and because the hull looked fat and slow. Pack Tactics is the whole of their tactical sense: they fight three to a target and will not split up.</p><p>Once the count is called in round two they are trying to put people down rather than through \u2014 saps, belaying pins, and the net. A boarder who is left alone with a downed PC does not finish them; he drags them toward the plank.</p><p>They break. Two down out of four, or Sarn cutting his lines, and the rest go back across the rail without being told.</p><p><em>Sheet derived from the Hired Greyhawk Tough stat block (CR 1/2, 32 hp), renamed only.</em></p>",
+        "value": "<p><strong>Dockside crew off the <em>Grey Fee</em>. CR 1 (200 XP). Use four on the party's side of the deck; four more are the second wave if the Kestrel Wife's crew line breaks.</strong></p><p>Boys and men out of Fax with hangers and no discipline, who came over the rail because Sarn promised them a share and because the hull looked fat and slow. Pack Tactics is the whole of their tactical sense: they fight three to a target and will not split up.</p><p>Once the count is called in round two they are trying to put people down rather than through \u2014 saps, belaying pins, and the net. A boarder who is left alone with a downed PC does not finish them; he drags them toward the plank.</p><p>They break. Two down out of four, or Sarn cutting his lines, and the rest go back across the rail without being told.</p><p><em>House block on the Tough: 45 hit points, a hanger for 9 (2d6 + 2), Pack Tactics.</em></p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 0.5,
+      "cr": 1,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -544,8 +544,8 @@
       "offsetX": 0,
       "offsetY": 0,
       "fit": "contain",
-      "scaleX": 2,
-      "scaleY": 2,
+      "scaleX": 1,
+      "scaleY": 1,
       "rotation": 0,
       "tint": "#ffffff",
       "alphaThreshold": 0.75
@@ -609,7 +609,7 @@
       },
       "effects": 1,
       "subject": {
-        "scale": 2,
+        "scale": 1,
         "texture": null
       }
     },
@@ -687,7 +687,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "slashing"

@@ -13,15 +13,6 @@
     },
     "abilities": {
       "str": {
-        "value": 15,
-        "proficient": 1,
-        "max": null,
-        "bonuses": {
-          "check": "",
-          "save": ""
-        }
-      },
-      "dex": {
         "value": 16,
         "proficient": 1,
         "max": null,
@@ -30,8 +21,17 @@
           "save": ""
         }
       },
+      "dex": {
+        "value": 18,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
       "con": {
-        "value": 14,
+        "value": 16,
         "proficient": 0,
         "max": null,
         "bonuses": {
@@ -426,11 +426,11 @@
         "spent": 0
       },
       "hp": {
-        "value": 52,
-        "max": 52,
+        "value": 112,
+        "max": 112,
         "temp": null,
         "tempmax": null,
-        "formula": "8d8 + 16"
+        "formula": "15d8 + 45"
       },
       "death": {
         "ability": "",
@@ -445,7 +445,7 @@
     },
     "details": {
       "biography": {
-        "value": "<p>Retired Aerdi marine captain hired to guard the recovery target. Stat block: MM Bandit Captain, with a heavy crossbow in place of the pistol. Leads four Thugs (MM) <em>(six PCs: a fifth Thug)</em>. Paid to hold the target and will fight to the last for it — he is not for buying once the shooting starts.</p>",
+        "value": "<p>Retired Aerdi marine captain hired to guard the recovery target. House stat block, CR 5 (1,800 XP): AC 16, HP 112, three attacks a turn with a boarding scimitar (+7, 2d6+4 slashing) or a heavy crossbow (+7, 2d10+4 piercing), and Parry (+3 AC against one melee hit). Leads four of his old marines (MM Warrior Veteran) and four hired Thugs (MM Tough) <em>(six PCs: a fifth marine)</em>. Paid to hold the target and will fight to the last for it — he is not for buying once the shooting starts.</p>",
         "public": ""
       },
       "alignment": "Neutral",
@@ -457,7 +457,7 @@
         "value": "humanoid"
       },
       "environment": "",
-      "cr": 2,
+      "cr": 5,
       "spellLevel": 0,
       "habitat": {
         "value": [
@@ -682,7 +682,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 6,
             "types": [
               "slashing"
@@ -896,7 +896,7 @@
             }
           },
           "base": {
-            "number": 1,
+            "number": 2,
             "denomination": 10,
             "types": [
               "piercing"
@@ -1207,7 +1207,7 @@
           "max": ""
         },
         "description": {
-          "value": "<p>[[lookup @name]] makes two attacks, using [[/item .BR2Iabeb483c4731]] or [[/item .BR2I369211b91509]] in any combination.</p>",
+          "value": "<p>[[lookup @name]] makes three attacks, using [[/item .BR2Iabeb483c4731]] or [[/item .BR2I369211b91509]] in any combination.</p>",
           "chat": ""
         },
         "identifier": "multiattack",
@@ -1260,7 +1260,7 @@
       "img": "icons/skills/melee/shield-block-bash-blue.webp",
       "system": {
         "description": {
-          "value": "<p><strong>Reaction.</strong> When [[lookup @name]] is hit by a melee attack roll while holding a weapon, he adds 2 to his AC against that attack, possibly causing it to miss.</p>",
+          "value": "<p><strong>Reaction.</strong> When [[lookup @name]] is hit by a melee attack roll while holding a weapon, he adds 3 to his AC against that attack, possibly causing it to miss.</p>",
           "chat": ""
         },
         "source": {

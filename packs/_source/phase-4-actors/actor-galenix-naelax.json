@@ -117,7 +117,7 @@
     },
     "details": {
       "biography": {
-        "value": "<h2>Lord Galenix Naelax — Aerdy Claimant in House Arrest</h2>\n<p><em>The Aerdy claimant the conspiracy is positioning behind. Currently confined under polite house-arrest at the Naelax embassy in Rel Astra. Owes Cindren &amp; Vhal 38,000 gp in private debt he does not yet entirely understand.</em></p>\n<h3>Combat behavior</h3>\n<p>Trained Aerdy noble — knows the basics of swordplay but has no recent practice. Will not initiate combat. If the embassy is attacked he will defer to the Naelax housemen and the embassy's standing guard.</p>\n<h3>Statblock summary (CR 1, PB +2)</h3>\n<p>AC 12 · HP 33 (6d8+6) · Speed 30 ft. · Init +1 · Passive Perception 12</p>\n<p>STR 12 · DEX 13 · CON 14 · INT 16 · WIS 14 · CHA 16. Saves: INT +5, CHA +5. Skills: Deception +5, History +5, Insight +4, Investigation +5, Persuasion +5.</p>\n<p>Side-sword +3 melee, 1d8+1 slashing. Languages: Common, Old Aerdi, Suloise, Aerdy court cipher.</p>\n<h3>Source</h3>\n<p><em>Blooming Rot, Part 2 — Phase 4.</em> See <em>Rel Astra NPCs → Lord Galenix Naelax — The Aerdy Claimant</em> for the three options the party has with him.</p>",
+        "value": "<h2>Lord Galenix Naelax — Aerdy Claimant in House Arrest</h2>\n<p><em>The Aerdy claimant the conspiracy is positioning behind. Currently confined under polite house-arrest at the Naelax embassy in Rel Astra. Owes Cindren &amp; Vhal 38,000 gp in private debt he does not yet entirely understand.</em></p>\n<h3>Combat behavior</h3>\n<p>Trained Aerdy noble — knows the basics of swordplay but has no recent practice. Will not initiate combat. If the embassy is attacked he will defer to the Naelax housemen and the embassy's standing guard.</p>\n<h3>Statblock summary (CR 1, PB +2)</h3>\n<p>AC 12 · HP 33 (6d8+6) · Speed 30 ft. · Init +1 · Passive Perception 12</p>\n<p>STR 12 · DEX 13 · CON 14 · INT 16 · WIS 14 · CHA 16. Saves: INT +5, CHA +5. Skills: Deception +5, History +5, Insight +4, Investigation +5, Persuasion +5.</p>\n<p>Side-sword +3 melee, 1d8+1 slashing. Languages: Common, Old Aerdi, Suloise, Aerdi court cipher.</p>\n<h3>Source</h3>\n<p><em>Blooming Rot, Part 2 — Phase 4.</em> See <em>Rel Astra NPCs → Lord Galenix Naelax — The Aerdy Claimant</em> for the three options the party has with him.</p>",
         "public": ""
       },
       "alignment": "Lawful Neutral",
@@ -167,7 +167,7 @@
         "value": [
           "common"
         ],
-        "custom": "Old Aerdi; Suloise; Aerdy court cipher"
+        "custom": "Old Aerdi; Suloise; Aerdi court cipher"
       }
     },
     "currency": {

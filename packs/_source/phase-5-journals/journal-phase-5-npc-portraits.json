@@ -1,0 +1,701 @@
+{
+  "_key": "!journal!BR2P5PortraitJrn",
+  "_id": "BR2P5PortraitJrn",
+  "name": "Phase 5 — NPC Portraits",
+  "pages": [
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5PoPgIndex00",
+      "_id": "BR2P5PoPgIndex00",
+      "name": "The Cast at a Glance",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Phase 5 &mdash; The Cast</h1><p><em>Every Phase 5 NPC with committed art, one to a page, alphabetical. Use it to put a face to a name mid-scene without opening four journals.</em></p><p><strong>Showing a face to the table.</strong> Click the portrait itself and use <em>Show Players</em> from the image popout &mdash; that shares the picture alone. Do <em>not</em> share the page: the text under each portrait is written for you, not for them.</p><table><thead><tr><th>Who</th><th>In one line</th></tr></thead><tbody><tr><td><strong>Aldea Veren</strong></td><td>The scholar in the wood. She will not travel.</td></tr><tr><td><strong>Edda Halvern</strong></td><td>Co-sponsor of Closure, for an honest reason.</td></tr><tr><td><strong>Edrik Vone</strong></td><td>The second name. He sells what he keeps.</td></tr><tr><td><strong>Iren Velash</strong></td><td>The dealer who reads what Aldea does not.</td></tr><tr><td><strong>Mairra Voss</strong></td><td>Notary first, councilor second: the vote that can be won.</td></tr><tr><td><strong>Ortwell Brane</strong></td><td>The architect of Closure, and sincere about it.</td></tr><tr><td><strong>Ostren Pell</strong></td><td>The leak. The hook was the debt; the lock is Sera.</td></tr><tr><td><strong>Pell Garven</strong></td><td>The courier desk. Not that Pell.</td></tr><tr><td><strong>Rennic Thale</strong></td><td>The militia, which moves on orders.</td></tr><tr><td><strong>Sera Pell</strong></td><td>The name inside the second envelope.</td></tr><tr><td><strong>Tellan Verth</strong></td><td>The witness who saw Haskur Vandrell in Greyhawk.</td></tr><tr><td><strong>Tellis Maro</strong></td><td>An advocate with a rumour for sale.</td></tr><tr><td><strong>Trell</strong></td><td>The courier at the bottom of the chain.</td></tr><tr><td><strong>Ven Sallis</strong></td><td>The printer under Quill&rsquo;s rented room.</td></tr><tr><td><strong>Vesten Quill</strong></td><td>The handler, and the fight on Quill Street.</td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Poe7611b90c",
+      "_id": "BR2P5Poe7611b90c",
+      "name": "Aldea Veren",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Aldea Veren</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/aldea-veren-portrait.png\" alt=\"Portrait of Aldea Veren\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Trina&rsquo;s old correspondent: a half-elven retired scholar of pre-Aerdy paleography and sealing materials, alone in a small stone cottage in a wooded valley a day and a half&rsquo;s careful ride from Loftwick. She will not travel; she reads what is in front of her and will not invent what is not. Her reply comes in Trina&rsquo;s packet at the debrief, and Vector B is the ride out to brief her in person.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po24b45f3ef",
+      "_id": "BR2P5Po24b45f3ef",
+      "name": "Edda Halvern",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Edda Halvern</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/edda-halvern-portrait.png\" alt=\"Portrait of Edda Halvern\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Co-sponsor of the Closure motion. Sixties, a widow, once militia paymaster for the southern districts. Honest and pragmatic: she signed in exchange for an Audit Hall budget line that covers a militia shortfall, which makes her useful to the conspiracy by accident. Find the southern militia its money somewhere else and she withdraws.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po2de328afd",
+      "_id": "BR2P5Po2de328afd",
+      "name": "Edrik Vone",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Edrik Vone</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/edrik-vone-portrait.png\" alt=\"Portrait of Edrik Vone\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Courier archivist on Greyhawk&rsquo;s High Quay: forties, tall, thin, fastidious, a former imperial customs official dismissed for selling certified copies of cargo lists, who now does the same work privately. In Phase 5 he is the second name in Caelith&rsquo;s letter, given with open disapproval. In Phase 6 he is a door to knock on.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po56bf92b49",
+      "_id": "BR2P5Po56bf92b49",
+      "name": "Iren Velash",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Iren Velash</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/iren-velash-portrait.png\" alt=\"Portrait of Iren Velash\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Manuscript dealer in Greyhawk&rsquo;s Garden Quarter: half-Suel, early fifties, small, careful, ink under all ten fingernails, a reading-glass on a chain at her belt. Not friendly. Honest. A name, a phrase and a letter in Phase 5; the party&rsquo;s interpreter from Phase 6 on.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po05b5b05f4",
+      "_id": "BR2P5Po05b5b05f4",
+      "name": "Mairra Voss",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Mairra Voss</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/mairra-voss-portrait.png\" alt=\"Portrait of Mairra Voss\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>The sympathetic councilor: late fifties, a trade-clearing notary before she sat on the Council. She voted against Closure and lost, 4&ndash;3. She will support a renewed vote if the party brings her a clean documentary case, because she reads what is put in front of her.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po4f0cfee6d",
+      "_id": "BR2P5Po4f0cfee6d",
+      "name": "Ortwell Brane",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Ortwell Brane</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/ortwell-brane-portrait.png\" alt=\"Portrait of Ortwell Brane\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Architect of Closure. Mid-fifties. His motion passed 4&ndash;3 a year ago and came to its binding fourteen-day review five days before Phase 5 opens. He is not corrupt and he is nobody&rsquo;s asset: he believes he has chosen correctly, and he is right enough to be difficult.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po5e61b50fe",
+      "_id": "BR2P5Po5e61b50fe",
+      "name": "Ostren Pell",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Ostren Pell</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/ostren-pell-portrait.png\" alt=\"Portrait of Ostren Pell\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>The leak in Caelith&rsquo;s office: an Audit Hall correspondence clerk for four years, leaking summaries for two of them. Early thirties, Loftwick-born, a stationer&rsquo;s son. He was bought with his late father&rsquo;s gambling debt and is kept by fear for his younger sister Sera. Not a mastermind and not malicious: drowning. What the party does with him is the first decision of the phase.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Poc1e2e584f",
+      "_id": "BR2P5Poc1e2e584f",
+      "name": "Pell Garven",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Pell Garven</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/pell-garven-portrait.png\" alt=\"Portrait of Pell Garven\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>She runs the civic courier desk on the Civic Way, a private message service that a handful of Audit Hall and Council functionaries use. Honest, and not knowingly part of the chain. No relation to Ostren: Pell is a common Loftwick surname, and the party will want to check that for itself.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po0932b7244",
+      "_id": "BR2P5Po0932b7244",
+      "name": "Rennic Thale",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Rennic Thale</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/marshal-rennic-thale-portrait.png\" alt=\"Portrait of Rennic Thale\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Commander of the Loftwick militia: late forties, honest, competent, careful with his orders. He will not act without an order and will not refuse one he has been given. Approached correctly, he may support the courier-chain investigation; if his whistle is arranged, he and four serjeants are in the street ten rounds after it sounds.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po375bf1587",
+      "_id": "BR2P5Po375bf1587",
+      "name": "Sera Pell",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Sera Pell</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/sera-pell-portrait.png\" alt=\"Portrait of Sera Pell\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Ostren&rsquo;s younger sister, twenty-two, a dressmaker with a modest shop of her own on Wick Lane; he lives in the two rooms above it. Hers is the name the handler wrote inside the second envelope, and nothing else. Quiet and pragmatic, she has known for years that she was the leverage. If Pell is turned and the Heat reaches 4, or the day after he is quietly removed with no plan for her, the handler&rsquo;s people come to take her off Wick Lane, alive and in a cart.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Pob402310e5",
+      "_id": "BR2P5Pob402310e5",
+      "name": "Tellan Verth",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Tellan Verth</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/tellan-verth-portrait.png\" alt=\"Portrait of Tellan Verth\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>An old Yeomanry sergeant: sixty, lame in one knee, a brass-headed cane. He drinks at the Hand of Coals in Greyhawk&rsquo;s Foreign Quarter every evening, and he is the man who saw Haskur Vandrell at the Brass Crow. A name in Phase 5; a meeting in Phase 6.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po033d90228",
+      "_id": "BR2P5Po033d90228",
+      "name": "Tellis Maro",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Tellis Maro</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/tellis-maro-portrait.png\" alt=\"Portrait of Tellis Maro\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>A Cindren-aligned junior advocate of twenty-eight, ambitious, and the source of the rumour behind Vector D. He will talk to the right person at the right cost.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Poba07e811b",
+      "_id": "BR2P5Poba07e811b",
+      "name": "Trell",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Trell</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/trell-portrait.png\" alt=\"Portrait of Trell\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>Known by a first name a baker&rsquo;s apprentice overheard. Mid-twenties. On Moonday and Earthday mornings he lifts the packet from the dead-drop brick behind the Audit Hall annex and carries it uphill toward Quill Street, with the civic courier desk as his cover. He and Quill never meet; the pipe at the Hall of Bonds is the interface. He is paid in coin he does not deposit.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Po1e8898baa",
+      "_id": "BR2P5Po1e8898baa",
+      "name": "Ven Sallis",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Ven Sallis</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/ven-sallis-portrait.png\" alt=\"Portrait of Ven Sallis\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>A quiet old printer of sixty-two on Quill Street, three doors east of the small bridge over the Audit Hall stream: civic forms and the occasional private letter. The room over his shop is let to &ldquo;V. Quill&rdquo;, whom he takes for a quiet northern lawyer who keeps unusual hours. He sleeps in a back room, does not lock the alley door, and has the sense to stay under his bed when the fight starts.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "_key": "!journal.pages!BR2P5PortraitJrn.BR2P5Poc57393cf1",
+      "_id": "BR2P5Poc57393cf1",
+      "name": "Vesten Quill",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Vesten Quill</h1><p style=\"text-align: center;\"><img src=\"modules/blooming-rot-2/assets/portraits/vesten-quill-portrait.png\" alt=\"Portrait of Vesten Quill\" style=\"max-width: 420px; border-radius: 4px;\"></p><p>The handler above Trell. Late thirties, lean, sharp-faced, soft-spoken, renting the room over the printer&rsquo;s shop as a quiet northern lawyer. He clears the Hall of Bonds drop the night before the Sevenday cart leaves for the east. Cornered in his room, his plan is the brazier and the window: burn the coded notes, then go out over the roofs. He yields at half his hit points if he cannot reach the window, and he names Kestrel &amp; Reed and nothing above it.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5,
+        "autoplay": false,
+        "loop": false,
+        "timestamp": 0,
+        "width": null,
+        "height": null
+      },
+      "src": null,
+      "system": {},
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 350000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "phase": 5
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "categories": []
+}

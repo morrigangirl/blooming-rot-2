@@ -1,0 +1,1513 @@
+{
+  "_key": "!scenes!BR2T1ScnMuseUp00",
+  "_id": "BR2T1ScnMuseUp00",
+  "name": "Intermission 1 \u2014 Gradsul, The Royal Museum (Upper Floor)",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "navName": "Royal Museum (Up)",
+  "background": {
+    "src": "modules/blooming-rot-2/assets/maps/royal-museum-upper.webp",
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": 20,
+  "thumb": null,
+  "width": 1200,
+  "height": 1800,
+  "padding": 0,
+  "initial": {
+    "x": 600,
+    "y": 950,
+    "scale": 0.55
+  },
+  "backgroundColor": "#404040",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": true,
+    "reset": null,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0.7,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 0
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "name": "Dogger Haines",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/dogger-haines-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuUp01000",
+      "x": 400,
+      "y": 100,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActDogger00",
+      "delta": {
+        "_id": "BR2T1TkMuUp01000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuseUp00.BR2T1TkMuUp01000.BR2T1TkMuUp01000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuseUp00.BR2T1TkMuUp01000"
+    },
+    {
+      "name": "Weigher's Tough",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/weighers-tough-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuUp02000",
+      "x": 500,
+      "y": 100,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWTough00",
+      "delta": {
+        "_id": "BR2T1TkMuUp02000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuseUp00.BR2T1TkMuUp02000.BR2T1TkMuUp02000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuseUp00.BR2T1TkMuUp02000"
+    },
+    {
+      "name": "Weigher's Tough",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/weighers-tough-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuUp03000",
+      "x": 600,
+      "y": 100,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWTough00",
+      "delta": {
+        "_id": "BR2T1TkMuUp03000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuseUp00.BR2T1TkMuUp03000.BR2T1TkMuUp03000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuseUp00.BR2T1TkMuUp03000"
+    },
+    {
+      "name": "Weigher's Tough",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/weighers-tough-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuUp04000",
+      "x": 700,
+      "y": 100,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWTough00",
+      "delta": {
+        "_id": "BR2T1TkMuUp04000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuseUp00.BR2T1TkMuUp04000.BR2T1TkMuUp04000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuseUp00.BR2T1TkMuUp04000"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "BR2T1LtMuMoonA00",
+      "x": 461,
+      "y": 555,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.35,
+        "angle": 360,
+        "bright": 5,
+        "dim": 20,
+        "color": "#9fb8ff",
+        "coloration": 1,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 2,
+          "intensity": 2,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {},
+      "_key": "!scenes.lights!BR2T1ScnMuseUp00.BR2T1LtMuMoonA00"
+    },
+    {
+      "_id": "BR2T1LtMuMoonB00",
+      "x": 948,
+      "y": 743,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.3,
+        "angle": 360,
+        "bright": 0,
+        "dim": 10,
+        "color": "#9fb8ff",
+        "coloration": 1,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 2,
+          "intensity": 2,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {},
+      "_key": "!scenes.lights!BR2T1ScnMuseUp00.BR2T1LtMuMoonB00"
+    }
+  ],
+  "walls": [
+    {
+      "_id": "BR2T1WlMuUp00100",
+      "c": [
+        170,
+        277,
+        1055,
+        277
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00100"
+    },
+    {
+      "_id": "BR2T1WlMuUp00200",
+      "c": [
+        170,
+        277,
+        170,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00200"
+    },
+    {
+      "_id": "BR2T1WlMuUp00300",
+      "c": [
+        1055,
+        277,
+        1055,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00300"
+    },
+    {
+      "_id": "BR2T1WlMuUp00400",
+      "c": [
+        170,
+        1500,
+        272,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00400"
+    },
+    {
+      "_id": "BR2T1WlMuUp00500",
+      "c": [
+        272,
+        1500,
+        380,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00500"
+    },
+    {
+      "_id": "BR2T1WlMuUp00600",
+      "c": [
+        380,
+        1500,
+        552,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00600"
+    },
+    {
+      "_id": "BR2T1WlMuUp00700",
+      "c": [
+        552,
+        1500,
+        658,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00700"
+    },
+    {
+      "_id": "BR2T1WlMuUp00800",
+      "c": [
+        658,
+        1500,
+        832,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00800"
+    },
+    {
+      "_id": "BR2T1WlMuUp00900",
+      "c": [
+        832,
+        1500,
+        938,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp00900"
+    },
+    {
+      "_id": "BR2T1WlMuUp01000",
+      "c": [
+        938,
+        1500,
+        1055,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01000"
+    },
+    {
+      "_id": "BR2T1WlMuUp01100",
+      "c": [
+        200,
+        447,
+        1012,
+        447
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01100"
+    },
+    {
+      "_id": "BR2T1WlMuUp01200",
+      "c": [
+        200,
+        447,
+        200,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01200"
+    },
+    {
+      "_id": "BR2T1WlMuUp01300",
+      "c": [
+        1012,
+        447,
+        1012,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01300"
+    },
+    {
+      "_id": "BR2T1WlMuUp01400",
+      "c": [
+        794,
+        277,
+        794,
+        546
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01400"
+    },
+    {
+      "_id": "BR2T1WlMuUp01500",
+      "c": [
+        794,
+        546,
+        794,
+        625
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01500"
+    },
+    {
+      "_id": "BR2T1WlMuUp01600",
+      "c": [
+        794,
+        625,
+        794,
+        690
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01600"
+    },
+    {
+      "_id": "BR2T1WlMuUp01700",
+      "c": [
+        794,
+        649,
+        1055,
+        649
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01700"
+    },
+    {
+      "_id": "BR2T1WlMuUp01800",
+      "c": [
+        794,
+        690,
+        1012,
+        690
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01800"
+    },
+    {
+      "_id": "BR2T1WlMuUp01900",
+      "c": [
+        794,
+        771,
+        794,
+        803
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp01900"
+    },
+    {
+      "_id": "BR2T1WlMuUp02000",
+      "c": [
+        794,
+        790,
+        889,
+        790
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp02000"
+    },
+    {
+      "_id": "BR2T1WlMuUp02100",
+      "c": [
+        889,
+        790,
+        889,
+        988
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp02100"
+    },
+    {
+      "_id": "BR2T1WlMuUp02200",
+      "c": [
+        889,
+        988,
+        1003,
+        988
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp02200"
+    },
+    {
+      "_id": "BR2T1WlMuUp02300",
+      "c": [
+        1003,
+        790,
+        1003,
+        988
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuseUp00.BR2T1WlMuUp02300"
+    }
+  ],
+  "templates": [],
+  "tiles": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgMuUpWard0",
+      "name": "The Sea-Mages' ward \u2014 gallery and alcove",
+      "color": "#3d8bd9",
+      "shapes": [
+        {
+          "type": "polygon",
+          "points": [
+            200,
+            447,
+            794,
+            447,
+            794,
+            690,
+            800,
+            690,
+            800,
+            790,
+            889,
+            790,
+            889,
+            988,
+            1012,
+            988,
+            1012,
+            1500,
+            200,
+            1500
+          ],
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 1,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnMuseUp00.BR2T1RgMuUpWard0"
+    },
+    {
+      "_id": "BR2T1RgMuUpDown0",
+      "name": "Stair down (to the ground floor)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 895,
+          "y": 800,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbMuUpDown0",
+          "name": "Down the stair",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnMuse0000.Region.BR2T1RgMuGrArr00",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnMuseUp00.BR2T1RgMuUpDown0.BR2T1RbMuUpDown0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnMuseUp00.BR2T1RgMuUpDown0"
+    },
+    {
+      "_id": "BR2T1RgMuUpArr00",
+      "name": "Stair head (arriving from below)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 900,
+          "y": 695,
+          "width": 100,
+          "height": 92,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnMuseUp00.BR2T1RgMuUpArr00"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "BR2T1NtMuUp01000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgMuse000",
+      "x": 506,
+      "y": 548,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/clockwork.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "The Pearl",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp01000"
+    },
+    {
+      "_id": "BR2T1NtMuUp02000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 420,
+      "y": 600,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/fire.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Alcove skylight \u2014 inside the ward",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp02000"
+    },
+    {
+      "_id": "BR2T1NtMuUp03000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 962,
+      "y": 722,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/fire.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Stair-head skylight \u2014 outside the ward",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp03000"
+    },
+    {
+      "_id": "BR2T1NtMuUp04000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgMuse000",
+      "x": 794,
+      "y": 731,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/locked.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "The arch: this sill is the ward's edge",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp04000"
+    },
+    {
+      "_id": "BR2T1NtMuUp05000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 900,
+      "y": 540,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/coins.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Workroom \u2014 outside the ward (the new crate)",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp05000"
+    },
+    {
+      "_id": "BR2T1NtMuUp06000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgMuse000",
+      "x": 946,
+      "y": 905,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/door.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Stair down \u2014 step into the well",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuseUp00.BR2T1NtMuUp06000"
+    }
+  ],
+  "sounds": [],
+  "journal": "BR2T1GullJrnl000",
+  "journalEntryPage": "BR2T1GuPgMuse000",
+  "playlist": null,
+  "playlistSound": null,
+  "weather": "",
+  "folder": null,
+  "sort": 171000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "kind": "travel-intermission",
+      "intermission": 1,
+      "sceneNote": "Night of Day 14, upper floor. The blue region (GM only) is the warded floor: gallery and alcove, up to the stone sill between the piers. The stair head, the stairwell and the workroom are outside it. A token that steps down into the well goes to the ground-floor scene."
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

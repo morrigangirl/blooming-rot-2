@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Royal Museum",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/royal-museum-v3.webp",
+    "src": "modules/blooming-rot-2/assets/maps/royal-museum-ground.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,11 +22,15 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 2400,
-  "height": 1600,
+  "width": 1200,
+  "height": 1800,
   "padding": 0,
-  "initial": null,
-  "backgroundColor": "#1a1a1a",
+  "initial": {
+    "x": 600,
+    "y": 900,
+    "scale": 0.55
+  },
+  "backgroundColor": "#404040",
   "grid": {
     "type": 1,
     "size": 100,
@@ -82,12 +86,1632 @@
     }
   },
   "drawings": [],
-  "tokens": [],
+  "tokens": [
+    {
+      "name": "Sully Tate",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/museum-night-warden-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr01000",
+      "x": 400,
+      "y": 600,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": false,
+      "actorId": "BR2T1ActWarden00",
+      "delta": {
+        "_id": "BR2T1TkMuGr01000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr01000.BR2T1TkMuGr01000",
+        "name": "Sully Tate"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr01000"
+    },
+    {
+      "name": "Hab Rowe",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/museum-night-warden-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.4,
+        "angle": 360,
+        "bright": 15,
+        "color": "#ffc070",
+        "coloration": 1,
+        "dim": 30,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "torch",
+          "speed": 2,
+          "intensity": 2,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr02000",
+      "x": 400,
+      "y": 500,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": false,
+      "actorId": "BR2T1ActWarden00",
+      "delta": {
+        "_id": "BR2T1TkMuGr02000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr02000.BR2T1TkMuGr02000",
+        "name": "Hab Rowe"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr02000"
+    },
+    {
+      "name": "Keeper Ambrose Whitlock",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/whitlock-token.png",
+        "scaleX": 1,
+        "scaleY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "fit": "contain",
+        "anchorX": 0.5,
+        "anchorY": 0.5
+      },
+      "hexagonalShape": 0,
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        },
+        "negative": false,
+        "priority": 0
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "_id": "BR2T1TkMuGr03000",
+      "x": 400,
+      "y": 1300,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWhitlk00",
+      "delta": {
+        "_id": "BR2T1TkMuGr03000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr03000.BR2T1TkMuGr03000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr03000"
+    },
+    {
+      "name": "Neddy Marle",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/inn-regular-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr04000",
+      "x": 700,
+      "y": 400,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "mmCommoner000000",
+      "delta": {
+        "_id": "BR2T1TkMuGr04000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr04000.BR2T1TkMuGr04000",
+        "name": "Neddy Marle"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr04000"
+    },
+    {
+      "name": "The Watcher",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/inn-regular-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr05000",
+      "x": 0,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "mmCommoner000000",
+      "delta": {
+        "_id": "BR2T1TkMuGr05000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr05000.BR2T1TkMuGr05000",
+        "name": "The Watcher"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr05000"
+    },
+    {
+      "name": "Watch Sergeant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr06000",
+      "x": 700,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr06000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr06000.BR2T1TkMuGr06000",
+        "name": "Watch Sergeant"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr06000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr07000",
+      "x": 800,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr07000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr07000.BR2T1TkMuGr07000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr07000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr08000",
+      "x": 900,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr08000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr08000.BR2T1TkMuGr08000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr08000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr09000",
+      "x": 1000,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr09000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr09000.BR2T1TkMuGr09000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr09000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr10000",
+      "x": 1100,
+      "y": 1700,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr10000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr10000.BR2T1TkMuGr10000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr10000"
+    },
+    {
+      "name": "Watch Sergeant",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr11000",
+      "x": 0,
+      "y": 0,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr11000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr11000.BR2T1TkMuGr11000",
+        "name": "Watch Sergeant"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr11000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr12000",
+      "x": 100,
+      "y": 0,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr12000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr12000.BR2T1TkMuGr12000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr12000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr13000",
+      "x": 200,
+      "y": 0,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr13000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr13000.BR2T1TkMuGr13000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr13000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr14000",
+      "x": 300,
+      "y": 0,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr14000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr14000.BR2T1TkMuGr14000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr14000"
+    },
+    {
+      "name": "Gradsul Watchman",
+      "displayName": 0,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/blooming-rot-2/assets/tokens/gradsul-watchman-token.png",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": true,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "flags": {},
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_id": "BR2T1TkMuGr15000",
+      "x": 400,
+      "y": 0,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": true,
+      "actorId": "BR2T1ActWatch000",
+      "delta": {
+        "_id": "BR2T1TkMuGr15000",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "_key": "!scenes.tokens.delta!BR2T1ScnMuse0000.BR2T1TkMuGr15000.BR2T1TkMuGr15000"
+      },
+      "_key": "!scenes.tokens!BR2T1ScnMuse0000.BR2T1TkMuGr15000"
+    }
+  ],
   "lights": [
     {
       "_id": "BR2T1LtMuWardens",
-      "x": 490,
-      "y": 430,
+      "x": 482,
+      "y": 566,
       "elevation": 0,
       "rotation": 0,
       "walls": true,
@@ -123,8 +1747,8 @@
     },
     {
       "_id": "BR2T1LtMuDesk000",
-      "x": 305,
-      "y": 1180,
+      "x": 300,
+      "y": 1328,
       "elevation": 0,
       "rotation": 0,
       "walls": true,
@@ -160,8 +1784,8 @@
     },
     {
       "_id": "BR2T1LtMuStreet0",
-      "x": 625,
-      "y": 1445,
+      "x": 424,
+      "y": 1655,
       "elevation": 0,
       "rotation": 0,
       "walls": true,
@@ -194,90 +1818,16 @@
       "hidden": false,
       "flags": {},
       "_key": "!scenes.lights!BR2T1ScnMuse0000.BR2T1LtMuStreet0"
-    },
-    {
-      "_id": "BR2T1LtMuMoonA00",
-      "x": 1690,
-      "y": 200,
-      "elevation": 0,
-      "rotation": 0,
-      "walls": true,
-      "vision": false,
-      "config": {
-        "negative": false,
-        "priority": 0,
-        "alpha": 0.35,
-        "angle": 360,
-        "bright": 5,
-        "dim": 20,
-        "color": "#9fb8ff",
-        "coloration": 1,
-        "attenuation": 0.5,
-        "luminosity": 0.5,
-        "saturation": 0,
-        "contrast": 0,
-        "shadows": 0,
-        "animation": {
-          "type": null,
-          "speed": 2,
-          "intensity": 2,
-          "reverse": false
-        },
-        "darkness": {
-          "min": 0,
-          "max": 1
-        }
-      },
-      "hidden": false,
-      "flags": {},
-      "_key": "!scenes.lights!BR2T1ScnMuse0000.BR2T1LtMuMoonA00"
-    },
-    {
-      "_id": "BR2T1LtMuMoonB00",
-      "x": 2118,
-      "y": 505,
-      "elevation": 0,
-      "rotation": 0,
-      "walls": true,
-      "vision": false,
-      "config": {
-        "negative": false,
-        "priority": 0,
-        "alpha": 0.3,
-        "angle": 360,
-        "bright": 0,
-        "dim": 10,
-        "color": "#9fb8ff",
-        "coloration": 1,
-        "attenuation": 0.5,
-        "luminosity": 0.5,
-        "saturation": 0,
-        "contrast": 0,
-        "shadows": 0,
-        "animation": {
-          "type": null,
-          "speed": 2,
-          "intensity": 2,
-          "reverse": false
-        },
-        "darkness": {
-          "min": 0,
-          "max": 1
-        }
-      },
-      "hidden": false,
-      "flags": {},
-      "_key": "!scenes.lights!BR2T1ScnMuse0000.BR2T1LtMuMoonB00"
     }
   ],
   "walls": [
     {
-      "_id": "BR2T1WlMuV300100",
+      "_id": "BR2T1WlMuGr00100",
       "c": [
-        200,
-        50,
-        580,
-        50
+        0,
+        162,
+        566,
+        162
       ],
       "light": 20,
       "move": 20,
@@ -295,15 +1845,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300100"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00100"
     },
     {
-      "_id": "BR2T1WlMuV300200",
+      "_id": "BR2T1WlMuGr00200",
       "c": [
-        580,
-        50,
-        650,
-        50
+        566,
+        162,
+        645,
+        162
       ],
       "light": 20,
       "move": 20,
@@ -317,19 +1867,19 @@
       },
       "dir": 0,
       "door": 1,
-      "ds": 0,
+      "ds": 2,
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300200"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00200"
     },
     {
-      "_id": "BR2T1WlMuV300300",
+      "_id": "BR2T1WlMuGr00300",
       "c": [
-        650,
-        50,
-        1035,
-        50
+        645,
+        162,
+        1061,
+        162
       ],
       "light": 20,
       "move": 20,
@@ -347,15 +1897,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300300"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00300"
     },
     {
-      "_id": "BR2T1WlMuV300400",
+      "_id": "BR2T1WlMuGr00400",
       "c": [
-        200,
-        50,
-        200,
-        245
+        165,
+        162,
+        165,
+        356
       ],
       "light": 20,
       "move": 20,
@@ -373,15 +1923,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300400"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00400"
     },
     {
-      "_id": "BR2T1WlMuV300500",
+      "_id": "BR2T1WlMuGr00500",
       "c": [
-        1035,
-        50,
-        1035,
-        245
+        1061,
+        162,
+        1061,
+        356
       ],
       "light": 20,
       "move": 20,
@@ -399,722 +1949,20 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300500"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00500"
     },
     {
-      "_id": "BR2T1WlMuV300600",
+      "_id": "BR2T1WlMuGr00600",
       "c": [
-        200,
-        245,
-        585,
-        245
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300600"
-    },
-    {
-      "_id": "BR2T1WlMuV300700",
-      "c": [
-        585,
-        245,
-        650,
-        245
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300700"
-    },
-    {
-      "_id": "BR2T1WlMuV300800",
-      "c": [
-        650,
-        245,
-        1035,
-        245
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300800"
-    },
-    {
-      "_id": "BR2T1WlMuV300900",
-      "c": [
-        200,
-        245,
-        200,
-        1360
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV300900"
-    },
-    {
-      "_id": "BR2T1WlMuV301000",
-      "c": [
-        1035,
-        245,
-        1035,
-        1360
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301000"
-    },
-    {
-      "_id": "BR2T1WlMuV301100",
-      "c": [
-        200,
-        1360,
-        530,
-        1360
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301100"
-    },
-    {
-      "_id": "BR2T1WlMuV301200",
-      "c": [
-        530,
-        1360,
-        720,
-        1360
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301200"
-    },
-    {
-      "_id": "BR2T1WlMuV301300",
-      "c": [
-        720,
-        1360,
-        1035,
-        1360
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301300"
-    },
-    {
-      "_id": "BR2T1WlMuV301400",
-      "c": [
-        572,
-        245,
-        572,
-        465
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301400"
-    },
-    {
-      "_id": "BR2T1WlMuV301500",
-      "c": [
-        572,
-        465,
-        572,
-        535
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301500"
-    },
-    {
-      "_id": "BR2T1WlMuV301600",
-      "c": [
-        572,
-        535,
-        572,
-        562
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301600"
-    },
-    {
-      "_id": "BR2T1WlMuV301700",
-      "c": [
-        200,
-        562,
-        572,
-        562
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301700"
-    },
-    {
-      "_id": "BR2T1WlMuV301800",
-      "c": [
-        660,
-        245,
-        660,
-        465
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301800"
-    },
-    {
-      "_id": "BR2T1WlMuV301900",
-      "c": [
-        660,
-        465,
-        660,
-        535
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV301900"
-    },
-    {
-      "_id": "BR2T1WlMuV302000",
-      "c": [
-        660,
-        535,
-        660,
-        562
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302000"
-    },
-    {
-      "_id": "BR2T1WlMuV302100",
-      "c": [
-        660,
-        562,
-        1035,
-        562
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302100"
-    },
-    {
-      "_id": "BR2T1WlMuV302200",
-      "c": [
-        750,
-        562,
-        750,
-        835
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302200"
-    },
-    {
-      "_id": "BR2T1WlMuV302300",
-      "c": [
-        750,
-        835,
-        750,
-        905
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302300"
-    },
-    {
-      "_id": "BR2T1WlMuV302400",
-      "c": [
-        750,
-        905,
-        750,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302400"
-    },
-    {
-      "_id": "BR2T1WlMuV302500",
-      "c": [
-        200,
-        1100,
-        615,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302500"
-    },
-    {
-      "_id": "BR2T1WlMuV302600",
-      "c": [
-        615,
-        1100,
-        695,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302600"
-    },
-    {
-      "_id": "BR2T1WlMuV302700",
-      "c": [
-        695,
-        1100,
-        785,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302700"
-    },
-    {
-      "_id": "BR2T1WlMuV302800",
-      "c": [
-        785,
-        1100,
-        870,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302800"
-    },
-    {
-      "_id": "BR2T1WlMuV302900",
-      "c": [
-        870,
-        1100,
-        1035,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV302900"
-    },
-    {
-      "_id": "BR2T1WlMuV303000",
-      "c": [
-        920,
-        955,
-        1035,
-        955
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303000"
-    },
-    {
-      "_id": "BR2T1WlMuV303100",
-      "c": [
-        920,
-        955,
-        920,
-        1100
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 1,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303100"
-    },
-    {
-      "_id": "BR2T1WlMuV303200",
-      "c": [
-        1350,
-        60,
-        1580,
-        60
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303200"
-    },
-    {
-      "_id": "BR2T1WlMuV303300",
-      "c": [
-        1580,
-        60,
-        1795,
-        60
+        207,
+        243,
+        566,
+        243
       ],
       "light": 0,
       "move": 20,
       "sight": 0,
-      "sound": 20,
+      "sound": 0,
       "threshold": {
         "light": null,
         "sight": null,
@@ -1127,124 +1975,20 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303300"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00600"
     },
     {
-      "_id": "BR2T1WlMuV303400",
+      "_id": "BR2T1WlMuGr00700",
       "c": [
-        1795,
-        60,
-        2230,
-        60
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303400"
-    },
-    {
-      "_id": "BR2T1WlMuV303500",
-      "c": [
-        1350,
-        60,
-        1350,
-        1345
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303500"
-    },
-    {
-      "_id": "BR2T1WlMuV303600",
-      "c": [
-        2230,
-        60,
-        2230,
-        1345
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303600"
-    },
-    {
-      "_id": "BR2T1WlMuV303700",
-      "c": [
-        1350,
-        1345,
-        1425,
-        1345
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303700"
-    },
-    {
-      "_id": "BR2T1WlMuV303800",
-      "c": [
-        1425,
-        1345,
-        1550,
-        1345
+        566,
+        162,
+        566,
+        243
       ],
       "light": 0,
       "move": 20,
       "sight": 0,
-      "sound": 20,
+      "sound": 0,
       "threshold": {
         "light": null,
         "sight": null,
@@ -1257,46 +2001,20 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303800"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00700"
     },
     {
-      "_id": "BR2T1WlMuV303900",
+      "_id": "BR2T1WlMuGr00800",
       "c": [
-        1550,
-        1345,
-        1720,
-        1345
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV303900"
-    },
-    {
-      "_id": "BR2T1WlMuV304000",
-      "c": [
-        1720,
-        1345,
-        1845,
-        1345
+        645,
+        162,
+        645,
+        243
       ],
       "light": 0,
       "move": 20,
       "sight": 0,
-      "sound": 20,
+      "sound": 0,
       "threshold": {
         "light": null,
         "sight": null,
@@ -1309,46 +2027,20 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304000"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00800"
     },
     {
-      "_id": "BR2T1WlMuV304100",
+      "_id": "BR2T1WlMuGr00900",
       "c": [
-        1845,
-        1345,
-        2015,
-        1345
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304100"
-    },
-    {
-      "_id": "BR2T1WlMuV304200",
-      "c": [
-        2015,
-        1345,
-        2145,
-        1345
+        645,
+        243,
+        1022,
+        243
       ],
       "light": 0,
       "move": 20,
       "sight": 0,
-      "sound": 20,
+      "sound": 0,
       "threshold": {
         "light": null,
         "sight": null,
@@ -1361,15 +2053,67 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304200"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr00900"
     },
     {
-      "_id": "BR2T1WlMuV304300",
+      "_id": "BR2T1WlMuGr01000",
       "c": [
-        2145,
-        1345,
-        2230,
-        1345
+        207,
+        162,
+        207,
+        356
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01000"
+    },
+    {
+      "_id": "BR2T1WlMuGr01100",
+      "c": [
+        1022,
+        162,
+        1022,
+        356
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01100"
+    },
+    {
+      "_id": "BR2T1WlMuGr01200",
+      "c": [
+        143,
+        356,
+        567,
+        356
       ],
       "light": 20,
       "move": 20,
@@ -1387,41 +2131,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304300"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01200"
     },
     {
-      "_id": "BR2T1WlMuV304400",
+      "_id": "BR2T1WlMuGr01300",
       "c": [
-        1985,
-        60,
-        1985,
-        300
-      ],
-      "light": 20,
-      "move": 20,
-      "sight": 20,
-      "sound": 20,
-      "threshold": {
-        "light": null,
-        "sight": null,
-        "sound": null,
-        "attenuation": false
-      },
-      "dir": 0,
-      "door": 0,
-      "ds": 0,
-      "doorSound": "",
-      "flags": {},
-      "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304400"
-    },
-    {
-      "_id": "BR2T1WlMuV304500",
-      "c": [
-        1985,
-        300,
-        1985,
-        445
+        567,
+        356,
+        651,
+        356
       ],
       "light": 20,
       "move": 20,
@@ -1439,15 +2157,587 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304500"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01300"
     },
     {
-      "_id": "BR2T1WlMuV304600",
+      "_id": "BR2T1WlMuGr01400",
       "c": [
-        1985,
+        651,
+        356,
+        1090,
+        356
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01400"
+    },
+    {
+      "_id": "BR2T1WlMuGr01500",
+      "c": [
+        143,
+        356,
+        128,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01500"
+    },
+    {
+      "_id": "BR2T1WlMuGr01600",
+      "c": [
+        128,
+        1500,
+        128,
+        1632
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01600"
+    },
+    {
+      "_id": "BR2T1WlMuGr01700",
+      "c": [
+        0,
+        1632,
+        128,
+        1632
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01700"
+    },
+    {
+      "_id": "BR2T1WlMuGr01800",
+      "c": [
+        1090,
+        356,
+        1090,
+        1160
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01800"
+    },
+    {
+      "_id": "BR2T1WlMuGr01900",
+      "c": [
+        1090,
+        1160,
+        1090,
+        1203
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 2,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr01900"
+    },
+    {
+      "_id": "BR2T1WlMuGr02000",
+      "c": [
+        1090,
+        1203,
+        1090,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02000"
+    },
+    {
+      "_id": "BR2T1WlMuGr02100",
+      "c": [
+        128,
+        1500,
+        522,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02100"
+    },
+    {
+      "_id": "BR2T1WlMuGr02200",
+      "c": [
+        522,
+        1500,
+        709,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 2,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02200"
+    },
+    {
+      "_id": "BR2T1WlMuGr02300",
+      "c": [
+        709,
+        1500,
+        1090,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02300"
+    },
+    {
+      "_id": "BR2T1WlMuGr02400",
+      "c": [
+        128,
+        1632,
+        522,
+        1632
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02400"
+    },
+    {
+      "_id": "BR2T1WlMuGr02500",
+      "c": [
+        522,
+        1500,
+        522,
+        1632
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02500"
+    },
+    {
+      "_id": "BR2T1WlMuGr02600",
+      "c": [
+        709,
+        1500,
+        709,
+        1632
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02600"
+    },
+    {
+      "_id": "BR2T1WlMuGr02700",
+      "c": [
+        709,
+        1632,
+        1090,
+        1632
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02700"
+    },
+    {
+      "_id": "BR2T1WlMuGr02800",
+      "c": [
+        1090,
+        1500,
+        1090,
+        1632
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02800"
+    },
+    {
+      "_id": "BR2T1WlMuGr02900",
+      "c": [
+        202,
+        356,
+        202,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr02900"
+    },
+    {
+      "_id": "BR2T1WlMuGr03000",
+      "c": [
+        1010,
+        356,
+        1010,
+        1160
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03000"
+    },
+    {
+      "_id": "BR2T1WlMuGr03100",
+      "c": [
+        1010,
+        1160,
+        1090,
+        1160
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03100"
+    },
+    {
+      "_id": "BR2T1WlMuGr03200",
+      "c": [
+        1010,
+        1203,
+        1090,
+        1203
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03200"
+    },
+    {
+      "_id": "BR2T1WlMuGr03300",
+      "c": [
+        1010,
+        1203,
+        1010,
+        1500
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03300"
+    },
+    {
+      "_id": "BR2T1WlMuGr03400",
+      "c": [
+        202,
         445,
-        2230,
+        567,
         445
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03400"
+    },
+    {
+      "_id": "BR2T1WlMuGr03500",
+      "c": [
+        651,
+        445,
+        1010,
+        445
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03500"
+    },
+    {
+      "_id": "BR2T1WlMuGr03600",
+      "c": [
+        567,
+        356,
+        567,
+        610
       ],
       "light": 20,
       "move": 20,
@@ -1465,15 +2755,197 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304600"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03600"
     },
     {
-      "_id": "BR2T1WlMuV304700",
+      "_id": "BR2T1WlMuGr03700",
       "c": [
-        2050,
-        595,
-        2050,
-        900
+        567,
+        610,
+        567,
+        676
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03700"
+    },
+    {
+      "_id": "BR2T1WlMuGr03800",
+      "c": [
+        567,
+        676,
+        567,
+        700
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03800"
+    },
+    {
+      "_id": "BR2T1WlMuGr03900",
+      "c": [
+        651,
+        356,
+        651,
+        610
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr03900"
+    },
+    {
+      "_id": "BR2T1WlMuGr04000",
+      "c": [
+        651,
+        610,
+        651,
+        676
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04000"
+    },
+    {
+      "_id": "BR2T1WlMuGr04100",
+      "c": [
+        651,
+        676,
+        651,
+        700
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04100"
+    },
+    {
+      "_id": "BR2T1WlMuGr04200",
+      "c": [
+        138,
+        700,
+        567,
+        700
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04200"
+    },
+    {
+      "_id": "BR2T1WlMuGr04300",
+      "c": [
+        651,
+        700,
+        1090,
+        700
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04300"
+    },
+    {
+      "_id": "BR2T1WlMuGr04400",
+      "c": [
+        567,
+        700,
+        567,
+        790
       ],
       "light": 0,
       "move": 20,
@@ -1491,15 +2963,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304700"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04400"
     },
     {
-      "_id": "BR2T1WlMuV304800",
+      "_id": "BR2T1WlMuGr04500",
       "c": [
-        2185,
-        595,
-        2185,
-        900
+        651,
+        700,
+        651,
+        790
       ],
       "light": 0,
       "move": 20,
@@ -1517,15 +2989,15 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304800"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04500"
     },
     {
-      "_id": "BR2T1WlMuV304900",
+      "_id": "BR2T1WlMuGr04600",
       "c": [
-        2050,
-        900,
-        2185,
-        900
+        202,
+        790,
+        567,
+        790
       ],
       "light": 0,
       "move": 20,
@@ -1543,19 +3015,517 @@
       "doorSound": "",
       "flags": {},
       "animation": null,
-      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuV304900"
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04600"
+    },
+    {
+      "_id": "BR2T1WlMuGr04700",
+      "c": [
+        651,
+        790,
+        902,
+        790
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04700"
+    },
+    {
+      "_id": "BR2T1WlMuGr04800",
+      "c": [
+        745,
+        700,
+        745,
+        976
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04800"
+    },
+    {
+      "_id": "BR2T1WlMuGr04900",
+      "c": [
+        745,
+        976,
+        745,
+        1041
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 1,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr04900"
+    },
+    {
+      "_id": "BR2T1WlMuGr05000",
+      "c": [
+        745,
+        1041,
+        745,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05000"
+    },
+    {
+      "_id": "BR2T1WlMuGr05100",
+      "c": [
+        906,
+        700,
+        896,
+        962
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05100"
+    },
+    {
+      "_id": "BR2T1WlMuGr05200",
+      "c": [
+        131,
+        1243,
+        604,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05200"
+    },
+    {
+      "_id": "BR2T1WlMuGr05300",
+      "c": [
+        604,
+        1243,
+        688,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05300"
+    },
+    {
+      "_id": "BR2T1WlMuGr05400",
+      "c": [
+        688,
+        1243,
+        776,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05400"
+    },
+    {
+      "_id": "BR2T1WlMuGr05500",
+      "c": [
+        776,
+        1243,
+        866,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05500"
+    },
+    {
+      "_id": "BR2T1WlMuGr05600",
+      "c": [
+        866,
+        1243,
+        1090,
+        1243
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05600"
+    },
+    {
+      "_id": "BR2T1WlMuGr05700",
+      "c": [
+        202,
+        1335,
+        604,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05700"
+    },
+    {
+      "_id": "BR2T1WlMuGr05800",
+      "c": [
+        604,
+        1243,
+        604,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05800"
+    },
+    {
+      "_id": "BR2T1WlMuGr05900",
+      "c": [
+        688,
+        1243,
+        688,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr05900"
+    },
+    {
+      "_id": "BR2T1WlMuGr06000",
+      "c": [
+        688,
+        1335,
+        776,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr06000"
+    },
+    {
+      "_id": "BR2T1WlMuGr06100",
+      "c": [
+        776,
+        1243,
+        776,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr06100"
+    },
+    {
+      "_id": "BR2T1WlMuGr06200",
+      "c": [
+        866,
+        1243,
+        866,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr06200"
+    },
+    {
+      "_id": "BR2T1WlMuGr06300",
+      "c": [
+        866,
+        1335,
+        1010,
+        1335
+      ],
+      "light": 0,
+      "move": 20,
+      "sight": 0,
+      "sound": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "doorSound": "",
+      "flags": {},
+      "animation": null,
+      "_key": "!scenes.walls!BR2T1ScnMuse0000.BR2T1WlMuGr06300"
     }
   ],
   "templates": [],
   "tiles": [],
-  "regions": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgMuGrUp000",
+      "name": "Stair up (to the upper floor)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 906,
+          "y": 712,
+          "width": 94,
+          "height": 88,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbMuGrUp000",
+          "name": "Up the stair",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnMuseUp00.Region.BR2T1RgMuUpArr00",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnMuse0000.BR2T1RgMuGrUp000.BR2T1RbMuGrUp000"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnMuse0000.BR2T1RgMuGrUp000"
+    },
+    {
+      "_id": "BR2T1RgMuGrArr00",
+      "name": "Stair (arriving from above)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 904,
+          "y": 800,
+          "width": 96,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnMuse0000.BR2T1RgMuGrArr00"
+    }
+  ],
   "notes": [
     {
-      "_id": "BR2T1NtMu0010000",
+      "_id": "BR2T1NtMuGr01000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgMuse000",
-      "x": 625,
-      "y": 1385,
+      "x": 617,
+      "y": 1565,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1579,138 +3549,14 @@
       "text": "Front doors \u2014 barred inside at night",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0010000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr01000"
     },
     {
-      "_id": "BR2T1NtMu0020000",
+      "_id": "BR2T1NtMuGr02000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgMuse000",
-      "x": 835,
-      "y": 1445,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/door.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Coal-chute hatch (to the cellar)",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0020000"
-    },
-    {
-      "_id": "BR2T1NtMu0030000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 975,
-      "y": 1030,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/door.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Cellar stair, behind the little arched door",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0030000"
-    },
-    {
-      "_id": "BR2T1NtMu0040000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 380,
-      "y": 330,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/locked.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Wardens' room \u2014 bell-rope; ward-token on the nail",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0040000"
-    },
-    {
-      "_id": "BR2T1NtMu0050000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 860,
-      "y": 330,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/coins.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Keeper's office \u2014 spare keys in the desk",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0050000"
-    },
-    {
-      "_id": "BR2T1NtMu0060000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 615,
-      "y": 75,
+      "x": 606,
+      "y": 285,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1731,17 +3577,110 @@
       "fontFamily": "Signika",
       "textAnchor": 1,
       "textColor": "#ffffff",
-      "text": "Yard gate",
+      "text": "Yard gate \u2014 locked (DC 12); the wall is 8 ft (Athletics DC 10)",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0060000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr02000"
     },
     {
-      "_id": "BR2T1NtMu0070000",
+      "_id": "BR2T1NtMuGr03000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgNight00",
-      "x": 650,
-      "y": 760,
+      "x": 609,
+      "y": 480,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/door.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Back door \u2014 on the latch; Sully is a dozen feet away",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr03000"
+    },
+    {
+      "_id": "BR2T1NtMuGr04000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgMuse000",
+      "x": 310,
+      "y": 570,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/locked.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Wardens' room \u2014 Sully, the bell-rope; ward-token on the nail by the door",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr04000"
+    },
+    {
+      "_id": "BR2T1NtMuGr05000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgMuse000",
+      "x": 925,
+      "y": 565,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/coins.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Keeper's office \u2014 spare keys in the desk (the case's among them)",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr05000"
+    },
+    {
+      "_id": "BR2T1NtMuGr06000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 400,
+      "y": 1000,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1765,45 +3704,14 @@
       "text": "The Wreck Room \u2014 the figurehead is hollow",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0070000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr06000"
     },
     {
-      "_id": "BR2T1NtMu0080000",
+      "_id": "BR2T1NtMuGr07000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgMuse000",
-      "x": 1680,
-      "y": 290,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#f2c14e",
-        "src": "icons/svg/clockwork.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "The Pearl",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0080000"
-    },
-    {
-      "_id": "BR2T1NtMu0090000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 1690,
-      "y": 115,
+      "x": 950,
+      "y": 880,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1816,7 +3724,7 @@
         "scaleY": 1,
         "rotation": 0,
         "tint": "#ffffff",
-        "src": "icons/svg/fire.svg",
+        "src": "icons/svg/door.svg",
         "alphaThreshold": 0
       },
       "iconSize": 48,
@@ -1824,79 +3732,17 @@
       "fontFamily": "Signika",
       "textAnchor": 1,
       "textColor": "#ffffff",
-      "text": "Alcove window \u2014 inside the ward",
+      "text": "Stair to the gallery \u2014 step onto the top square",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0090000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr07000"
     },
     {
-      "_id": "BR2T1NtMu0100000",
+      "_id": "BR2T1NtMuGr08000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgNight00",
-      "x": 2150,
-      "y": 505,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/fire.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Stair-head skylight \u2014 outside the ward",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0100000"
-    },
-    {
-      "_id": "BR2T1NtMu0110000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgNight00",
-      "x": 2110,
-      "y": 250,
-      "elevation": 0,
-      "sort": 0,
-      "texture": {
-        "anchorX": 0.5,
-        "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
-        "fit": "fill",
-        "scaleX": 1,
-        "scaleY": 1,
-        "rotation": 0,
-        "tint": "#ffffff",
-        "src": "icons/svg/coins.svg",
-        "alphaThreshold": 0
-      },
-      "iconSize": 48,
-      "fontSize": 32,
-      "fontFamily": "Signika",
-      "textAnchor": 1,
-      "textColor": "#ffffff",
-      "text": "Workroom \u2014 outside the ward (the new crate)",
-      "global": false,
-      "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0110000"
-    },
-    {
-      "_id": "BR2T1NtMu0120000",
-      "entryId": "BR2T1GullJrnl000",
-      "pageId": "BR2T1GuPgMuse000",
-      "x": 2118,
-      "y": 560,
+      "x": 975,
+      "y": 1125,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1917,17 +3763,79 @@
       "fontFamily": "Signika",
       "textAnchor": 1,
       "textColor": "#ffffff",
-      "text": "Stair head: the ward begins at the top step",
+      "text": "Coal box \u2014 the chute ends here; lid bolted on this side",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0120000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr08000"
     },
     {
-      "_id": "BR2T1NtMu0130000",
+      "_id": "BR2T1NtMuGr09000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 1150,
+      "y": 1182,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/door.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Coal-chute hatch \u2014 latched, not locked",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr09000"
+    },
+    {
+      "_id": "BR2T1NtMuGr10000",
+      "entryId": "BR2T1GullJrnl000",
+      "pageId": "BR2T1GuPgNight00",
+      "x": 900,
+      "y": 85,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/door-exit.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Back lane \u2014 the way up to the roof (Athletics DC 12 with the grapnel)",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr10000"
+    },
+    {
+      "_id": "BR2T1NtMuGr11000",
       "entryId": "BR2T1GullJrnl000",
       "pageId": "BR2T1GuPgPrep000",
-      "x": 150,
-      "y": 1520,
+      "x": 110,
+      "y": 1745,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -1951,7 +3859,7 @@
       "text": "The Weigher's watcher, on the corner opposite",
       "global": false,
       "flags": {},
-      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMu0130000"
+      "_key": "!scenes.notes!BR2T1ScnMuse0000.BR2T1NtMuGr11000"
     }
   ],
   "sounds": [],
@@ -1969,7 +3877,7 @@
     "blooming-rot-2": {
       "kind": "travel-intermission",
       "intermission": 1,
-      "sceneNote": "Night of Day 14. Ground floor left, upper floor right, street along the bottom; the two staircases are the same stair, so move tokens across by hand. The ward covers the gallery and alcove; the stair head and workroom are outside it."
+      "sceneNote": "Night of Day 14, ground floor: back lane at the top, yard, house, street at the bottom, side passage down the east side. Front doors barred, yard gate locked, coal chute bolted at the box; the back door is on the latch. A token that steps onto the top square of the stair goes to the upper-floor scene."
     }
   },
   "_stats": {

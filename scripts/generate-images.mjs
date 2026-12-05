@@ -72,37 +72,6 @@ const activePartyRefs = () => Object.values(PARTY).filter((p) => p.active).map((
 // Append to interior map prompts to enforce sane door rendering.
 const DOOR_RULES = "\n\nDoor rendering rules: Every door is shown CLOSED, exactly 1 grid square (5 ft) wide, drawn as a small solid rectangular panel set flush with the wall on both sides. The wall continues cleanly into the door panel; no gap on either side. A small hinge mark at one short edge indicates the hinge side. Doors are never shown open or ajar.";
 
-// The Royal Museum, Gradsul (travel-1 scene BR2T1ScnMuse0000): shared by the generate job and the targeted fix job.
-const ROYAL_MUSEUM_SPEC = `Hand-painted TOP-DOWN battle map for a tabletop RPG: TWO FLOORS of the same small, old, narrow stone townhouse that serves as a city MUSEUM, shown SIDE BY SIDE as two floor plans seen from DIRECTLY OVERHEAD, like an architect's plan: orthographic, ninety degrees straight down, no perspective, no tilt, no depth.
-HOW WALLS LOOK FROM DIRECTLY ABOVE: every wall is a flat band seen only from its TOP. No wall face is ever visible, inside or outside: no plaster faces, no leaning walls, no cutaway or dollhouse view. Every wall is perfectly straight and runs exactly horizontal or exactly vertical; all corners are right angles. Each plan is an exact RECTANGLE, the same width at the top as at the bottom.
-GRID AND SCALE: the image is a grid of 24 columns by 16 rows of five-foot squares (120 feet wide by 80 feet tall); do not draw the grid. Both buildings have the IDENTICAL footprint: 9 squares wide (45 feet) by 11 squares deep (55 feet). Columns count from the left, rows from the top.
-- Rows 1–3: the walled BACK YARD behind the left plan only; plain background above the right plan.
-- Rows 4–14: the two plans. LEFT plan (GROUND FLOOR) in columns 2–10; RIGHT plan (UPPER FLOOR) in columns 15–23; plain background in columns 11–14 between them, and in columns 1 and 24.
-- Rows 15–16: a strip of wet COBBLED STREET along the full width of the image, in front of both plans, with one iron STREET LAMP on a post on the street just beside the left plan's front doors.
-Inside each plan below, positions are given in that plan's own squares: plan columns 1–9 from its left wall, plan rows 1–11 from its back (top) wall. Both floors use the same grid, so a thing at plan column 8, plan row 4 on one floor sits exactly above or below the same square on the other.
-Thick dark stone outer walls; thinner inner walls; every doorway a clear gap holding a wooden door. Doors exist ONLY where listed.
-LEFT PLAN — GROUND FLOOR:
-- WARDENS' ROOM, plan columns 1–4, rows 1–3: two narrow cots, a small table with a lantern and playing cards, a stool, a cold hearth on the outer wall, and a long BELL-PULL rope hanging on a wall. One door, in its right wall, into the rear passage.
-- REAR PASSAGE, plan column 5, rows 1–3: a narrow corridor. At its top end a BACK DOOR in the back wall opens into the yard. At its bottom end it opens straight into the Wreck Room, with no door.
-- KEEPER'S OFFICE, plan columns 6–9, rows 1–3: a desk piled with papers and ledgers, tall cabinets, a small iron strongbox, a narrow cot. One door only, in its left wall, into the rear passage. Its bottom wall is SOLID, with no door.
-- WRECK ROOM, plan columns 1–5, rows 4–9: a huge carved wooden ship's FIGUREHEAD of a crowned woman lying on trestles, two great iron anchors, a ship's bell hung on a timber frame, coils of old cable, a broken ship's wheel. One door in its right wall into the stair hall; one door in its bottom wall into the entrance hall.
-- STAIR HALL, plan columns 6–9, rows 4–9. The wide wooden STAIRCASE fills plan columns 8–9, rows 4–8, against the right outer wall: its foot (lowest step) is at row 8, toward the street, and it climbs toward the back, its top step at row 4 against the office's solid wall. At the stair's foot, plan column 9, row 9, against the outer wall, a small ARCHED DOOR leads down to a narrow cellar stair. One door in the stair hall's bottom wall into the entrance hall.
-- ENTRANCE HALL, plan columns 1–9, rows 10–11, across the front: tall wooden DOUBLE FRONT DOORS in the middle of the street wall (plan columns 4–6), a high wooden keeper's desk, a coat rack, and a small iron donation box on a post. In the street wall at plan column 8, a small iron COAL-CHUTE hatch about two feet square. The ground floor has NO windows.
-- BACK YARD, above the plan in image rows 1–3, the same width as the building: enclosed by a stone wall, cobbled, with a rain barrel, a wooden privy in one corner, and a narrow wooden gate in the middle of its far (top) wall.
-RIGHT PLAN — UPPER FLOOR:
-- THE ALCOVE, plan columns 1–6, rows 1–2: a raised platform at the back of the gallery, up two shallow steps along its front edge. In its centre, alone, a single ROUND GLASS-DOMED PEDESTAL CASE; a few small cases stand against the alcove's walls. Directly OVER the pedestal case, a square SKYLIGHT, two squares across.
-- THE WORKROOM, plan columns 7–9, rows 1–2: a workbench, tools, open packing crates and loose straw. Its ONLY door is in its left wall, opening into the alcove. Its bottom wall is solid.
-- THE STAIR HEAD, plan columns 8–9, row 3: a small square landing at the top of the stair. Directly over it, a SMALL square SKYLIGHT, one square across. On the landing's LEFT side, a wide stone ARCHWAY opens onto the gallery at plan column 7, row 3: the only way between the stair and the gallery.
-- THE STAIRWELL, plan columns 8–9, rows 4–8, exactly above the ground-floor staircase: the open well of the stair, steps descending toward the street, enclosed by a solid wall on its left side and at its bottom end, so the stair can be reached only from the landing.
-- THE GALLERY, the rest of the floor, plan columns 1–7, rows 3–11, and columns 8–9, rows 9–11: one long room with a worn patterned carpet runner down its middle, two rows of glass-topped wooden DISPLAY CASES of ship models along the runner, framed sea charts on the walls, and FOUR tall WINDOWS evenly spaced in the street wall. No other windows anywhere.
-SKYLIGHTS: each skylight is glass panes in the ROOF, drawn from above as a square of leaded glass panes lying over the middle of the floor it lights, with a faint pool of pale moonlight on the boards beneath. A skylight NEVER touches, sits in or replaces any wall, and there are NO windows in any back or side wall.
-Light every floor evenly and clearly, like any battle map. Wooden floorboards on both floors.
-CRITICAL:
-NO people, NO figures, NO creatures anywhere.
-NO text, NO lettering, NO labels, NO numbers, NO grid lines, NO grid squares, NO compass rose, NO scale bar, NO cartouche, NO border or frame.
-NO perspective, NO visible wall faces, NO side view, NO isometric view, NO sky, NO roof drawn over the rooms (except the two skylights as described).
-Style: painterly hand-painted fantasy cartography, warm muted earth palette of oak, plaster, slate and brass, consistent with classic Greyhawk-era D&D module battle maps.`;
-
 const JOBS = [
   // ============== REMEDIATION PLAN — Phase C city maps ==============
   {
@@ -6664,39 +6633,37 @@ ${ART_STYLE}`,
     ring: { base: "#22574f", highlight: "#6fc0b0", shadow: "#081a17" },
   },
   {
-    id: "royal-museum-map",
+    // The Royal Museum, Gradsul: one map per floor, each 12 x 18 five-foot squares on the same grid, so the stair
+    // and the outer walls sit in the same squares on both. The masters are hand-finished from the GM's own render
+    // (assets/_raw/royal-museum-v3-gm.png): split, sharpened and repaired region by region. No prompt regenerates
+    // them; these two jobs only rebuild the shipped webp from the masters.
+    id: "royal-museum-ground",
     tier: 52,
-    out: "assets/maps/royal-museum-v2.webp",
-    size: "1536x1024",
-    quality: "high",
+    out: "assets/maps/royal-museum-ground.webp",
+    sourceFromExisting: "assets/_raw/royal-museum-ground.png",
+    skipGeneration: true,
     postProcess: "battlemap",
-    grid: { cols: 24, rows: 16, px: 100 },
-    prompt: ROYAL_MUSEUM_SPEC,
+    grid: { cols: 12, rows: 18, px: 100 },
   },
   {
-    // Targeted fixes on the v2 render (assets/_raw/royal-museum-v2-base.png, the 1536x1024 raw of royal-museum-v2.webp).
-    // Run with --refine N: every pass is an edit of the v2 image, so the layout that already works is kept.
-    id: "royal-museum-map-fix",
+    id: "royal-museum-upper",
     tier: 52,
-    out: "assets/maps/royal-museum-fix.webp",
-    size: "1536x1024",
-    quality: "high",
+    out: "assets/maps/royal-museum-upper.webp",
+    sourceFromExisting: "assets/_raw/royal-museum-upper.png",
+    skipGeneration: true,
     postProcess: "battlemap",
-    grid: { cols: 24, rows: 16, px: 100 },
-    referenceImages: ["assets/_raw/royal-museum-v2-base.png"],
-    prompt: `REVISE THE SUPPLIED IMAGE. It is this battle map, already correct in layout. Keep its composition, both floor plans, every wall, door, room, staircase, window and prop exactly where they are, at the same size and in the same style, and change ONLY what the FIXES below require.
-
-FIXES:
-1. UPPER FLOOR, THE ALCOVE (top left of the right plan): the square glass SKYLIGHT currently sits against the back wall. Move it so it lies directly over the round glass-domed pedestal case, centred on it, with at least a square of open floor between the skylight and every wall. Draw it as leaded glass panes lying flat over the floor, with a faint pool of pale moonlight on the pedestal and the boards around it. Nothing remains at the skylight's old place by the back wall but plain floor and wall.
-2. GROUND FLOOR, bottom right corner of the entrance hall: the open stone arch with spiral cellar steps must become a closed CELLAR DOOR. Enclose the top of the cellar stair in a small square closet of thin inner wall in that corner, against the right outer wall and the street wall, and set a small closed wooden ARCHED DOOR in the closet's left side, facing into the entrance hall. The spiral steps must not be visible.
-3. GROUND FLOOR, the street wall to the right of the front doors: remove the iron floor grate that lies on the entrance-hall floorboards. Put the COAL-CHUTE hatch IN the thickness of the stone street wall itself at that same spot: a small square iron hatch about two feet across, set into the outer face of the wall, seen from the street side. The entrance-hall floor there is plain boards.
-4. GROUND FLOOR, where the narrow rear passage meets the top of the Wreck Room: remove that wooden door. The passage opens straight into the Wreck Room through an empty gap with no door.
-5. UPPER FLOOR, right side: the small walled-off empty space below the stairwell, between the stairwell's bottom wall and the street wall, must become open gallery floor. Remove the wall on its left side so it joins the gallery. Keep the stairwell's own walls.
-6. UPPER FLOOR: remove the tall framed chart that stands at an angle against the left side of the stairwell wall. Sea charts hang flat on the outer walls only.
-
-Everything else stays exactly as it is. For reference, this is the full specification the map was drawn to:
-
-` + ROYAL_MUSEUM_SPEC,
+    grid: { cols: 12, rows: 18, px: 100 },
+  },
+  {
+    // Breck's builder's plan of the museum (Gull's Job handout). Not generated: it is drawn in ink from the same
+    // wall coordinates as the two museum scenes, so it matches them, and the master is the source of truth.
+    // This job only copies the master into place.
+    id: "museum-builders-plan",
+    tier: 52,
+    out: "assets/handouts/museum-builders-plan.png",
+    sourceFromExisting: "assets/_raw/museum-builders-plan.png",
+    skipGeneration: true,
+    postProcess: null,
   },
   // ============== TIER 53 — First Travel Intermission: the rest of Gradsul (v1.9.9) ==============
   // The eleven named Gull's Job NPCs that shipped on icons/svg/mystery-man.svg, plus one face for the

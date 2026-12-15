@@ -1,0 +1,323 @@
+{
+  "_key": "!scenes!BR2T1ScnKWBerth0",
+  "_id": "BR2T1ScnKWBerth0",
+  "name": "Intermission 1 \u2014 The Kestrel Wife, Berth Deck",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "navName": "Kestrel Wife (Berth)",
+  "background": {
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-berth.webp",
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": 20,
+  "thumb": null,
+  "width": 1700,
+  "height": 2400,
+  "padding": 0,
+  "initial": {
+    "x": 850,
+    "y": 1200,
+    "scale": 0.5
+  },
+  "backgroundColor": "#404040",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false,
+    "reset": null,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0.15,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 0
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "walls": [],
+  "templates": [],
+  "tiles": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgKWBComp00",
+      "name": "Companion stair (up to the weather deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1010,
+          "y": 790,
+          "width": 115,
+          "height": 90,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWBComp00",
+          "name": "Companion stair",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWWeath0.Region.BR2T1RgKWWCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWBerth0.BR2T1RgKWBComp00.BR2T1RbKWBComp00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBComp00"
+    },
+    {
+      "_id": "BR2T1RgKWBCompA0",
+      "name": "Companion stair (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 880,
+          "y": 1030,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBCompA0"
+    },
+    {
+      "_id": "BR2T1RgKWBFore00",
+      "name": "Fore hatch ladder (up to the weather deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 800,
+          "y": 460,
+          "width": 100,
+          "height": 95,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWBFore00",
+          "name": "Fore hatch ladder",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWWeath0.Region.BR2T1RgKWWForeA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWBerth0.BR2T1RgKWBFore00.BR2T1RbKWBFore00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBFore00"
+    },
+    {
+      "_id": "BR2T1RgKWBForeA0",
+      "name": "Fore hatch ladder (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 800,
+          "y": 580,
+          "width": 100,
+          "height": 80,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBForeA0"
+    },
+    {
+      "_id": "BR2T1RgKWBMain00",
+      "name": "Main hatch (down to the hold)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 760,
+          "y": 800,
+          "width": 180,
+          "height": 210,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWBMain00",
+          "name": "Main hatch",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWHold00.Region.BR2T1RgKWHMainA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWBerth0.BR2T1RgKWBMain00.BR2T1RbKWBMain00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBMain00"
+    },
+    {
+      "_id": "BR2T1RgKWBMainA0",
+      "name": "Main hatch (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 760,
+          "y": 1030,
+          "width": 100,
+          "height": 100,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWBerth0.BR2T1RgKWBMainA0"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "BR2T1NtKWB010000",
+      "entryId": "BR2T1GFeeJrnl000",
+      "pageId": "BR2T1GfPgClocks0",
+      "x": 1087,
+      "y": 1500,
+      "elevation": 0,
+      "sort": 0,
+      "texture": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "src": "icons/svg/chest.svg",
+        "alphaThreshold": 0
+      },
+      "iconSize": 48,
+      "fontSize": 32,
+      "fontFamily": "Signika",
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "text": "Passengers' strongbox \u2014 the decoy",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!BR2T1ScnKWBerth0.BR2T1NtKWB010000"
+    }
+  ],
+  "sounds": [],
+  "journal": "BR2T1GBckJrnl000",
+  "journalEntryPage": "BR2T1GbPgSetup00",
+  "playlist": null,
+  "playlistSound": null,
+  "weather": "",
+  "folder": null,
+  "sort": 212000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "kind": "travel-intermission",
+      "intermission": 1,
+      "sceneNote": "Crew hammocks and the galley forward; the passengers' quarters aft, behind the bulkhead, with the strongbox. The companion stair and the fore hatch go up; the main hatch goes down to the hold."
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

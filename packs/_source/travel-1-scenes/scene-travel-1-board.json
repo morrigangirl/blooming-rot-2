@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Boarded)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-boarding.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-boarded.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,11 +22,15 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 2400,
-  "height": 1600,
+  "width": 2200,
+  "height": 2400,
   "padding": 0,
-  "initial": null,
-  "backgroundColor": "#1a1a1a",
+  "initial": {
+    "x": 1100,
+    "y": 1150,
+    "scale": 0.45
+  },
+  "backgroundColor": "#404040",
   "grid": {
     "type": 1,
     "size": 100,
@@ -87,14 +91,117 @@
   "walls": [],
   "templates": [],
   "tiles": [],
-  "regions": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgBdKWComp0",
+      "name": "Companionway (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1010,
+          "y": 790,
+          "width": 115,
+          "height": 200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbBdKWComp0",
+          "name": "Companionway",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnBoard000.BR2T1RgBdKWComp0.BR2T1RbBdKWComp0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnBoard000.BR2T1RgBdKWComp0"
+    },
+    {
+      "_id": "BR2T1RgBdKWDoor0",
+      "name": "Door under the poop (into the master's cabin)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 805,
+          "y": 1150,
+          "width": 90,
+          "height": 48,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbBdKWDoor0",
+          "name": "Door under the poop",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWCabin0.Region.BR2T1RgKWCDoorA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnBoard000.BR2T1RgBdKWDoor0.BR2T1RbBdKWDoor0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnBoard000.BR2T1RgBdKWDoor0"
+    },
+    {
+      "_id": "BR2T1RgBdGFComp0",
+      "name": "Grey Fee companion hatch (down to Sarn's cabin)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1455,
+          "y": 1241,
+          "width": 93,
+          "height": 94,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbBdGFComp0",
+          "name": "Grey Fee companion hatch",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnGFLower0.Region.BR2T1RgGFLCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnBoard000.BR2T1RgBdGFComp0.BR2T1RbBdGFComp0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnBoard000.BR2T1RgBdGFComp0"
+    }
+  ],
   "notes": [
     {
       "_id": "BR2T1NtForeHatch",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 1010,
-      "y": 770,
+      "x": 847,
+      "y": 506,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -124,8 +231,8 @@
       "_id": "BR2T1NtAftHatch0",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 956,
-      "y": 1430,
+      "x": 1067,
+      "y": 890,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -155,8 +262,8 @@
       "_id": "BR2T1NtPlank0000",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgSetup00",
-      "x": 1400,
-      "y": 810,
+      "x": 1242,
+      "y": 1118,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -186,8 +293,8 @@
       "_id": "BR2T1NtGFStern00",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgLetter0",
-      "x": 1700,
-      "y": 1180,
+      "x": 1501,
+      "y": 1418,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -229,7 +336,7 @@
     "blooming-rot-2": {
       "kind": "travel-intermission",
       "intermission": 1,
-      "sceneNote": "Bow at the top. The Grey Fee is lashed to starboard; the plank is the only walkway between hulls. Both hulls are whole on the map: Sarn's letter is in the Grey Fee's stern cabin, under the skylight aft."
+      "sceneNote": "Bow at the top. The Grey Fee is lashed to starboard by two grapple lines fore and aft; the plank amidships is the only walkway between hulls. Both ships are on one grid. The companionways and the door under the poop send a token to that deck's own scene (orange regions); coming back up lands on the ship's weather-deck scene, so drag tokens back here. Sarn's letter is in the Grey Fee's stern cabin, under the skylight aft."
     }
   },
   "_stats": {

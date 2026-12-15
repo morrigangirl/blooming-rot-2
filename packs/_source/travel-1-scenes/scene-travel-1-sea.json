@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Woolly Bay)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-deck-clean.png",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,11 +22,15 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1024,
-  "height": 1536,
+  "width": 1700,
+  "height": 2400,
   "padding": 0,
-  "initial": null,
-  "backgroundColor": "#1a1a1a",
+  "initial": {
+    "x": 850,
+    "y": 1200,
+    "scale": 0.5
+  },
+  "backgroundColor": "#404040",
   "grid": {
     "type": 1,
     "size": 100,
@@ -87,14 +91,83 @@
   "walls": [],
   "templates": [],
   "tiles": [],
-  "regions": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgSeKWComp0",
+      "name": "Companionway (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1010,
+          "y": 790,
+          "width": 115,
+          "height": 200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbSeKWComp0",
+          "name": "Companionway",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnSea00000.BR2T1RgSeKWComp0.BR2T1RbSeKWComp0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnSea00000.BR2T1RgSeKWComp0"
+    },
+    {
+      "_id": "BR2T1RgSeKWDoor0",
+      "name": "Door under the poop (into the master's cabin)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 805,
+          "y": 1150,
+          "width": 90,
+          "height": 48,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbSeKWDoor0",
+          "name": "Door under the poop",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWCabin0.Region.BR2T1RgKWCDoorA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnSea00000.BR2T1RgSeKWDoor0.BR2T1RbSeKWDoor0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnSea00000.BR2T1RgSeKWDoor0"
+    }
+  ],
   "notes": [
     {
       "_id": "BR2T1NtRudder000",
       "entryId": "BR2T1GBckJrnl000",
       "pageId": "BR2T1GbPgClock00",
-      "x": 484,
-      "y": 1480,
+      "x": 850,
+      "y": 1750,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -124,8 +197,8 @@
       "_id": "BR2T1NtPatch0000",
       "entryId": "BR2T1GBckJrnl000",
       "pageId": "BR2T1GbPgSetup00",
-      "x": 818,
-      "y": 730,
+      "x": 1180,
+      "y": 1118,
       "elevation": 0,
       "sort": 0,
       "texture": {

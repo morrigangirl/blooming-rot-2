@@ -1,0 +1,291 @@
+{
+  "_key": "!scenes!BR2T1ScnKWWeath0",
+  "_id": "BR2T1ScnKWWeath0",
+  "name": "Intermission 1 \u2014 The Kestrel Wife, Weather Deck",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "navName": "Kestrel Wife (Deck)",
+  "background": {
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather.webp",
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": 20,
+  "thumb": null,
+  "width": 1700,
+  "height": 2400,
+  "padding": 0,
+  "initial": {
+    "x": 850,
+    "y": 1200,
+    "scale": 0.5
+  },
+  "backgroundColor": "#404040",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false,
+    "reset": null,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0.15,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 0
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "walls": [],
+  "templates": [],
+  "tiles": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgKWWComp00",
+      "name": "Companionway (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1010,
+          "y": 790,
+          "width": 115,
+          "height": 200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWWComp00",
+          "name": "Companionway",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWWeath0.BR2T1RgKWWComp00.BR2T1RbKWWComp00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWComp00"
+    },
+    {
+      "_id": "BR2T1RgKWWCompA0",
+      "name": "Companionway (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1020,
+          "y": 1000,
+          "width": 100,
+          "height": 75,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWCompA0"
+    },
+    {
+      "_id": "BR2T1RgKWWDoor00",
+      "name": "Door under the poop (into the master's cabin)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 805,
+          "y": 1150,
+          "width": 90,
+          "height": 48,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWWDoor00",
+          "name": "Door under the poop",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWCabin0.Region.BR2T1RgKWCDoorA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWWeath0.BR2T1RgKWWDoor00.BR2T1RbKWWDoor00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWDoor00"
+    },
+    {
+      "_id": "BR2T1RgKWWDoorA0",
+      "name": "Door under the poop (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 805,
+          "y": 1040,
+          "width": 90,
+          "height": 70,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWDoorA0"
+    },
+    {
+      "_id": "BR2T1RgKWWFore00",
+      "name": "Fore hatch (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 785,
+          "y": 455,
+          "width": 125,
+          "height": 102,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbKWWFore00",
+          "name": "Fore hatch",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBForeA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWWeath0.BR2T1RgKWWFore00.BR2T1RbKWWFore00"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWFore00"
+    },
+    {
+      "_id": "BR2T1RgKWWForeA0",
+      "name": "Fore hatch (arriving)",
+      "color": "#7a7a7a",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 800,
+          "y": 580,
+          "width": 100,
+          "height": 80,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWWeath0.BR2T1RgKWWForeA0"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "journal": "BR2T1GBckJrnl000",
+  "journalEntryPage": "BR2T1GbPgSetup00",
+  "playlist": null,
+  "playlistSound": null,
+  "weather": "",
+  "folder": null,
+  "sort": 210000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "kind": "travel-intermission",
+      "intermission": 1,
+      "sceneNote": "The Kestrel Wife on an ordinary day: bow at the top, poop deck aft. The companionway, the fore hatch and the door under the poop lead below (orange regions). Every deck of her is a scene of its own on the same grid."
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}

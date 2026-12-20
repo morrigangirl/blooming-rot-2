@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Deck)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1010,
-          "y": 790,
-          "width": 115,
-          "height": 200,
+          "x": 895,
+          "y": 1305,
+          "width": 85,
+          "height": 93,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1020,
-          "y": 1000,
+          "x": 900,
+          "y": 1405,
           "width": 100,
-          "height": 75,
+          "height": 95,
           "rotation": 0,
           "hole": false
         }
@@ -154,10 +154,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1150,
-          "width": 90,
-          "height": 48,
+          "x": 745,
+          "y": 1925,
+          "width": 110,
+          "height": 50,
           "rotation": 0,
           "hole": false
         }
@@ -188,10 +188,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1040,
-          "width": 90,
-          "height": 70,
+          "x": 745,
+          "y": 1820,
+          "width": 110,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -209,10 +209,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 785,
-          "y": 455,
-          "width": 125,
-          "height": 102,
+          "x": 745,
+          "y": 615,
+          "width": 110,
+          "height": 70,
           "rotation": 0,
           "hole": false
         }
@@ -244,9 +244,9 @@
         {
           "type": "rectangle",
           "x": 800,
-          "y": 580,
+          "y": 700,
           "width": 100,
-          "height": 80,
+          "height": 100,
           "rotation": 0,
           "hole": false
         }
@@ -274,7 +274,7 @@
     "blooming-rot-2": {
       "kind": "travel-intermission",
       "intermission": 1,
-      "sceneNote": "The Kestrel Wife on an ordinary day: bow at the top, poop deck aft. The companionway, the fore hatch and the door under the poop lead below (orange regions). Every deck of her is a scene of its own on the same grid."
+      "sceneNote": "The Kestrel Wife on an ordinary day: a 1700s barquentine, 104 ft along the upper deck and 22 ft in the beam, bow at the top, poop deck aft. The companionway, the fore hatch and the door under the poop lead below (orange regions). Every deck of her is drawn to that length on the same grid, so the hatches and the companion stair line up from deck to deck."
     }
   },
   "_stats": {

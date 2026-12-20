@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Boarded)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-boarded.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-boarded-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 2200,
-  "height": 2400,
+  "width": 2000,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 1100,
-    "y": 1150,
-    "scale": 0.45
+    "x": 1000,
+    "y": 1300,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1010,
-          "y": 790,
-          "width": 115,
-          "height": 200,
+          "x": 895,
+          "y": 1305,
+          "width": 85,
+          "height": 93,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1150,
-          "width": 90,
-          "height": 48,
+          "x": 745,
+          "y": 1925,
+          "width": 110,
+          "height": 50,
           "rotation": 0,
           "hole": false
         }
@@ -167,8 +167,8 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1455,
-          "y": 1241,
+          "x": 1274,
+          "y": 1571,
           "width": 93,
           "height": 94,
           "rotation": 0,
@@ -200,8 +200,8 @@
       "_id": "BR2T1NtForeHatch",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 847,
-      "y": 506,
+      "x": 801,
+      "y": 650,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -231,8 +231,8 @@
       "_id": "BR2T1NtAftHatch0",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 1067,
-      "y": 890,
+      "x": 937,
+      "y": 1327,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -262,8 +262,8 @@
       "_id": "BR2T1NtPlank0000",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgSetup00",
-      "x": 1242,
-      "y": 1118,
+      "x": 1061,
+      "y": 1448,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -293,8 +293,8 @@
       "_id": "BR2T1NtGFStern00",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgLetter0",
-      "x": 1501,
-      "y": 1418,
+      "x": 1320,
+      "y": 1748,
       "elevation": 0,
       "sort": 0,
       "texture": {

@@ -1,0 +1,329 @@
+{
+  "_key": "!journal!BR2T1RAJrnl00000",
+  "_id": "BR2T1RAJrnl00000",
+  "name": "Intermission 1 \u2014 Read-Alouds (Day 15 to Hardby)",
+  "folder": null,
+  "sort": 160000,
+  "ownership": {
+    "default": -1
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "kind": "travel-intermission",
+      "intermission": 1
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "pages": [
+    {
+      "_id": "BR2T1RAPgIntro00",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPgIntro00",
+      "name": "How to Use These Reads",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>How to Use These Reads</h1>\n<p>Every read-aloud from the net loft to the last night before Hardby, in the order they come at the table. They replace the module\u2019s own read-alouds for these moments; the GM notes on the module pages still apply.</p>\n<ul>\n<li><strong>Length:</strong> each read is timed at about 160 words a minute.</li>\n<li><strong>Brackets:</strong> a line starting <strong>[If \u2026]</strong> is an alternative. Read the one that fits and skip the rest.</li>\n<li><strong>The party:</strong> nobody at the table speaks or acts inside a read. Each one stops where the players take over. Per-PC beats stay outside the reads, as one-line cues.</li>\n<li><strong>Assumed from play:</strong> the job was Clean, the Kestrel Wife sails on the morning tide of Day 15, and the samples survived the Ford, so Pike\u2019s wallet holds the weigh-ticket and no docket.</li>\n<li><strong>Five aboard:</strong> Roke\u2019s \u201cfive westerners\u201d and Tarrow\u2019s count follow the module, which has Cam away for this stretch.</li>\n<li><strong>Never-name:</strong> the crossbow\u2019s metal has no name in any read, and \u201cE.\u201d stays on paper.</li>\n</ul>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0100000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0100000",
+      "name": "Before Dawn, Day 15 \u2014 The Net Loft",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>Before Dawn, Day 15 \u2014 The Net Loft</h1>\n<h2>Read aloud \u2014 the net loft, before dawn</h2>\n<p><em>Read as they climb into the loft with the Pearl. About 1 minute 20 seconds.</em></p>\n<blockquote>\n<p>The harbour slaps at the old black piles under the loft, and the ladder is wet with fog. At the top, the net loft is just as it was on the night of the brawl, and not at all. The nets still hang from every beam like grey curtains. The stove still ticks in its corner. But the lamps are turned low, and the people in tarred jackets are gone, and the long table has been cleared of everything but the harbour chart, weighted at its corners with a knife, a lead sounding-weight, a teacup and a gull\u2019s skull.</p>\n<p>Gethin Nye sits by the stove with his hat on his knee and a clean bandage round his head. He looks up as you come in, and does not get up.</p>\n<p>Halfway down the table, Absalom Pike is turning his satchel round and round in his thin hands, as though it might bite.</p>\n<p>And at the head of the table, in the chair that was hers the first time, sits the lady in grey, with her veil back over her hair. She does not ask how it went. She does not ask anything at all. She looks at your faces, one after another, and then lays her right hand on the chart in front of her, palm up, and waits.</p>\n</blockquote>\n<h2>Read aloud \u2014 the Pearl in her hand</h2>\n<p><em>Read when the Pearl is in her hand. Show</em> @UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1GullJrnl000.JournalEntryPage.BR2T1GuPgTicket0]{The Weigh-Ticket} <em>as Pike hands the wallet over. About 1 minute 25 seconds.</em></p>\n<blockquote>\n<p>She closes her hand on it.</p>\n<p>For a long moment she does nothing else at all. Then she lifts it to the lamp on its short chain and turns it, slowly, the tarnished silver claw catching the light and the black pearl inside it giving none of it back. She says nothing. Nobody in the loft says anything. And for that moment her face is not the Gull\u2019s face. It is the face of a girl of twelve.</p>\n<p>Then she puts the chain over her head, and lets the pearl slide down inside the grey silk at her throat, and is herself again.</p>\n<p>\u201cThe sea gives it,\u201d she says, very quietly, as though to someone who is not in the room.</p>\n<p>Pike gets up. He unbuckles his satchel and takes out a flat wallet of waxed cloth tied with tarred twine, and comes round the table, and hands it over with a small, stiff bow to each of you in turn, like a clerk at the end of a very long day.</p>\n<p>\u201cWeighed short,\u201d he says. \u201cUnder the Deputy Weighmaster\u2019s own stamp, which I flatter myself is a better stamp than his.\u201d Something that is nearly a smile crosses his face and leaves again. \u201cRead the slip, and do exactly what it says. Nobody alive will find a thing wrong with it.\u201d</p>\n</blockquote>\n<h2>Read aloud \u2014 the Gull\u2019s gift</h2>\n<p><em>Read when the party makes to leave. About 3 minutes 15 seconds.</em></p>\n<blockquote>\n<p>\u201cOne more thing,\u201d says the Gull, and nods to the old man by the stove.</p>\n<p>Gethin Nye gets up with a grunt and fetches something out from behind the nets: a long, flat case of dark lacquered wood, its corners bound in silver worked into waves and gulls. He sets it on the chart in front of you and steps back. Inside, on faded blue velvet, two shaped hollows hold two pieces of something, and a third hollow, no longer than a finger, holds a single pin.</p>\n<p>The Gull lifts the pieces out and puts them together without looking, the way you would button a coat. A stock of black wood so close-grained it looks like stone. A short bow of dark metal that drops into a slot across its nose. Then the pin, pushed through both and turned a quarter, and it locks with a click you feel in your teeth. It is a crossbow, but a crossbow made for one hand: no longer than a forearm, with a little lever folded along its side to draw it. Ten plain bolts lie in a row along the bottom of the case.</p>\n<p>\u201cIt\u2019s new,\u201d she says. \u201cNot old work. Not salvage. A year old, two at most. And I\u2019ve had every bowyer and every smith on this coast look at it, and not one of them made it, or knows anyone who did.\u201d She turns it so the lamplight runs along the bow. \u201cThree of them tried to copy it. Two of the copies broke on the first shot. The third managed two, and wouldn\u2019t have bruised a goose. One fool tried the bow in mithral, which cost me more than I\u2019ll tell you. Two shots, and the stock split.\u201d</p>\n<p>She taps the bow with one fingernail. It rings, very faintly, like a glass.</p>\n<p>\u201cBecause of this. Nobody knows what it is. Not my smiths. Not the Sea Mages. Not the old man at the Nautical Library who knows the name of every rock under the sea. It isn\u2019t steel, and it isn\u2019t mithral, and it isn\u2019t anything with a name. My best smith put a file to it for an hour, and the file went smooth. He tried a diamond, and the diamond chipped. And one afternoon a battle-axe came down off the rack above his bench, edge first, right across the bow.\u201d The corner of her mouth moves. \u201cHe\u2019s still talking about it. The axe has a notch in it. The bow hasn\u2019t a mark.\u201d</p>\n<p>She turns the pin a quarter back, draws it out, and holds it up between finger and thumb. \u201cSame metal. Lose this, and you\u2019re carrying a very handsome puzzle in two pieces. Nobody on this side of the sea can make you another.\u201d She lays it back in its hollow, and the two pieces in theirs, and closes the lid, and slides the case across the chart. \u201cIt\u2019s no use to me, except as a question. You\u2019re going somewhere I\u2019ve never been. If you ever meet someone who knows what that metal is, and where it comes from, I\u2019d like to know.\u201d</p>\n</blockquote>\n<p><em>If they ask how she came by it, she won\u2019t say. She doesn\u2019t know who made it. Rules for the crossbow are on</em> @UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1GullJrnl000.JournalEntryPage.BR2T1GuPgPay0000]{Payoff &amp; Consequences}.</p>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0200000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0200000",
+      "name": "The Quay and the Sailing",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Quay and the Sailing</h1>\n<h2>Read aloud \u2014 to the plank</h2>\n<p><em>Read for the walk from the loft to the quay at first light. About 1 minute 40 seconds.</em></p>\n<blockquote>\n<p>The Docklands are waking as you come down out of the lanes: shutters going up, a cart backing into a warehouse door, a woman sluicing her step with a bucket. Mist lies on the harbour like milk. Somewhere out on the water a buoy bell knocks, slow and patient.</p>\n<p>The lady in grey walks with you the whole way. Her veil is down again, and her gown is plain, and Gethin Nye walks a step behind her with his hat pulled low. Anybody who looks at the three of you sees exactly what they are meant to see: a poor relation of some good family, up far too early, seeing a party of acquaintances off to their ship. Nobody looks twice. Twice, a man touches his cap to her without seeming to know why.</p>\n<p>The Kestrel Wife lies where she always lies, at the far end of the quay, long and tar-black and deep in the water under her three masts, with her plank down and the last of the clip going up it. Master Roke is at the rail in his good coat. His eyes rest on the lady in grey for about as long as it takes to read a name. Then he looks somewhere else.</p>\n<p>At the foot of the plank, she stops.</p>\n<p>She does not say goodbye. She does not say anything at all. She stands there a moment, a grey shape in the grey morning, and then she turns and walks back up the quay the way she came, with the old coachman a step behind her, and the mist closes over them both.</p>\n</blockquote>\n<h2>Read aloud \u2014 out of the Sheldomar</h2>\n<p><em>Read as the Kestrel Wife comes off the quay on the morning tide and clears the river mouth. About 1 minute 55 seconds.</em></p>\n<blockquote>\n<p>The Kestrel Wife comes off the quay on the morning tide with a great deal of shouting and no hurry at all. Lines come in, wet and heavy, hand over hand. Somebody forward is singing out the depth. The plank is gone, and there is a widening strip of brown water between the ship and Gradsul, and the city begins, very slowly, to slide past.</p>\n<p>The wool tents. The warehouses, gable after gable. The tiers of whitewash climbing the hill, catching the first of the sun, and the market already loud enough to hear across the water. Then the Foaming Tower, close enough to hear its bell ringing the ships out one by one; and every hand aboard who isn\u2019t hauling on something touches his forehead to it as it passes, and so does Master Roke.</p>\n<p>Then the mouth of the Sheldomar opens, and there is nothing in front of you at all.</p>\n<p>There is a line in the water where the river ends: brown on one side, grey-green on the other, as sharp as a seam. The bow crosses it, and lifts, and comes down, and the first long swell of the open sea runs in under the keel. The whole ship answers it, slow and heavy, like a horse waking up. The sails fill with a sound like a door shutting a long way off. Gulls wheel astern. Behind you the coast goes soft, and then blue, and then it is gone.</p>\n<p>Up in the bows, past the anchor cable and the last of the lashed bales, there is a place at the rail where the whole ship is behind you and nothing else is ahead. The spray comes over it now and then. None of the crew goes there unless they have to. It is the best seat on the hull.</p>\n</blockquote>\n<p><em>Beat \u2014 Gianni: show her</em> @UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1GradJrnl000.JournalEntryPage.BR2T1GrPgImgProw]{Out of the Sheldomar} <em>at the bow rail. Beat \u2014 Selvara: the stair dream, the first night out.</em></p>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0300000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0300000",
+      "name": "The Low Table (Cutaway)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Low Table (Cutaway)</h1>\n<h2>Read aloud \u2014 under the Docklands</h2>\n<p><em>An optional cutaway: the party never sees this room. Read it after</em> Out of the Sheldomar<em>, once the Foaming Tower\u2019s bell has rung them out. It also squares her seeing them to the plank at the very tide the Table sits: she goes straight down from the quay, and the Table waits for her. About 2 minutes 15 seconds.</em></p>\n<blockquote>\n<p>Under the Docklands, at the bottom of a stair that smells of the harbour, there is a cellar with a vaulted roof so low that a tall man has to stoop beneath it. In the middle of the cellar there is a table.</p>\n<p>It is not much of a table. It is old ship\u2019s timber, black and scarred, long enough to seat twenty, and it has stood there longer than anyone in the room has been alive. Candles stand along it in their own wax. Around it this morning sit the masters of the waterfront crews, each with a single second standing at their back. Nobody has drawn anything. Nobody ever does, here.</p>\n<p>They are waiting. The tide has turned; it can be heard in the walls, the long slow pull of water going out. And the chair at the head of the table is empty, as it has been empty for twelve years.</p>\n<p>Hobb Garrow sits at its right hand in his fur collar, with his soft pink hands folded on the board in front of him and the mild look of a man who can afford to wait. He has five days yet. He knows exactly where the pearl is.</p>\n<p>Then the door at the top of the stair opens, and someone comes down.</p>\n<p>She is still in her grey gown from the quay, with the mist still damp on it, and the old coachman a step behind her. She walks the whole length of the table without hurrying. At the empty chair she stops, and lifts the chain over her head, and lays the Mooncurser\u2019s Pearl on the black wood in front of it, where every candle in the cellar fails to shine in it.</p>\n<p>Nobody speaks.</p>\n<p>Then, one by one, from the foot of the table to the head, the masters of the crews lay their open hands flat on the board in front of them, and one by one they say it, low: \u201cThe sea gives it.\u201d</p>\n<p>Hobb Garrow is the last. For a long moment his hands stay folded. Then they open, and lie flat.</p>\n<p>The Gull sits down.</p>\n<p>\u201cFirst matter,\u201d she says. \u201cThe Mermaid\u2019s.\u201d</p>\n</blockquote>\n<p><em>New here, cut if you\u2019d rather: the open hands are the Table\u2019s old sign that nobody draws, and \u201cThe sea gives it\u201d is said back to whoever brings the Pearl. The other crews stay unnamed, as the module leaves them.</em></p>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0400000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0400000",
+      "name": "Aboard the Kestrel Wife \u2014 The Rooms",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>Aboard the Kestrel Wife \u2014 The Rooms</h1>\n<h2>Read aloud \u2014 the berth deck</h2>\n<p><em>Read the first time they go below, on the evening of Day 15. About 1 minute 30 seconds.</em></p>\n<blockquote>\n<p>The companion ladder drops you into a low, brown, lantern-lit world that smells of tar and men and onions and, under everything, wool.</p>\n<p>The crew live forward. Their hammocks hang in a row along the side, slung so close that a sleeping man could put out a hand and touch the next, and under each one is a sea chest and a sack and everything he owns. Right up in the bows, the galley stove squats on its square of tiles, with two black pots hanging over it from a rail and a box of firewood at its side. Amidships the mainmast comes down through the deck like a tree through a floor, and beside it the hatches drop away through the dark to the hold.</p>\n<p>Aft, behind a thin bulkhead with a door in it, is the room that is yours.</p>\n<p>It is not large. Bunks are built into the curve of the hull on either side, one above another, each with a curtain of faded red that does not quite meet its frame. A little table is bolted to the deck, with a stool beside it. A lantern swings on its hook. In the corner, lashed down with two turns of rope, sits your strongbox.</p>\n<p>When the lantern goes out, you can hear the ship working all around you: every timber talking quietly to the next, and the sea going by on the other side of the planks, close enough to touch.</p>\n</blockquote>\n<p><em>Beat \u2014 Selvara: the stair dream comes tonight (@UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1QRefJrnl000.JournalEntryPage.BR2T1QrPgBeats00]{Per-PC Narration Beats}).</em></p>\n<h2>Read aloud \u2014 the hold, and the feather</h2>\n<p><em>Read the first night out, the first time anyone goes down into the hold to see to their bales. About 1 minute 5 seconds.</em></p>\n<blockquote>\n<p>The ladder goes down through the main hatch into a darkness that is warm, and dry, and full.</p>\n<p>Wool. The whole belly of the ship is wool. It is stacked in bales higher than your head on either side, squared off under cargo nets and lashed down hard, so that the way through the middle is a narrow lane between two cliffs of fleece. More bales are crammed into the curve of the bow as tight as stones in a wall. Aft, casks stand in their racks, row on row: water, beer, salt pork, salt cod. The mainmast comes down through the middle of it all to its step, as thick as a man, and the whole hold creaks softly round it with every roll, like something breathing.</p>\n<p>Your own bales are where Wick Ferrin stowed them, lashed in their place among the rest.</p>\n<p>And tucked into the lashing of one of them, pale in the lantern light, is something that was not there this morning.</p>\n<p>A feather. A single feather, grey and white.</p>\n<p>A gull\u2019s.</p>\n</blockquote>\n<p><em>If they ask, nobody aboard saw who put it there, and nobody has the least idea what they mean. If nobody goes down to the hold tonight, the feather is tucked into the lashing of the strongbox instead.</em></p>\n<h2>Read aloud \u2014 the weather deck at sea</h2>\n<p><em>Read on the first morning out, or whenever they first take in the deck under way. About 1 minute 35 seconds.</em></p>\n<blockquote>\n<p>By the first morning out, the Kestrel Wife has stopped being a ship tied to a quay and become a small, crowded, creaking country with its own laws.</p>\n<p>Her deck runs long and narrow from the bowsprit aft, better than a hundred feet of it, with three masts standing up out of it: the foremast crossed with yards, the main and the mizzen rigged fore and aft. Forward stand the windlass and the anchor cable, with the ship\u2019s boat lashed bottom-up against the port rail and a water cask lashed opposite. Amidships the mainmast goes up out of the deck into a confusion of rope, a pump standing either side of it, and abaft it the main hatch grating breathes the smell of wet wool up into the morning. A little hooded companion leads below. Coils of line hang everywhere, each on its pin, each exactly where it was yesterday.</p>\n<p>Aft, past the mizzen, two short ladders climb to the raised deck over the master\u2019s cabin, with a rail across the top like the edge of a pulpit. Up there are the cabin skylight, the binnacle in its brass hood, the wheel, and Master Roke, who has been up since before the light and looks as though he means to stay until it goes.</p>\n<p>The crew are everywhere and nowhere at once: up the shrouds, out along the yard, on their knees with holystones. They step round you without looking at you, the way they would step round a coil of rope.</p>\n</blockquote>\n<h2>Read aloud \u2014 the bilge</h2>\n<p><em>Read the first time anyone goes below the hold: to look, to fetch, or to work the pump after the Grey-Back. About 1 minute 15 seconds.</em></p>\n<blockquote>\n<p>Aft in the hold there is a small square hatch in the deck, and under it a short ladder, and under that the bottom of the world.</p>\n<p>It is very nearly dark. The lantern shows you ribs. The ship\u2019s frames curve up out of the black on either side like the bones of some enormous animal, close-set and dripping, and down the middle runs the keelson, a single great beam that the whole ship is built along. Between the frames the ballast lies heaped in the wet: river stones, round and black and slimed, and among them the water every ship carries in her belly, slopping slowly from side to side with the roll.</p>\n<p>It stinks. Old water, old wood, old everything.</p>\n<p>Forward, the foot of the mainmast stands in its step, and on either side of it the pump wells go down into the dark. Somewhere close by, something small decides it would rather be somewhere else, and goes.</p>\n<p>And everywhere, through the oak, you can hear the sea. Not the sound of it from the deck. The sound of it from inside: a long, steady hush going by, a hand\u2019s width away, on the other side of the planks.</p>\n</blockquote>\n<h2>Read aloud \u2014 the master\u2019s cabin</h2>\n<p><em>Read the first time Roke has any of them in: to settle a question, to sign for something, or with the letter on Day 31. About 1 minute 20 seconds.</em></p>\n<blockquote>\n<p>The door between the two ladders opens on the only room aboard that belongs to one man.</p>\n<p>Across its back, the stern windows run the whole width of the ship, a row of small thick panes gone green at the edges, with the wake going away behind them like a long white road. To one side a narrow bunk is built against the hull, its green blanket pulled as tight as a drumhead, a brass-bound sea chest lashed at its foot and a lamp on the bulkhead above. On the floor a red rug has been walked thin, and in its middle somebody long ago wove a compass star that nobody\u2019s boots have managed to wear out.</p>\n<p>The rest is work. The chart desk stands against the other side under a lamp of its own, with a chart weighted flat across it, a pair of brass dividers laid on top, a quill and an inkpot, and brass-handled drawers beneath. Beside it there is one chair. On the shelves above, the books are held in by battens against the roll, and a little armillary of brass rings sits among them, polished bright. The whole cabin smells of tobacco and lamp oil.</p>\n<p>Master Roke does not offer you a seat. There is only the one chair, and it is his.</p>\n</blockquote>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0500000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0500000",
+      "name": "The Azure Sea to the Straits (Days 15\u201328)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Azure Sea to the Straits (Days 15\u201328)</h1>\n<h2>Read aloud \u2014 the ship\u2019s routine</h2>\n<p><em>Days 15 to 19. Read once they have their sea legs, then ask what each character does with a week of nothing. About 1 minute 25 seconds.</em></p>\n<blockquote>\n<p>The Kestrel Wife sails like what she is: a deep-laden wool trader in no hurry at all, rolling her way east with the land a blue line to port and the open Azure Sea to starboard, and the smell of wet fleece coming up out of her hold in every weather.</p>\n<p>By the third day, life aboard has a shape. The bell every half hour, struck by whoever is nearest. Salt pork, hard bread and onions, and on a good day a fish somebody has caught over the side. The crew at the pumps each morning, singing something filthy in a Keoish you can\u2019t quite follow, and grinning at whoever tries. Master Roke at the rail with his glass, saying very little to anybody.</p>\n<p>Wick Ferrin talks. He talks to anyone who will stand still: about the weather, and the wool, and mostly about his wife in Gradsul and their first child, coming at midwinter. Wick Ferrin is going to be a father, he tells the rigging, the bosun, the sea. Nobody aboard has the heart to tell him they\u2019ve heard it.</p>\n<p>At night the bales creak all round the berths like a stable full of sleeping animals. By the fifth day the deck has stopped moving under you, or you have stopped noticing that it moves, which comes to the same thing.</p>\n</blockquote>\n<p><em>Kitty, and anyone else without sea legs, spends Days 15 to 17 at the lee rail. Beat \u2014 Elle: Wick teaches her to splice on Day 19 (@UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1QRefJrnl000.JournalEntryPage.BR2T1QrPgBeats00]{Per-PC Narration Beats}).</em></p>\n<h2>Read aloud \u2014 the first port nobody told you about</h2>\n<p><em>Around Day 20. About 55 seconds.</em></p>\n<blockquote>\n<p>On the twentieth morning the Kestrel Wife alters course for the land without a word of explanation to anybody, and by noon she is warping into a small walled harbour under a hill with a broken tower on it. It is not on any of your letters, and nobody aboard seems to know what it is called.</p>\n<p>Master Roke comes aft in his good coat, the one he never wears at sea.</p>\n<p>\u201cWe\u2019ll lie here two nights,\u201d he says. \u201cI\u2019ve some business of my own ashore. I\u2019d take it kindly if you\u2019d keep aboard. There\u2019s nothing here worth the walk, and the sort that drink on that wharf would remember five westerners.\u201d</p>\n<p>He goes ashore with three of the crew and a bale that isn\u2019t on anybody\u2019s manifest but his own.</p>\n<p>For two days she lies there. Men on the wharf watch the Kestrel Wife the whole time.</p>\n</blockquote>\n<h2>Read aloud \u2014 the second port</h2>\n<p><em>Days 24 and 25. About 45 seconds.</em></p>\n<blockquote>\n<p>Four days on, he does it again.</p>\n<p>This time it is a real city: white walls and steep white streets climbing above a crowded bay, a hundred masts at anchor, and the bells of a dozen temples quarrelling across the water at noon. The Kestrel Wife ties up among strangers, and Master Roke goes ashore at dawn in the good coat and does not come back until dark.</p>\n<p>When he does, he is in a better humour than anyone has seen him since Gradsul. He has money in his coat and tobacco for the whole crew, and he hands the tobacco out himself, a twist to every man, and says nothing at all about where he has been.</p>\n</blockquote>\n<p><em>The module names neither port. This one can be Gryrax, on the Bay of Adirole. Neither matters again.</em></p>\n<h2>Read aloud \u2014 the Straits of Gearnat</h2>\n<p><em>Days 27 and 28. About 50 seconds.</em></p>\n<blockquote>\n<p>On the twenty-seventh day, the coast that has kept off the port bow for a fortnight turns away north, and the Kestrel Wife turns with it into a long channel of rough, quick, ill-tempered water with land close on both hands. The Straits of Gearnat, the crew say, and every one of them spits over the side for luck. Nobody sings at the pumps that day.</p>\n<p>By the next evening the waves have shortened and the sea has changed colour, darker and greener, and there is land to the south again: high and brown and empty-looking, all ridges and scrub, with no smoke on it by day and not a single light after dark.</p>\n<p>Wick Ferrin, coiling a line at the rail, jerks his chin at it.</p>\n<p>\u201cThe Pomarj,\u201d he says. \u201cDon\u2019t look at it too long. It looks back.\u201d</p>\n</blockquote>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0600000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0600000",
+      "name": "The Grey Fee (Day 29)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Grey Fee (Day 29)</h1>\n<h2>Read aloud \u2014 a sail from the landward side</h2>\n<p><em>Day 29, the second dog watch, as the light goes. Then the two rounds before initiative. About 1 minute.</em></p>\n<blockquote>\n<p>The sea has been flat and oily all day, with no wind worth the name, and the Kestrel Wife has spent it making three knots and grumbling about it. The Pomarj lies along the south, brown going to purple. Somebody below is frying onions.</p>\n<p>Then the lookout sings out, and there she is, coming up from the landward side in the last of the light: low and sweet-lined, a coaster of eighty tons or so, two-masted, with a Keoish pennant at her masthead. As she draws closer you can see her deck. It is as clean as a chapel. Coils of line lie along her rail, very neat.</p>\n<p>A man at that rail, in a good coat, cups his hands and hails you in trade-Keoish, as friendly as a neighbour over a fence. Have you water to spare? Is there news out of Gradsul?</p>\n<p>Master Roke does not answer him.</p>\n<p>Master Roke is looking at her deck.</p>\n</blockquote>\n<p><em>The two rounds, the DCs and the man in the good coat are on</em> @UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1GFeeJrnl000.JournalEntryPage.BR2T1GfPgSetup00]{Setup &amp; the Two Rounds Before Initiative}.</p>\n<h2>Read aloud \u2014 the irons</h2>\n<p><em>Read when the two rounds are spent. Roll initiative on the last line. About 1 minute 10 seconds.</em></p>\n<blockquote>\n<p>The first grappling iron comes over the rail with a sound like a dropped anvil, and bites, and the line behind it goes bar-taut. Then another, and another, all along the side, until the two hulls grind together, timber on timber, and the whole Kestrel Wife shudders and leans toward the stranger.</p>\n<p>A plank slams down across the gap.</p>\n<p>They come over it and over the rail at once, eight of them, young and fast and shouting, with hangers in their fists and saps at their belts. Behind them, not hurrying, comes a man in his forties, burnt as dark as leather, with a weighted net looped over his shoulder and the top joints missing from two fingers of his left hand. Behind him comes a thin, quiet man with a crossbow on his back, where somebody has taken a file to the stock and not finished the job, and a length of slow-match smouldering in a coil round his wrist.</p>\n<p>Up in the stranger\u2019s tops, two bows creak.</p>\n<p>The man in the good coat has stopped smiling. He touches his cuff.</p>\n<p>Roll initiative.</p>\n</blockquote>\n<p><em>Beat \u2014 Elle: the filed stock is hers (@UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1QRefJrnl000.JournalEntryPage.BR2T1QrPgBeats00]{Per-PC Narration Beats}). Beat \u2014 Alicia: the pact silence, in the middle of the fight. Beat \u2014 Kitty: Sarn looks at her once, properly, and then never again.</em></p>\n<h2>Read aloud \u2014 the count</h2>\n<p><em>Round two or three. About 35 seconds.</em></p>\n<blockquote>\n<p>Over the noise of it, from somewhere near the fore hatch, the mate\u2019s voice cuts through like a whistle.</p>\n<p>\u201cFive! Count \u2019em \u2014 five, and no burning!\u201d</p>\n<p>And all along the deck, the fight changes shape.</p>\n<p>You can see it happen. Hangers go back into belts. Saps come out, short and leather-black, and nets. Men who were swinging to kill a moment ago are swinging to put down, and they are not being gentle about it.</p>\n<p>They are not here to sink you.</p>\n<p>They are here to take you, alive, and they know exactly how many of you there are.</p>\n</blockquote>\n<p><em>From here, anything that drops a PC is a sap or a net.</em></p>\n<h2>Read aloud \u2014 the Grey Fee\u2019s deck</h2>\n<p><em>Read the first time anyone crosses to her. About 50 seconds.</em></p>\n<blockquote>\n<p>The Grey Fee\u2019s deck is narrower than the Kestrel Wife\u2019s, and lower, and scrubbed so pale it is almost grey: the clean deck of a ship that wants to look like nothing at all. Two masts. A ship\u2019s boat lashed bottom-up against the port rail. And along both rails, where a working coaster would keep her spare line, coils of rope with iron grapnels on their ends, half of them gone out across the gap, holding the two hulls together.</p>\n<p>Two hands crouch among the lines with knives out, watching their master and not the fight.</p>\n<p>Forward, a windlass. Amidships, a grated hatch and a little companion going down. Aft, a skylight over the stern cabin, its panes dull with salt, and a long tiller with nobody on it.</p>\n<p>Up in her tops, a bow is pointing your way.</p>\n</blockquote>\n<h2>Read aloud \u2014 below, on the Grey Fee</h2>\n<p><em>Read the first time anyone goes down her companion. About 1 minute 5 seconds.</em></p>\n<blockquote>\n<p>The companion drops into a low, close space that stinks of bilge and tar and men who wash in seawater.</p>\n<p>Hammocks hang forward, empty, swinging with the roll. Sea chests, a coil of anchor cable, a heap of old sail. Along one side, lashed into a rack as though it were the most valuable thing aboard, a stack of bolts of cloth, red and blue, that nobody on this ship ever paid for. On the deck nearby, a heavy iron ringbolt, and coiled round it a length of chain with a pair of leg irons on the end, open, waiting.</p>\n<p>Aft, through a low door, is the master\u2019s cabin: a cot with a man\u2019s coat flung across it, a shelf of bottles, a net bag swinging from a hook. A table, with a lamp, and a chart case lying open beside a coastal chart held flat by an inkpot and a pen. And square in the middle of the table, a writing box with brass corners, much too good for the cabin it sits in.</p>\n</blockquote>\n<p><em>The false bottom is Investigation DC 14. Beat \u2014 Gianni: the chart, with two anchorages scraped out and redrawn (@UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1QRefJrnl000.JournalEntryPage.BR2T1QrPgBeats00]{Per-PC Narration Beats}).</em></p>\n<h2>Read aloud \u2014 waking in irons</h2>\n<p><em>For anyone dropped by a sap or a net and carried across. About 50 seconds.</em></p>\n<blockquote>\n<p>The smell comes back first: tar, and bilge, and old sweat soaked into a hammock somewhere near your head.</p>\n<p>Then the dark, close and brown, with a grey square of light somewhere above where a hatch stands open, and the deck over your head booming and thundering with feet. Somebody up there is screaming. Somebody else is laughing.</p>\n<p>Your head hurts in a way that has a shape, about the size of a sap.</p>\n<p>You are lying on bare planks below the Grey Fee\u2019s deck, and there is a weight on your ankle, cold and snug, that clinks when it shifts. A leg iron. From it a length of chain runs to a great iron ringbolt let into the deck.</p>\n<p>Somebody has done this before. Somebody has done this a great many times.</p>\n</blockquote>\n<h2>Read aloud \u2014 cutting loose</h2>\n<p><em>When Sarn calls it off. If anyone from the party is still aboard the Grey Fee, don\u2019t read this: play it. About 55 seconds.</em></p>\n<blockquote>\n<p>Somewhere on the Grey Fee, a man whistles: two notes, high and low.</p>\n<p>It goes through the boarders like a rope pulled tight. They break off mid-swing, all of them at once, and go back over the rail and the plank the way they came, dragging their wounded with them and leaving the ones they can\u2019t reach. The man who was in the good coat is first across, and does not look behind him.</p>\n<p>At the grapples, the knives go to work. Line after line parts with a crack like a whip and lashes back across the gap. The plank tilts, and slides, and drops into the sea between the hulls.</p>\n<p>And the Grey Fee falls away into the dusk, with her master at the tiller and his back to you, as though none of it had ever been any of his business.</p>\n</blockquote>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0700000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0700000",
+      "name": "Woolly Bay (Days 30\u201336)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>Woolly Bay (Days 30\u201336)</h1>\n<h2>Read aloud \u2014 the morning after</h2>\n<p><em>The morning of Day 30. Read one line from each bracketed set. About 1 minute 20 seconds.</em></p>\n<blockquote>\n<p>Morning comes up grey and flat over a sea with nothing on it.</p>\n<p><strong>[If she ran or sank:]</strong> Of the Grey Fee there is no sign at all, and nobody aboard says her name.</p>\n<p><strong>[If she was stripped and let go:]</strong> The Grey Fee is a smudge on the horizon astern, lying still where you left her, and nobody aboard looks at her.</p>\n<p><strong>[If she is under tow:]</strong> The Grey Fee follows astern on a long line, a dead hulk with nobody at her tiller, and nobody aboard looks at her.</p>\n<p>There is work instead. The rail is stove in where the irons came over, and the carpenter is at it with a saw and a mouthful of nails before the dew is off. The deck is sanded, and then sanded again, until the planks are the colour of bread and nobody has to look at what was on them. The Grey Fee\u2019s dead went over the side last night with ballast at their feet and no words said, and nobody aboard goes near the place on the rail where they went.</p>\n<p><strong>[If any of the crew died:]</strong> Your own dead lie on the hatch cover, sewn into their hammocks, the last stitch put through the nose the way it has always been done. At noon Master Roke comes up with a little book that he has plainly read from before, and reads the words over them himself, in a voice nobody has heard him use, and they go over the side together.</p>\n<p><strong>[If none of the crew died:]</strong> At noon Master Roke opens a cask of the good wine for the whole crew, which nobody aboard has ever seen him do, drinks one cup with them at the rail, and goes below without a word.</p>\n<p>And from that morning on, the Kestrel Wife puts in at no more ports that nobody told you about.</p>\n</blockquote>\n<h2>Read aloud \u2014 Roke\u2019s cabin</h2>\n<p><em>Two days after the boarding, only if the letter has not surfaced. Roke sends for them. Whose body it came off is up to you; if Tarrow died aboard, it was his. About 55 seconds.</em></p>\n<blockquote>\n<p>Master Roke has cleared the chart desk, for once.</p>\n<p>The charts are rolled and racked. The dividers are put away. The lamp is lit over the desk, and its light falls on a single folded sheet of good paper lying in the middle of the bare wood, with its wax lifted and pressed down again. Master Roke\u2019s two square hands lie flat on the desk on either side of it, as though it might get up and walk.</p>\n<p>He does not offer you a seat. He does not look at the paper.</p>\n<p>\u201cTook that off one of their dead,\u201d he says. \u201cIn a tarred wallet, against the skin. I\u2019ve had it two days, and I\u2019ve read it the once.\u201d He takes his hands away. \u201cI\u2019ll ask you the one time, and then I\u2019ll never ask again. What have I been carrying?\u201d</p>\n</blockquote>\n<h2>Read aloud \u2014 a grey-back follows a bloody hull</h2>\n<p><em>Day 31, at the evening meal. Let them hear it, watch Roke dismiss it, and dismiss it too. About 1 minute 5 seconds.</em></p>\n<blockquote>\n<p>It is the bosun who says it first, at the evening meal, to nobody in particular, with his eyes on his bowl.</p>\n<p>A grey-back follows a bloody hull. Everybody knows it. They put the Grey Fee\u2019s dead over the side two nights ago, and blood carries further in the water than you would think, and something has been keeping station astern of them ever since. He has seen it twice, he says. A fin like a sail, a long way off, there and gone.</p>\n<p>Two of the older hands nod slowly, without looking up.</p>\n<p>Wick Ferrin laughs. Then he stops laughing, because nobody has joined in.</p>\n<p>Master Roke does not look up from his plate. \u201cStow it,\u201d he says, quite mildly. \u201cThere\u2019s no grey-backs this far up the bay, and if there were, they\u2019d want a whale, not a wool hull. Eat your supper.\u201d</p>\n<p>The bosun eats his supper.</p>\n<p>Afterwards, on deck, in the last of the light, he stands at the stern rail for a long time with both hands on it, looking back along the wake.</p>\n</blockquote>\n<h2>Read aloud \u2014 up the bay</h2>\n<p><em>Days 32 to 36. About 55 seconds.</em></p>\n<blockquote>\n<p>The days run together.</p>\n<p>The rail is patched, and then patched again where the first patch sprang. The wind comes round into the north and stays there, cold and steady and dead against you, and the Kestrel Wife beats up the bay into it in long, slow tacks, a mile gained for every two sailed, heeling first one way and then the other like a woman shouldering through a crowd. On the thirty-fifth day a thin rain sets in, the kind that does not fall so much as hang, and it does not stop.</p>\n<p>The crew stop talking about grey-backs where Roke can hear them. They do not stop looking astern.</p>\n<p>Once, in the rain, the lookout sings out at something behind the ship. By the time anyone reaches the rail there is nothing there but the wake, grey on grey, going away.</p>\n</blockquote>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0800000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0800000",
+      "name": "The Grey-Back (Day 37)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Grey-Back (Day 37)</h1>\n<h2>Read aloud \u2014 the wheel goes heavy</h2>\n<p><em>Day 37, just after the forenoon watch changes. Roll initiative on the last line. About 55 seconds.</em></p>\n<blockquote>\n<p>The third day of the thin rain.</p>\n<p>The wheel goes heavy just after the forenoon watch changes.</p>\n<p>Not fouled. Not jammed. Heavy, the way a door is heavy when somebody is leaning on the other side of it. The man at the helm braces a foot against the binnacle and hauls, and the ship answers him about half as much as she should. Then not at all. Then all at once, so that he staggers.</p>\n<p>Master Roke comes up from below without his coat. He goes to the stern rail and looks over it for a long moment, at nothing, at grey water going by in the rain. Then he turns round and says, in a perfectly ordinary voice:</p>\n<p>\u201cGet the cod up on deck. All of it.\u201d</p>\n<p>And the whole ship shudders, forward of the mainmast, from underneath.</p>\n<p>Roll initiative.</p>\n</blockquote>\n<p><em>Tell Selvara the underwater fire rule (@UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1GBckJrnl000.JournalEntryPage.BR2T1GbPgRules00]{Underwater Rules at the Table}) before she picks a spell, not after.</em></p>\n<h2>Read aloud \u2014 man overboard</h2>\n<p><em>On the first strike, round one. Two rounds to get him out. About 35 seconds.</em></p>\n<blockquote>\n<p>The ship heels as though she has struck a rock, and everything loose on deck slides.</p>\n<p>Wick Ferrin is out on the rail with a line in his hands. He goes over it without a sound.</p>\n<p>For a moment there is only the hole in the water where he went in. Then his head comes up, twenty feet off the side, hair plastered flat, mouth wide, shouting something nobody can hear over the ship.</p>\n<p>And around him, in three places at once, the grey water begins to cut.</p>\n</blockquote>\n<h2>Read aloud \u2014 when it ends</h2>\n<p><em>Read the lines that fit, then the close. About 40 seconds.</em></p>\n<blockquote>\n<p><strong>[If they killed it:]</strong> It comes up alongside on its back, white belly to the rain, twenty feet of it, and rolls once, and lies still. Nobody cheers. Then everybody does.</p>\n<p><strong>[If they drove it off or baited it:]</strong> Out on the lee side the water boils pink over the salt cod, and the great grey shape turns into the frenzy with the rest of them and goes down, and does not come back up. The sea goes flat and grey and empty, as if nothing had ever happened in it.</p>\n<p><strong>[If Wick Ferrin was brought back aboard:]</strong> He lies on the deck in a spreading puddle, coughing up half of Woolly Bay, and somebody throws a blanket over him, and he is laughing and crying at once and telling everybody about his wife.</p>\n<p><strong>[If Wick Ferrin was lost:]</strong> Where he was, there is only the rain on the water. Nobody says his name. Somebody coils the line he was holding when he went, very neatly, and hangs it on its pin.</p>\n<p><strong>[If the hull reached segment 3 or 4:]</strong> Below, the pump starts its clanking, and does not stop.</p>\n<p>Then the rain comes on harder, and Master Roke takes the helm himself.</p>\n</blockquote>\n<p><em>New here: the line for Wick coming back aboard; the module has none. If they killed it, the jaw comes aboard and hangs in the waist for the rest of the campaign.</em></p>"
+      }
+    },
+    {
+      "_id": "BR2T1RAPg0900000",
+      "_key": "!journal.pages!BR2T1RAJrnl00000.BR2T1RAPg0900000",
+      "name": "The Last of the Bay (Days 38\u201339)",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null
+      },
+      "text": {
+        "format": 1,
+        "content": "<h1>The Last of the Bay (Days 38\u201339)</h1>\n<h2>Read aloud \u2014 the last of the bay</h2>\n<p><em>Days 38 and 39. Read one line from each bracketed pair. Roke\u2019s comes on the last night, to whichever of them is awake. About 55 seconds.</em></p>\n<blockquote>\n<p>The rain stops. The bay narrows.</p>\n<p>On the western shore a town goes by in the haze, all walls and smoke and a crowded, careless harbour, and the crew name it Fax the way you would name a dog that bites. Nobody suggests putting in.</p>\n<p><strong>[If the hull reached segment 3 or 4:]</strong> Two at a time, day and night, somebody is on the pump, and the clank of it becomes the sound the ship makes, like a heartbeat. Every hand aboard takes a turn. Nobody complains, and nobody talks much either.</p>\n<p><strong>[Otherwise:]</strong> The Kestrel Wife runs north with the wind behind her for the first time in a week, and the crew sing at the pumps again. The filthy one.</p>\n<p>On the last night, Master Roke comes and stands at the rail beside you for a long time, saying nothing at all.</p>\n<p><strong>[If any of the crew died on the voyage:]</strong> \u201cI\u2019ll not ask,\u201d he says at last. \u201cBut when you\u2019re ashore, and you\u2019re doing whatever it is: there were eleven of us on this hull out of Gradsul, and there aren\u2019t now. I\u2019d like it to have been for something.\u201d</p>\n<p><strong>[If nobody died:]</strong> \u201cI\u2019ll not ask,\u201d he says at last, and goes back to his charts.</p>\n</blockquote>\n<p><em>Day 40, Hardby at dusk: read</em> @UUID[Compendium.blooming-rot-2.phase-3-journals.JournalEntry.BR2P3ArrivalJrnl.JournalEntryPage.BR2P3ArPgArr02Cmm]{Arrival \u2014 Commercial Cover} <em>with the two lines from</em> @UUID[Compendium.blooming-rot-2.travel-1-journals.JournalEntry.BR2T1QRefJrnl000.JournalEntryPage.BR2T1QrPgHandoff]{Hand-off to Phase 3}<em>. If the grey-back\u2019s jaw came aboard, it hangs in the waist as she ties up.</em></p>"
+      }
+    }
+  ]
+}

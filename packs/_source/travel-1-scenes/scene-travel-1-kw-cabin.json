@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Cabin)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-cabin.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-cabin-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1205,
-          "width": 90,
-          "height": 45,
+          "x": 745,
+          "y": 2025,
+          "width": 110,
+          "height": 50,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1300,
-          "width": 90,
-          "height": 90,
+          "x": 745,
+          "y": 2120,
+          "width": 110,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -153,8 +153,8 @@
       "_id": "BR2T1NtKWC010000",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgLetter0",
-      "x": 1060,
-      "y": 1480,
+      "x": 932,
+      "y": 2161,
       "elevation": 0,
       "sort": 0,
       "texture": {

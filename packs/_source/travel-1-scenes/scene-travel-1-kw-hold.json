@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Hold)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-cargo.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-cargo-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 760,
-          "y": 800,
-          "width": 180,
-          "height": 210,
+          "x": 744,
+          "y": 1270,
+          "width": 113,
+          "height": 131,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 790,
-          "y": 1030,
-          "width": 100,
-          "height": 100,
+          "x": 745,
+          "y": 1420,
+          "width": 110,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -154,9 +154,9 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 800,
-          "y": 1330,
-          "width": 100,
+          "x": 745,
+          "y": 2045,
+          "width": 110,
           "height": 100,
           "rotation": 0,
           "hole": false
@@ -188,10 +188,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 800,
-          "y": 1220,
-          "width": 100,
-          "height": 90,
+          "x": 745,
+          "y": 1925,
+          "width": 110,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -208,8 +208,8 @@
       "_id": "BR2T1NtKWH010000",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 690,
-      "y": 560,
+      "x": 701,
+      "y": 455,
       "elevation": 0,
       "sort": 0,
       "texture": {

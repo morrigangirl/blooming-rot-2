@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Berth)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-berth.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-berth-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1010,
-          "y": 790,
-          "width": 115,
-          "height": 90,
+          "x": 895,
+          "y": 1305,
+          "width": 85,
+          "height": 93,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 880,
-          "y": 1030,
-          "width": 100,
-          "height": 100,
+          "x": 805,
+          "y": 1415,
+          "width": 75,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -154,10 +154,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 800,
-          "y": 460,
-          "width": 100,
-          "height": 95,
+          "x": 745,
+          "y": 615,
+          "width": 110,
+          "height": 70,
           "rotation": 0,
           "hole": false
         }
@@ -189,9 +189,9 @@
         {
           "type": "rectangle",
           "x": 800,
-          "y": 580,
+          "y": 700,
           "width": 100,
-          "height": 80,
+          "height": 100,
           "rotation": 0,
           "hole": false
         }
@@ -209,10 +209,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 760,
-          "y": 800,
-          "width": 180,
-          "height": 210,
+          "x": 744,
+          "y": 1270,
+          "width": 113,
+          "height": 131,
           "rotation": 0,
           "hole": false
         }
@@ -243,10 +243,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 760,
-          "y": 1030,
-          "width": 100,
-          "height": 100,
+          "x": 705,
+          "y": 1415,
+          "width": 95,
+          "height": 60,
           "rotation": 0,
           "hole": false
         }
@@ -263,8 +263,8 @@
       "_id": "BR2T1NtKWB010000",
       "entryId": "BR2T1GFeeJrnl000",
       "pageId": "BR2T1GfPgClocks0",
-      "x": 1087,
-      "y": 1500,
+      "x": 949,
+      "y": 2174,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -306,7 +306,7 @@
     "blooming-rot-2": {
       "kind": "travel-intermission",
       "intermission": 1,
-      "sceneNote": "Crew hammocks and the galley forward; the passengers' quarters aft, behind the bulkhead, with the strongbox. The companion stair and the fore hatch go up; the main hatch goes down to the hold."
+      "sceneNote": "Crew hammock racks down both sides and the galley forward; the passengers' quarters aft, behind the bulkhead, with the strongbox. The companion stair and the fore hatch go up; the main hatch goes down to the hold."
     }
   },
   "_stats": {

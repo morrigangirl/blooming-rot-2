@@ -6703,6 +6703,69 @@ ${ART_STYLE}`,
     postProcess: "battlemap",
     grid: { cols: 17, rows: 24, px: 100 },
   },
+  // Dec 2026: her weather deck and cabin at the ship's real size, a 1700s barquentine 104 ft along the upper deck and
+  // 22 ft in the beam. Her art stays at its native scale (masters 2560x4800 -> 16 x 30 grid, 100 px = 5 ft): bow,
+  // poop and cabin as she drew them, the waist lengthened and her fittings re-placed for three masts (mizzen added).
+  // Workbench .build/v2/kw104. Every Kestrel Wife scene now uses these (weather deck, cabin, Woolly Bay, berth deck, hold,
+  // bilge, storm, and the boarding composite with the Grey Fee); the 17 x 24 decks above are the older, shorter hull.
+  {
+    id: "kestrel-wife-weather-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-weather-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-weather-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 16, rows: 30, px: 100 },
+  },
+  {
+    id: "kestrel-wife-cabin-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-cabin-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-cabin-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 16, rows: 30, px: 100 },
+  },
+  // The lower decks on the same 16 x 30 grid: her bow and stern kept, the waist lengthened from her own racks, bales and
+  // frames, and the hatches, companion, mast steps and pumps moved to the same squares as on the weather deck.
+  {
+    id: "kestrel-wife-berth-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-berth-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-berth-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 16, rows: 30, px: 100 },
+  },
+  {
+    id: "kestrel-wife-cargo-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-cargo-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-cargo-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 16, rows: 30, px: 100 },
+  },
+  {
+    id: "kestrel-wife-bilge-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-bilge-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-bilge-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 16, rows: 30, px: 100 },
+  },
+  // Boarding composite (20 x 30): the 104 ft weather deck with her Grey Fee lashed alongside; plank and grapples from the
+  // old composite. The master is already at final size.
+  {
+    id: "kestrel-wife-boarded-104ft",
+    tier: 52,
+    out: "assets/maps/kestrel-wife-boarded-104ft.webp",
+    sourceFromExisting: "assets/_raw/kestrel-wife-boarded-104ft.png",
+    skipGeneration: true,
+    postProcess: "battlemap",
+    grid: { cols: 20, rows: 30, px: 100 },
+  },
   {
     id: "kestrel-wife-berth",
     tier: 52,

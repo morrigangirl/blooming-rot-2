@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Storm)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-storm.webm",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-storm-104ft.webm",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1010,
-          "y": 790,
-          "width": 115,
-          "height": 200,
+          "x": 895,
+          "y": 1305,
+          "width": 85,
+          "height": 93,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 785,
-          "y": 455,
-          "width": 125,
-          "height": 102,
+          "x": 745,
+          "y": 615,
+          "width": 110,
+          "height": 70,
           "rotation": 0,
           "hole": false
         }
@@ -167,10 +167,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1150,
-          "width": 90,
-          "height": 48,
+          "x": 745,
+          "y": 1925,
+          "width": 110,
+          "height": 50,
           "rotation": 0,
           "hole": false
         }

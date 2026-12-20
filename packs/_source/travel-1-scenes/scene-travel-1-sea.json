@@ -7,7 +7,7 @@
   "navOrder": 0,
   "navName": "Kestrel Wife (Woolly Bay)",
   "background": {
-    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather.webp",
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-weather-104ft.webp",
     "anchorX": 0.5,
     "anchorY": 0.5,
     "offsetX": 0,
@@ -22,13 +22,13 @@
   "foreground": null,
   "foregroundElevation": 20,
   "thumb": null,
-  "width": 1700,
-  "height": 2400,
+  "width": 1600,
+  "height": 3000,
   "padding": 0,
   "initial": {
-    "x": 850,
-    "y": 1200,
-    "scale": 0.5
+    "x": 800,
+    "y": 1250,
+    "scale": 0.4
   },
   "backgroundColor": "#404040",
   "grid": {
@@ -99,10 +99,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 1010,
-          "y": 790,
-          "width": 115,
-          "height": 200,
+          "x": 895,
+          "y": 1305,
+          "width": 85,
+          "height": 93,
           "rotation": 0,
           "hole": false
         }
@@ -133,10 +133,10 @@
       "shapes": [
         {
           "type": "rectangle",
-          "x": 805,
-          "y": 1150,
-          "width": 90,
-          "height": 48,
+          "x": 745,
+          "y": 1925,
+          "width": 110,
+          "height": 50,
           "rotation": 0,
           "hole": false
         }
@@ -166,8 +166,8 @@
       "_id": "BR2T1NtRudder000",
       "entryId": "BR2T1GBckJrnl000",
       "pageId": "BR2T1GbPgClock00",
-      "x": 850,
-      "y": 1750,
+      "x": 801,
+      "y": 2330,
       "elevation": 0,
       "sort": 0,
       "texture": {
@@ -197,8 +197,8 @@
       "_id": "BR2T1NtPatch0000",
       "entryId": "BR2T1GBckJrnl000",
       "pageId": "BR2T1GbPgSetup00",
-      "x": 1180,
-      "y": 1118,
+      "x": 1007,
+      "y": 1045,
       "elevation": 0,
       "sort": 0,
       "texture": {

@@ -1,0 +1,228 @@
+{
+  "_key": "!scenes!BR2T1ScnKWStorm0",
+  "_id": "BR2T1ScnKWStorm0",
+  "name": "Intermission 1 \u2014 The Kestrel Wife, Storm at Sea",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "navName": "Kestrel Wife (Storm)",
+  "background": {
+    "src": "modules/blooming-rot-2/assets/maps/kestrel-wife-storm.webm",
+    "anchorX": 0.5,
+    "anchorY": 0.5,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": 20,
+  "thumb": null,
+  "width": 1700,
+  "height": 2400,
+  "padding": 0,
+  "initial": {
+    "x": 850,
+    "y": 1200,
+    "scale": 0.5
+  },
+  "backgroundColor": "#404040",
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false,
+    "reset": null,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0.15,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 0
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "walls": [],
+  "templates": [],
+  "tiles": [],
+  "regions": [
+    {
+      "_id": "BR2T1RgStKWComp0",
+      "name": "Companionway (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 1010,
+          "y": 790,
+          "width": 115,
+          "height": 200,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbStKWComp0",
+          "name": "Companionway",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBCompA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWStorm0.BR2T1RgStKWComp0.BR2T1RbStKWComp0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWStorm0.BR2T1RgStKWComp0"
+    },
+    {
+      "_id": "BR2T1RgStKWFore0",
+      "name": "Fore hatch (down to the berth deck)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 785,
+          "y": 455,
+          "width": 125,
+          "height": 102,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbStKWFore0",
+          "name": "Fore hatch",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWBerth0.Region.BR2T1RgKWBForeA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWStorm0.BR2T1RgStKWFore0.BR2T1RbStKWFore0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWStorm0.BR2T1RgStKWFore0"
+    },
+    {
+      "_id": "BR2T1RgStKWDoor0",
+      "name": "Door under the poop (into the master's cabin)",
+      "color": "#d9a13d",
+      "shapes": [
+        {
+          "type": "rectangle",
+          "x": 805,
+          "y": 1150,
+          "width": 90,
+          "height": 48,
+          "rotation": 0,
+          "hole": false
+        }
+      ],
+      "behaviors": [
+        {
+          "_id": "BR2T1RbStKWDoor0",
+          "name": "Door under the poop",
+          "type": "teleportToken",
+          "system": {
+            "destination": "Scene.BR2T1ScnKWCabin0.Region.BR2T1RgKWCDoorA0",
+            "choice": false
+          },
+          "disabled": false,
+          "flags": {},
+          "_key": "!scenes.regions.behaviors!BR2T1ScnKWStorm0.BR2T1RgStKWDoor0.BR2T1RbStKWDoor0"
+        }
+      ],
+      "visibility": 0,
+      "locked": false,
+      "flags": {},
+      "_key": "!scenes.regions!BR2T1ScnKWStorm0.BR2T1RgStKWDoor0"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "journal": "BR2T1GBckJrnl000",
+  "journalEntryPage": "BR2T1GbPgSetup00",
+  "playlist": null,
+  "playlistSound": null,
+  "weather": "rainStorm",
+  "folder": null,
+  "sort": 215000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "blooming-rot-2": {
+      "kind": "travel-intermission",
+      "intermission": 1,
+      "sceneNote": "An extra map, not tied to a day: the Kestrel Wife's weather deck in a storm. The sea is animated (a six-second loop); the deck is the same deck on the same grid as her other scenes, so the hatches and stairs are where they always are. The rain is Foundry's Rain Storm weather effect: clear the scene's Weather Effect if it slows anyone's machine. The companionway, the fore hatch and the door under the poop lead below; coming back up lands on the ordinary weather-deck scene, so drag tokens back here."
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  }
+}
